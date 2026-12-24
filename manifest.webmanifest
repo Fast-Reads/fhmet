@@ -5,6 +5,13 @@
  "id": "./",
  "start_url": "./",
  "scope": "./",
+ "prefer_related_applications": false,
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://fast-reads.github.io/fhmet/manifest.webmanifest"
+  }
+ ],
  "display": "standalone",
  "background_color": "#171f5c",
  "theme_color": "#171f5c",
