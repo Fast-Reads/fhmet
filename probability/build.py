@@ -49,5 +49,8 @@ if __name__=='__main__':
     p="if(k==='P'||k==='p')return plot(PG[p],k==='p');";w="if(k==='W')return PFIG(p,q);"
     assert s.count(p)==1
     if w not in s:s=s.replace(p,w+p)
+    # draft paper: "Clear all" (empty page) is the first button
+    m=re.search(r"\$\{B\('c','Clear all','[^']*'\)\}",s);h='<div class="pt">';assert m and s.count(h)==1
+    s=s.replace(m[0],'').replace(h,h+m[0])
     open(f,'w',encoding='utf-8').write(s)
     print('ok',{k:[len(z or []) for z in v] for k,v in EX.items()},round(len(js)/1000),'KB')
