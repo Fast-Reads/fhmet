@@ -1,6 +1,8 @@
-# Unit "Exam methods": curve of |f(x)|, biggest and smallest, tangent from a point, roots of a cubic
-UNIT={'k':22,'n':'Exam methods','l':['Graphs with |x|','Biggest and smallest','Tangent from a point','Roots of a cubic']}
-AB=json.loads(RD('abs.json'));K_='math-22-1'
+# Lessons added to units of the app (see PLACE):
+# Graphs with |x|, Biggest and smallest, Tangent from a point, Roots of a cubic
+# (unit, lesson number, name, after which lesson number)
+PLACE=[(6,21,'Roots of a cubic',4),(1,21,'Tangent from a point',6),(1,22,'Biggest and smallest',4),(4,21,'Graphs with |x|',1)]
+AB=json.loads(RD('abs.json'));K_='math-4-21'
 EX[K_]=AB['EX'];SV[K_]=AB['SV'];SM[K_]=AB['SM']
 MD[K_]=['# The curve of |f(x)|','Example: $f(x)=\\f{1}{2}x^2−x−1$ and $g(x)=|f(x)|$.','- Draw C first. The vertex is S(1, −1.5), the zeros are $1−\\r{3}$ and $1+\\r{3}$','- f(x) ≥ 0, over the x-axis: g = f. Keep this part','- f(x) < 0, under the x-axis: g = −f. Turn it up (mirror in the x-axis)','- S(1, −1.5) goes to (1, 1.5): the min becomes a local max','@ absn','! |f(x)| is never under the x-axis.']+AB['MD']
 def po(c,v='x'):            # coefficients -> TeX
@@ -117,7 +119,7 @@ RN.update({'st':'The steps','ex':'Write the formula','mx':'Find the max or the m
 'on':'Is A on C?','li':'The line through A','de':'Δ = 0','@tOn':'Is A on C?','@tLi':'The line through A','@tNb':'How many tangents?',
 'rt':'What is a root?','di':'The divisors','dv':'Divide','@cRo':'What is a root?','@cDi':'The divisors','@cVa':'What is a root?','@cQu':'Divide'})
 TG.update({'ex':'opL','mx':'opA','on':'tOn','li':'tLi','rt':'cRo','di':'cDi','dv':'cQu'})
-QS={**QS,'math-22-2':[("""
+QS={**QS,'math-1-22':[("""
 st | "Find the dimensions so that the area is the biggest." First we: | write the area with one letter | derive L × w with two letters ; try some numbers ; draw a curve | One letter only: use the given condition ; Then derive
 st | At the biggest area, inside the interval, A′ is: | 0 | the biggest ; negative ; positive | At a max or a min, the derivative is 0
 st | A′(w) = 0 for w = 10. How do we know it is a max? | A′ goes from + to − | A′ goes from − to + ; A′ is always + ; 10 is a big number | + then −: goes up, then down
@@ -135,7 +137,7 @@ mx | $x+\\f{1}{x}$, x > 0. The smallest value: | 2 | 1 ; 0 ; $\\f{1}{2}$ | 1 −
 mx | M is on $y=x^2$ and A(0, 1). $AM^2=x^4−x^2+1$. AM is the smallest for x² = ? | $\\f{1}{2}$ | 1 ; 0 ; $\\f{1}{4}$ | 4x³ − 2x = 2x(2x² − 1) ; x² = 1/2, and then AM² = 3/4 < 1
 st | V(x) = x(12 − 2x)² and V′ = 0 for x = 2 or x = 6. We take 2 because: | x = 6 gives V = 0 | 2 is smaller ; 6 is not a root ; V(2) = 0 | 12 − 2 × 6 = 0: no box ; V(2) = 2 × 64 = 128
 """,[('opW',6),('opB',5),('opQ',5)])],
-'math-22-3':[("""
+'math-1-21':[("""
 on | "Find the tangents to C through A." First we: | check if A is on C | find f″ ; draw the axis ; find the vertex | On C: use f′(a) ; Not on C: use Δ = 0
 on | A is on C. The tangent at A has the slope: | f′(x_A) | f(x_A) ; f′(0) ; x_A | The slope at A is the derivative there
 de | A line and a parabola touch at one point. f(x) = y has: | one double root, Δ = 0 | Δ > 0 ; Δ < 0 ; no root | Tangent: one common point only
@@ -153,7 +155,7 @@ de | $f(x)=\\f{1}{x}$, A(1, 0). The tangent through A touches C at: | $x=\\f{1}{
 de | y = 2x + k is tangent to $y=x^2$. k = ? | −1 | 1 ; 0 ; −2 | x² − 2x − k = 0 ; Δ = 4 + 4k = 0
 de | y = mx − 4 is tangent to $y=x^2$. m = ? | 4 or −4 | 4 only ; 2 or −2 ; 16 | x² − mx + 4 = 0 ; Δ = m² − 16 = 0
 """,[('tPt',6),('tSl',4),('tEq',4),('tQu',2)])],
-'math-22-4':[("""
+'math-6-21':[("""
 rt | r is a root of f when: | f(r) = 0 | f(0) = r ; f′(r) = 0 ; f(r) = r | C cuts or touches the x-axis at x = r
 rt | f(1) = 0. Then f(x) has the factor: | x − 1 | x + 1 ; x ; 1 − 1 | Root r gives the factor (x − r)
 rt | f(−2) = 0. Then f(x) has the factor: | x + 2 | x − 2 ; 2x ; −2x | x − (−2) = x + 2
@@ -170,7 +172,7 @@ dv | $2x^3−6x+4≥0$ for: | x ≥ −2 | x ≥ 1 ; −2 ≤ x ≤ 1 ; every x 
 dv | $x^3−x^2+x−1=0$. The real roots: | 1 only | 1 and −1 ; 1, −1 and 0 ; none | f(1) = 0 ; (x − 1)(x² + 1), and x² + 1 is never 0
 dv | $x^3−3x+m=0$ has the root 2. m = ? | −2 | 2 ; 14 ; −14 | 8 − 6 + m = 0
 """,[('cSo',7),('cPt',5),('cDb',5)])]}
-WX['math-22-2']=[
+WX['math-1-22']=[
 o_('Find the biggest rectangle with a wire of 40 cm.','2L + 2w = 40, so L = 20 − w ; A = Lw = 20w − w² ; A′ = 20 − 2w ; A′ = 0 for w = 10 ; A′ goes from + to −: a max ; L = 10 and w = 10','Condition, formula, derivative, zero, sign, answer'),
 dict(t='n',q='A wire of 40 cm makes a rectangle. Find L and w for the biggest area.',a=[['L =',10,'10'],['w =',10,'10']],s=['A = 20w − w²','A′ = 20 − 2w = 0: w = 10','L = 20 − 10 = 10'],g_='opA'),
 dict(t='n',q='A rectangle has the area 81 cm². Find L and w for the smallest perimeter.',a=[['L =',9,'9'],['w =',9,'9']],s=['P = 162/w + 2w','P′ = −162/w² + 2 = 0: w² = 81','w = 9 and L = 81 ÷ 9 = 9'],g_='opP'),
@@ -183,7 +185,7 @@ c_('Tap ALL that is true for the area A(w) = 20w − w².','A′(w) = 20 − 2w 
 s_('A rectangle has the area 81. Show that P has a <b>minimum</b> at w = 9, with inequalities.','P′ = −162/w² + 2 ; w < 9: w² < 81, so 1/w² > 1/81 and 162/w² > 2: P′ < 0 ; w > 9: w² > 81, so 162/w² < 2: P′ > 0 ; P′ goes from − to +: a minimum'),
 s_('A can has the volume 16π cm³: V = πr²h. Find r for the smallest surface S = 2πr² + 2πrh.','h = 16/r² ; S = 2πr² + 32π/r ; S′ = 4πr − 32π/r² = 0 ; r³ = 8: r = 2 ; S′ goes from − to +: a min. h = 4'),
 s_('M(x, y) is on y = 4 − x², with x > 0 and y > 0. Find the biggest area of the rectangle with the corners O and M.','A = xy = 4x − x³ ; A′ = 4 − 3x² = 0 ; $x=\\f{2}{\\r{3}}$ ; $A=\\f{2}{\\r{3}}×\\f{8}{3}=\\f{16}{3\\r{3}}$ ; A′ goes from + to −: a max')]
-WX['math-22-3']=[
+WX['math-1-21']=[
 o_('$f(x)=−x^2+x+3$. Find the tangents through A(1, 4).','f(1) = 3 ≠ 4: A is not on C ; The line: y − 4 = s(x − 1) ; f(x) = y: −x² + (1 − s)x − 1 + s = 0 ; Tangent: Δ = 0 ; (1 − s)(−3 − s) = 0: s = 1 or s = −3 ; y = x + 3 and y = −3x + 7','A on C? Then line, equation, Δ = 0, s'),
 dict(t='n',q='$f(x)=−x^2+x+3$ and A(1, 4). Find the two slopes s (small first).',a=[['s =',-3,'−3'],['s =',1,'1']],s=['−x² + (1 − s)x − 1 + s = 0','Δ = (1 − s)² − 4(1 − s) = 0','(1 − s)(−3 − s) = 0'],g_='tSl'),
 dict(t='n',q='$f(x)=x^2$ and A(1, −3). Find the two slopes s (small first).',a=[['s =',-2,'−2'],['s =',6,'6']],s=['y = s(x − 1) − 3','x² − sx + s + 3 = 0','Δ = s² − 4s − 12 = 0: s = −2 or 6'],g_='tSl'),
@@ -196,7 +198,7 @@ dict(t='n',q='$f(x)=x^3$. The tangent through A(0, 16) touches C at x = a. Find 
 s_('$f(x)=x^2−6x+5$. Find the tangents through A(3, −8).','f(3) = −4: A is not on C ; y = s(x − 3) − 8 ; x² − (6 + s)x + 13 + 3s = 0 ; Δ = (6 + s)² − 4(13 + 3s) = s² − 16 = 0 ; s = 4: y = 4x − 20. s = −4: y = −4x + 4'),
 s_('$f(x)=−\\f{1}{2}x^2+2x−\\f{3}{2}$ and (d): x − 2y − 7 = 0. Show that the tangent at A(4, −3/2) is ⊥ to (d).','f′(x) = −x + 2, so the slope of T is f′(4) = −2 ; (d): y = x/2 − 7/2, slope 1/2 ; −2 × 1/2 = −1 ; So T ⊥ (d)'),
 s_('$f(x)=−x^2+x+3$, A(1, 4). Find the tangents again, with the point of tangency a.','T at a: y = (−2a + 1)(x − a) − a² + a + 3 ; A in it: 4 = (−2a + 1)(1 − a) − a² + a + 3 ; a² − 2a = 0: a = 0 or a = 2 ; a = 0: y = x + 3. a = 2: y = −3x + 7')]
-WX['math-22-4']=[
+WX['math-6-21']=[
 o_('Solve $2x^3−6x+4=0$.','Divisors of 4: ±1, ±2, ±4 ; f(1) = 2 − 6 + 4 = 0: 1 is a root ; Divide by x − 1: 2x² + 2x − 4 ; Solve 2x² + 2x − 4 = 0: x = 1 or x = −2 ; The roots are 1 and −2','Try, divide, then degree 2'),
 dict(t='n',q='$2x^3−6x+4=0$. Find the two different roots (small first).',a=[['x =',-2,'−2'],['x =',1,'1']],s=['f(1) = 0','(x − 1)(2x² + 2x − 4) = 0','2x² + 2x − 4 = 0: 1 and −2']),
 dict(t='f',q='$x^3−7x+6=(x−1)(\\;?\\;)$. Write the missing part.',a=['@x*x+x-6','x^{2}+x−6'],l='= ',s=['x³ ÷ x = x²','x² stays: + x','6 ÷ (−1) = −6'],g_='cQu'),
@@ -209,14 +211,14 @@ dict(t='t',q='$f(x)=2(x−1)^2(x+2)$. Fill the signs of f.',x=['−∞','−2','
 s_('Solve $x^3−4x^2+x+6=0$.','Divisors of 6: ±1, ±2, ±3, ±6 ; f(−1) = −1 − 4 − 1 + 6 = 0 ; (x + 1)(x² − 5x + 6) = 0 ; x² − 5x + 6 = 0: 2 and 3 ; Roots: −1, 2, 3'),
 s_('C: $y=x^3−3x$ and (d): y = 2. Find the common points.','x³ − 3x − 2 = 0 ; f(2) = 8 − 6 − 2 = 0: x = 2 ; (x − 2)(x² + 2x + 1) = (x − 2)(x + 1)² ; x = 2 and x = −1 (double: tangent) ; Points (2, 2) and (−1, 2)'),
 s_('$f(x)=2x^3−6x+4$. Study f and say where C is with the x-axis.','f′ = 6x² − 6 = 0: x = ±1 ; Max f(−1) = 8, min f(1) = 0 ; f = 2(x − 1)²(x + 2) ; C cuts the axis at −2 and touches it at 1')]
-MD['math-22-2']=['# The question','"Find the dimensions so that the area is the biggest", or "so that the perimeter is the smallest".','# 5 steps','| 1 || Write what you know (the condition)','| 2 || Write the area or the perimeter with **one letter**','| 3 || Derive','| 4 || Solve: derivative = 0','| 5 || Check the sign: + then − is a max, − then + is a min',
+MD['math-1-22']=['# The question','"Find the dimensions so that the area is the biggest", or "so that the perimeter is the smallest".','# 5 steps','| 1 || Write what you know (the condition)','| 2 || Write the area or the perimeter with **one letter**','| 3 || Derive','| 4 || Solve: derivative = 0','| 5 || Check the sign: + then − is a max, − then + is a min',
 '# Example 1: the biggest area','A wire of 40 cm makes a rectangle.','- The condition || 2L+2w=40\\ ⟹\\ L=20−w','- The area || A=Lw=20w−w^2','- Derive || A\'=20−2w','- Zero || 20−2w=0\\ ⟹\\ w=10,\\quad L=10','- A′ goes from + to −: a max. The area is 100 cm²','@ opt','! w is a length: 0 < w < 20. Not from −∞ to +∞.',
 '# Example 2: the smallest perimeter','A rectangle has the area 81 cm².','- The condition || L=\\f{81}{w}','- The perimeter || P=2L+2w=\\f{162}{w}+2w','- Derive || P\'=−\\f{162}{w^2}+2','- Zero || w^2=81\\ ⟹\\ w=9,\\quad L=9','- w < 9 || \\f{162}{w^2}>2,\\quad P\'<0','- w > 9 || \\f{162}{w^2}<2,\\quad P\'>0','- P′ goes from − to +: a min. The perimeter is 36 cm','! It is + 2w, not + 2/w.','# Remember','Same perimeter: the square has the biggest area. Same area: the square has the smallest perimeter.']
-MD['math-22-3']=['# First question: is A on C?','Put x of A in f.','| $f(x_A)=y_A$ || A is on C: T is $y=f\'(a)(x−a)+f(a)$','| $f(x_A)≠y_A$ || A is not on C: use this lesson',
+MD['math-1-21']=['# First question: is A on C?','Put x of A in f.','| $f(x_A)=y_A$ || A is on C: T is $y=f\'(a)(x−a)+f(a)$','| $f(x_A)≠y_A$ || A is not on C: use this lesson',
 '# Method for a parabola','- A line through A, with the unknown slope s || y−y_A=s(x−x_A)','- The line meets C: f(x) = y. Take all to one side','- A tangent has only one common point || Δ=0','- Solve: you get s, often **two** values','- Put each s in the equation of the line',
 '# Example','$f(x)=−x^2+x+3$ and A(1, 4).','- Check || f(1)=3≠4','- The line || y=4+sx−s','- f(x) = y || −x^2+(1−s)x−1+s=0','- Δ = 0 || (1−s)^2−4(1−s)=0','- Factor || (1−s)(−3−s)=0\\ ⟹\\ s=1\\ \\text{or}\\ s=−3','- s = 1 || y=x+3','- s = −3 || y=−3x+7','Move s. Look for one common point only:','@ tanp','! Do not divide by (1 − s): you lose s = 1. Factor.',
 '# When f is not a parabola','Δ is only for degree 2. Take the tangent at a, and put A in it:','= y_A=f\'(a)(x_A−a)+f(a)','- $f(x)=x^3$ and A(0, 2) || 2=3a^2(0−a)+a^3=−2a^3','- So || a=−1,\\quad y=3x+2']
-MD['math-22-4']=['# The question','Find where C cuts the x-axis: solve f(x) = 0. Here f has degree 3.','# Step 1: find one root','Look at the number without x. Try its **divisors**, + and −.','- $2x^3−6x+4=0$. Divisors of 4 || ±1,\\ ±2,\\ ±4','- Try 1 || f(1)=2−6+4=0','- 1 is a root, so (x − 1) is a factor','@ cub','! Fast: if the sum of the coefficients is 0, then 1 is a root.',
+MD['math-6-21']=['# The question','Find where C cuts the x-axis: solve f(x) = 0. Here f has degree 3.','# Step 1: find one root','Look at the number without x. Try its **divisors**, + and −.','- $2x^3−6x+4=0$. Divisors of 4 || ±1,\\ ±2,\\ ±4','- Try 1 || f(1)=2−6+4=0','- 1 is a root, so (x − 1) is a factor','@ cub','! Fast: if the sum of the coefficients is 0, then 1 is a root.',
 '# Step 2: divide by (x − 1)','Write 0x² for the missing term: 2x³ + 0x² − 6x + 4.','- 2x³ ÷ x = **2x²**. Take away 2x³ − 2x² || 2x^2−6x+4','- 2x² ÷ x = **2x**. Take away 2x² − 2x || −4x+4','- −4x ÷ x = **−4**. Take away −4x + 4 || 0','= 2x^3−6x+4=(x−1)(2x^2+2x−4)','! The rest must be 0. If not, look for the mistake.',
 '# Step 3: solve the degree 2 part','- $2x^2+2x−4=0$ || x=1\\ \\text{or}\\ x=−2','- The roots || x=1\\ \\text{(double)},\\quad x=−2','- The points || A(1, 0),\\quad B(−2, 0)','# On the graph','| simple root || C **cuts** the x-axis','| double root || C **touches** the x-axis','Here C touches at 1 and cuts at −2.']
 XTRA=RD('abs.js')+r'''Object.assign(XP,{absn:{s:[],b:['f(x)','|f(x)|'],d:(v,k)=>{const f=t=>t*t/2-t-1,r=Math.sqrt(3);return k?{c:[[t=>Math.abs(f(t)),'r'],[f,'b',1-r,1+r,1]],p:[[1,1.5,'','o'],[1,-1.5,'S','k',1,12,18]]}:{c:[[f,'b']],p:[[1,-1.5,'S','k',1,12,18]]}},y:(_,k)=>k?'The part under the x-axis goes up':'C: under the x-axis between the two zeros'},

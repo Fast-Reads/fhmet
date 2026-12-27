@@ -140,7 +140,7 @@ def draw(name,k,seen):
         seen.add(q+c);o.append([[q,c,*w,r[3]],r[4] if len(r)>4 else None])
     return o
 EX={};WX={};SV={};SM={};MD={}
-exec(RD('content.py'));UNITS=[UNIT];exec(RD('content2.py'));UNITS.append(UNIT);XTRA='';exec(RD('content3.py'));UNITS.append(UNIT)
+exec(RD('content.py'));UNITS=[UNIT];exec(RD('content2.py'));UNITS.append(UNIT);XTRA='';exec(RD('content3.py'))
 for K,LV in QS.items():
     seen=set();EX[K]=[];SM[K]={};SV[K]=[];fam={}
     def famo(g):
@@ -173,10 +173,14 @@ for K in WX:
         if q['t']=='f' and q['a'][0][0]=='@':AFX.append(f"sp{len(AFX)}:x=>{q['a'][0][1:]}");q['a'][0]=f'sp{len(AFX)-1}'
 XTRA+='Object.assign(AF,{'+','.join(AFX)+'});\n'
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-js='/*SPACE-START  Units: Space, Vectors in space, Exam methods. Made by space/build.py. Do not edit here. */\n'+RD('fig.js')+f"C[0].u.push({','.join(map(J,UNITS))});\nObject.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js')+f"C[0].u.push({','.join(map(J,UNITS))});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
 F=sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'..','index.html');s=open(F,encoding='utf-8').read()
 s=re.sub(r"/\*SPACE-START.*?/\*SPACE-END\*/\n",'',s,flags=re.S).replace("if(k==='S')return SPF(p);",'')
-for a,b in(("if(k==='P'||k==='p')return plot(","if(k==='S')return SPF(p);if(k==='P'||k==='p')return plot("),("const lesson=(c,u,l)=>",js+"const lesson=(c,u,l)=>")):
+MOVE=RD('move.js').strip()+'\n'
+UG="${u.g?`<p class=\"ug\">${u.g}</p>`:''}";CSS='.ug{font-weight:700;font-size:20px;margin:26px 0 12px;color:var(--c)}.unit .sq{flex-wrap:wrap;justify-content:flex-end;max-width:104px;flex:none}.unit summary h2{min-width:0}\n'
+s=s.replace(UG,'');s=re.sub(r'\.ug\{font-weight.*\n','',s)
+s=re.sub(r"/\*MOVE\*/.*\n",'',s)
+for a,b in(("if(k==='P'||k==='p')return plot(","if(k==='S')return SPF(p);if(k==='P'||k==='p')return plot("),("const lesson=(c,u,l)=>",js+"const lesson=(c,u,l)=>"),("const KEY='fhemet-v1',",MOVE+"const KEY='fhemet-v1',"),("<details class=\"unit\" id=\"u${i}\"",UG+"<details class=\"unit\" id=\"u${i}\""),("</style>\n<dialog",CSS+"</style>\n<dialog")):
     assert s.count(a)==1,(s.count(a),a);s=s.replace(a,b)
 open(F,'w',encoding='utf-8').write(s)
 if os.environ.get('DUMP'):json.dump(WX,open(os.environ['DUMP'],'w'),ensure_ascii=False)

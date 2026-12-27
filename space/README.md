@@ -1,4 +1,8 @@
-# Units "Space", "Vectors in space" and "Exam methods" (Math)
-`content.py`, `content2.py`, `content3.py`: lessons and questions, one file per unit. `build.py`: question makers (answers are computed). `fig.js`: space drawings. `xp.js`: moving drawings. `abs.json`, `abs.js`: lesson "Graphs with |x|".
-Unit numbers used: 20, 21, 22.
-**After every new build of index.html, run:** `python3 space/build.py`. It puts the units back in the page. Running it twice changes nothing. `probability/build.py` also runs it at the end.
+# Units "Space" and "Vectors in space", and 4 lessons in other units (Math)
+- `content.py`, `content2.py`: the two units (numbers 20 and 21).
+- `content3.py`: Roots of a cubic (in Quadratic equations), Tangent from a point and Biggest and smallest (in Derivatives), Graphs with |x| (in Graph problems). `PLACE` says where each one goes. Lesson numbers used: 6-21, 1-21, 1-22, 4-21.
+- `order.js`: **the order of all the units** and their group names.
+- `move.js`: keeps old links and saved scores of these 4 lessons working.
+- `build.py`: question makers (answers are computed). `fig.js`, `xp.js`: drawings. `abs.json`, `abs.js`: lesson "Graphs with |x|".
+
+**After every new build of index.html, run:** `python3 probability/build.py`. It puts Probability and all of this back in the page. Running it twice changes nothing.
