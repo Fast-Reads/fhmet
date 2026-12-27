@@ -54,3 +54,7 @@ if __name__=='__main__':
     s=s.replace(m[0],'').replace(h,h+m[0])
     open(f,'w',encoding='utf-8').write(s)
     print('ok',{k:[len(z or []) for z in v] for k,v in EX.items()},round(len(js)/1000),'KB')
+    # the space units go back in the page too
+    sp=os.path.join(H,'..','space','build.py')
+    if os.path.exists(sp):
+        import subprocess;subprocess.run([sys.executable,sp,os.path.abspath(f)],check=True)

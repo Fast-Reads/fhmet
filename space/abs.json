@@ -1,0 +1,1585 @@
+{
+"EX": [
+[
+[
+"Blue: f. Which curve is |f(x)|?[[P oq158 0]]",
+"[[p oq159 0]]",
+"[[p oq160 0]]",
+"[[p oq161 0]]",
+"[[p oq162 0]]",
+[
+"The part under the x-axis goes up",
+"The rest stays"
+],
+"|f(x)|"
+],
+[
+"Blue: f. Which curve is f(|x|)?[[P oq158 0]]",
+"[[p oq160 0]]",
+"[[p oq159 0]]",
+"[[p oq161 0]]",
+"[[p oq162 0]]",
+[
+"Keep x ≥ 0",
+"Mirror in the y-axis"
+],
+"f(|x|)"
+],
+[
+"Blue: f. Which curve is −f(x)?[[P oq158 0]]",
+"[[p oq161 0]]",
+"[[p oq159 0]]",
+"[[p oq160 0]]",
+"[[p oq162 0]]",
+[
+"Turn everything: up becomes down"
+],
+"−f(x) and f(−x)"
+],
+[
+"Blue: f. Which curve is f(−x)?[[P oq158 0]]",
+"[[p oq162 0]]",
+"[[p oq159 0]]",
+"[[p oq160 0]]",
+"[[p oq161 0]]",
+[
+"Mirror in the y-axis: left and right change"
+],
+"−f(x) and f(−x)"
+],
+[
+"Blue: f. Which curve is |f(x)|?[[P oq163 0]]",
+"[[p oq164 0]]",
+"[[p oq165 0]]",
+"[[p oq166 0]]",
+"[[p oq167 0]]",
+[
+"Under the axis: x < 2",
+"It goes up: V"
+],
+"|f(x)|"
+],
+[
+"Blue: f. Which curve is f(|x|)?[[P oq163 0]]",
+"[[p oq165 0]]",
+"[[p oq164 0]]",
+"[[p oq166 0]]",
+"[[p oq167 0]]",
+[
+"Keep x ≥ 0: starts at −2",
+"Mirror: V under"
+],
+"f(|x|)"
+],
+[
+"Blue: f. Which curve is |f(x)|?[[P oq139 0]]",
+"[[p oq168 0]]",
+"[[p oq169 0]]",
+"[[p oq170 0]]",
+"[[p oq171 0]]",
+[
+"All the parts under the axis go up"
+],
+"|f(x)|"
+],
+[
+"g(x) = |f(x)|. g(x) is:",
+"always ≥ 0",
+"always even",
+"always > 0",
+"always increasing",
+[
+"| | is never negative"
+],
+"|f(x)|"
+],
+[
+"g(x) = f(|x|). g is:",
+"even",
+"odd",
+"≥ 0",
+"increasing",
+[
+"g(−x) = f(|−x|) = g(x)"
+],
+"f(|x|)"
+],
+[
+"f(2) = −5. |f(2)| = ?",
+"$5$",
+"$−5$",
+"$2$",
+"$0$",
+[
+"Under the axis: goes up"
+],
+"|f(x)|"
+],
+[
+"g(x) = f(|x|), f(3) = 4, f(−3) = 9. g(−3) = ?",
+"$4$",
+"$9$",
+"$−4$",
+"$−9$",
+[
+"|−3| = 3",
+"f(3) = 4",
+"f(−3) is never used"
+],
+"f(|x|)"
+],
+[
+"For x ≤ −1, |x + 1| = ?",
+"$−x−1$",
+"$x+1$",
+"$x−1$",
+"$1−x$",
+[
+"x + 1 ≤ 0: put a minus",
+"−(x + 1)"
+],
+"Remove | |"
+],
+[
+"For x ≥ 2, |x − 2| = ?",
+"$x−2$",
+"$2−x$",
+"$x+2$",
+"$−x−2$",
+[
+"x − 2 ≥ 0"
+],
+"Remove | |"
+],
+[
+"|x² − 4| = 4 − x² for:",
+"−2 ≤ x ≤ 2",
+"x ≤ −2 or x ≥ 2",
+"every x",
+"x ≤ 2",
+[
+"x² − 4 ≤ 0 between the roots"
+],
+"Remove | |"
+],
+[
+"$f(x)=\\f{x}{x^2+1}$, $g(x)=\\f{|x|}{x^2+1}$. For x ≤ 0:",
+"g = −f",
+"g = f",
+"g(x) = f(−2x)",
+"g = 0",
+[
+"|x| = −x"
+],
+"Remove | |"
+],
+[
+"g = −f for x ≤ 0. The curve of g there is:",
+"the mirror of C in the x-axis",
+"the mirror in the y-axis",
+"the same as C",
+"C moved down",
+[
+"y becomes −y"
+],
+"Remove | |"
+],
+[
+"g = f for x ≥ 1. There the two curves are:",
+"the same",
+"symmetric",
+"parallel",
+"perpendicular",
+[
+"Same values: confounded"
+],
+"Remove | |"
+],
+[
+"The min of |f(x)| when C cuts the x-axis:",
+"$0$",
+"the min of f",
+"the max of f",
+"no min",
+[
+"|f| ≥ 0 and = 0 at the zeros"
+],
+"|f(x)|"
+],
+[
+"|f(x)| has a corner where:",
+"C crosses the x-axis",
+"f′ = 0",
+"x = 0",
+"C has a max",
+[
+"The curve goes up again suddenly"
+],
+"|f(x)|"
+],
+[
+"f is ≥ 0 on ℝ. Then |f(x)| is:",
+"the same curve as f",
+"the mirror of f",
+"f(|x|)",
+"always even",
+[
+"Nothing under the axis"
+],
+"|f(x)|"
+]
+],
+[
+[
+"$g(x)=x^2−4|x|+3$. Its curve:",
+"[[p oq172 0]]",
+"[[p oq173 0]]",
+"[[p oq174 0]]",
+"[[p oq175 0]]",
+[
+"g(x) = f(|x|): even",
+"For x ≥ 0: x² − 4x + 3, zeros 1 and 3",
+"Mirror: −1 and −3"
+]
+],
+[
+"$g(x)=|x^2−4x+3|$. Its curve:",
+"[[p oq173 0]]",
+"[[p oq172 0]]",
+"[[p oq176 0]]",
+"[[p oq177 0]]",
+[
+"|f|: the part between 1 and 3 goes up",
+"Not even"
+]
+],
+[
+"g(x) = |x + 1|(3x² − 3x − 1) and f(x) = (x + 1)(3x² − 3x − 1). g = −f for:",
+"x ≤ −1",
+"x ≥ −1",
+"f(x) ≤ 0",
+"x ≤ 0",
+[
+"Only |x + 1| matters",
+"x + 1 ≤ 0"
+]
+],
+[
+"f(x) = (x + 1)(3x² − 3x − 1). Expand f(x):",
+"$3x^{3}−4x−1$",
+"$3x^{3}−4x+1$",
+"$3x^{3}−6x^{2}−4x−1$",
+"$3x^{3}−3x−1$",
+[
+"3x³ − 3x² − x + 3x² − 3x − 1"
+]
+],
+[
+"$g(x)=\\f{2x^2−4x+2}{|2x+3|}$, $f(x)=\\f{2x^2−4x+2}{2x+3}$. g = f for:",
+"$x>−\\f{3}{2}$",
+"$x<−\\f{3}{2}$",
+"$x>0$",
+"every x",
+[
+"2x + 3 > 0"
+]
+],
+[
+"$g(x)=\\f{2x^2−4x+2}{|2x+3|}$. The curve of g is always:",
+"above or on the x-axis",
+"below the x-axis",
+"even",
+"the same as f",
+[
+"2(x − 1)² ≥ 0 and |…| > 0"
+]
+],
+[
+"$f(x)=\\f{x^2−4}{x−1}$, $g(x)=\\f{|x^2−4|}{x−1}$. g = −f for:",
+"−2 ≤ x ≤ 2, x ≠ 1",
+"x ≤ −2 or x ≥ 2",
+"x < 1",
+"x ≤ 0",
+[
+"x² − 4 ≤ 0"
+]
+],
+[
+"$f(x)=\\f{x^2−4}{x−1}$, $g(x)=\\f{|x^2−4|}{x−1}$. Is g = |f|?",
+"No: g(0) = −4",
+"Yes",
+"Yes, for every x > 0",
+"No: g is never defined",
+[
+"|f| ≥ 0",
+"g(0) = 4 ÷ (−1) = −4",
+"The | | is only on the top"
+]
+],
+[
+"Blue: f. Red: g. Then g(x) =?[[P oq178 0]]",
+"|x|(x²/4 − 1)",
+"|f(x)|",
+"−f(x)",
+"f(x) + 1",
+[
+"x ≥ 0: same",
+"x ≤ 0: mirror in the x-axis",
+"Here it is also f(|x|)"
+]
+],
+[
+"Blue: f. Which is |f|?[[P oq179 0]]",
+"[[p oq180 0]]",
+"[[p oq181 0]]",
+"[[p oq182 0]]",
+"[[p oq183 0]]",
+[
+"Between −1 and 1: under the axis, goes up"
+]
+],
+[
+"$f(x)=\\f{x−1}{x+1}$. f(|x|) has a vertical asymptote:",
+"no",
+"x = −1",
+"x = 1",
+"x = 0",
+[
+"|x| + 1 is never 0"
+]
+],
+[
+"f(x) = x² − 2x. The equation f(|x|) = 0:",
+"−2, 0, 2",
+"0, 2",
+"−2, 2",
+"0",
+[
+"|x| = 0 or |x| = 2"
+]
+],
+[
+"f has the zeros −1 and 3 (∪). f(|x|) has the zeros:",
+"−3 and 3",
+"−1, 1, −3, 3",
+"−1 and 3",
+"3 only",
+[
+"|x| = 3",
+"|x| = −1 is impossible"
+]
+],
+[
+"f(x) = x − 1. |f(|x|)| = ||x| − 1| is:",
+"[[p oq184 0]]",
+"[[p oq185 0]]",
+"[[p oq186 0]]",
+"[[p oq187 0]]",
+[
+"First f(|x|) = |x| − 1",
+"Then the part under the axis goes up: W"
+]
+],
+[
+"Local extrema of ||x| − 1|:",
+"2 min and 1 max",
+"1 min",
+"1 max and 1 min",
+"3 min",
+[
+"Min 0 at ±1",
+"Max 1 at 0"
+]
+],
+[
+"Find the mistake: $g(x)=|x−2|·x$<br>① x ≥ 2: g = x² − 2x<br>② x ≤ 2: g = 2x − x²<br>③ g is |x² − 2x|",
+"step ③",
+"step ①",
+"step ②",
+"no mistake",
+[
+"At x = −1: g = −3, not 3",
+"Only x − 2 has the | |"
+]
+],
+[
+"$g(x)=\\r{|x|}$. Its curve is:",
+"[[p oq313 0]]",
+"[[p oq314 0]]",
+"[[p oq315 0]]",
+"[[p oq253 0]]",
+[
+"x ≥ 0: √x",
+"Mirror in the y-axis"
+]
+],
+[
+"$g(x)=\\f{1}{|x|}$. Its curve is:",
+"[[p oq316 0]]",
+"[[p oq317 0]]",
+"[[p oq318 0]]",
+"[[p oq252 0]]",
+[
+"Even",
+"Two parts, always over the x-axis"
+]
+],
+[
+"$g(x)=|\\r{x}−1|$. For 0 < x < 1, g(x) = ?",
+"$1−\\r{x}$",
+"$\\r{x}−1$",
+"$\\r{x}+1$",
+"$\\r{1−x}$",
+[
+"√x < 1 there",
+"√x − 1 < 0: change the sign"
+]
+],
+[
+"f has a max 5 at x = −2 and a min −1 at x = 3. |f| has:",
+"a local max 1 at x = 3",
+"a min −1 at x = 3",
+"a max 5 at x = 2",
+"no extremum at 3",
+[
+"The min under the axis becomes a top"
+]
+]
+],
+[
+[
+"f(|x|) for a function with f′(0) ≠ 0. At x = 0:",
+"a corner",
+"a smooth max",
+"a hole",
+"a vertical tangent",
+[
+"Slopes f′(0) and −f′(0)"
+]
+],
+[
+"f has 3 zeros: −2, 1, 4. f(|x|) has how many zeros?",
+"4",
+"3",
+"6",
+"2",
+[
+"|x| = 1: ±1",
+"|x| = 4: ±4",
+"|x| = −2: no"
+]
+],
+[
+"f(x) = x³ − 3x. Number of zeros of |f(x)| − 1:",
+"6",
+"3",
+"4",
+"2",
+[
+"f = 1: 3 solutions",
+"f = −1: 3 solutions"
+]
+],
+[
+"f(x) = x² − 4x + 3. $|f(x)|=m$ has 4 solutions when:",
+"$0<m<1$",
+"$m>1$",
+"$m=1$",
+"$m>0$",
+[
+"min f = −1 becomes a top 1"
+]
+],
+[
+"f(x) = x² − 4x + 3. $f(|x|)=m$ has 4 solutions when:",
+"$−1<m<3$",
+"$0<m<1$",
+"$m>3$",
+"$m=3$",
+[
+"Even: W. Mins −1, middle top f(0) = 3"
+]
+],
+[
+"f(x) = x² − 4x + 3. $f(|x|)=3$ has:",
+"3 solutions: 0, 4, −4",
+"2 solutions",
+"4 solutions",
+"1 solution",
+[
+"x² − 4|x| = 0"
+]
+],
+[
+"f(x) = x² − 4x + 3. |f(|x|)| has how many corners?",
+"5",
+"4",
+"2",
+"3",
+[
+"At 0 and at the zeros ±1, ±3[[P oq196 0]]"
+]
+],
+[
+"g(x) = |x − 1|(x + 2). g has a local max at:",
+"$\\f{−1}{2}$",
+"$1$",
+"$−2$",
+"$\\f{1}{2}$",
+[
+"x < 1: g = −(x − 1)(x + 2) = −x² − x + 2",
+"g′ = −2x − 1"
+]
+],
+[
+"g(x) = |x − 1|(x + 2). g has a local max at x = −½ and a local min at x = 1. Their y:",
+"max 9/4, min 0",
+"max 2, min −1",
+"max 9/4, min −9/4",
+"max 0, no min",
+[
+"g(−½) = (3/2)(3/2)",
+"min at the corner x = 1"
+]
+],
+[
+"$g(x)=\\f{(x−1)^2}{|x+1|}$. The asymptotes:",
+"x = −1, y = x − 3, y = −x + 3",
+"x = −1, y = x − 3",
+"x = −1, y = |x|",
+"x = −1 only",
+[
+"$\\f{(x−1)^2}{x+1}=x−3+\\f{4}{x+1}$",
+"Left side: the opposite"
+]
+],
+[
+"C is above (d): y = x for every x. Then |f(x)| ≥ ?",
+"x",
+"|x|",
+"f(x) − x",
+"0 only",
+[
+"|f| ≥ f ≥ x",
+"(|f| ≥ |x| can be false: f(−5) = 0)"
+]
+],
+[
+"|f(x)| = f(x) for every x means:",
+"f(x) ≥ 0",
+"f is even",
+"f(x) > 1",
+"f is increasing",
+[
+"Nothing under the axis"
+]
+],
+[
+"|f(x)| = f(|x|) for every x. Which f works?",
+"$f(x)=x^2$",
+"$f(x)=x−1$",
+"$f(x)=−x$",
+"$f(x)=x^2−1$",
+[
+"x²: both give x²",
+"x − 1 at 0: 1 and −1"
+]
+],
+[
+"f odd. The curve of f(|x|) for x ≤ 0 is:",
+"−f(x)",
+"f(x)",
+"|f(x)|",
+"0",
+[
+"f(|x|) = f(−x) = −f(x)"
+]
+],
+[
+"The curve |x| + |y| = 2 is:",
+"a square",
+"a circle",
+"a V",
+"two lines",
+[
+"y = ±(2 − |x|)[[P oq197 0]]"
+]
+],
+[
+"$g(x)=x+|x−2|$. For x ≤ 2, g is:",
+"constant: 2",
+"2x − 2",
+"x",
+"decreasing",
+[
+"x + 2 − x"
+]
+],
+[
+"$g(x)=x^2−2|x−1|$. g′(1⁻) and g′(1⁺):",
+"4 and 0",
+"2 and 2",
+"0 and 4",
+"−2 and 2",
+[
+"x < 1: x² + 2x − 2, slope 4",
+"x > 1: x² − 2x + 2, slope 0"
+]
+],
+[
+"$g(x)=x^2−2|x−1|$: g′(1⁻) = 4 and g′(1⁺) = 0. Is x = 1 an extremum?",
+"No: ↗ then flat start of ↗",
+"Yes, a max",
+"Yes, a min",
+"g(1) does not exist",
+[
+"Slope 4 before",
+"After 1: 2x − 2 > 0",
+"Always up"
+]
+],
+[
+"How many solutions has |x² − 1| = x + 1?[[P oq198 0]]",
+"3",
+"2",
+"1",
+"4",
+[
+"x + 1 = 0: x = −1",
+"|x − 1| = 1: x = 0 and x = 2"
+]
+],
+[
+"$|x−3|+|x+1|≥k$ for every x. The biggest k:",
+"$4$",
+"$2$",
+"$3$",
+"$0$",
+[
+"Between −1 and 3 the sum is the distance: 4"
+]
+]
+],
+null,
+[
+{
+"t": "g",
+"q": "C: y = f(x) is here. Match.[[P oq295 0]]",
+"A": [
+"f(x)",
+"|f(x)|",
+"f(|x|)",
+"−f(x)"
+],
+"B": [
+"[[p oq295 0]]",
+"[[p oq296 0]]",
+"[[p oq297 0]]",
+"[[p oq298 0]]"
+],
+"s": [
+"|f|: the part under the axis goes up",
+"f(|x|): copy the right side to the left",
+"−f: turn all"
+]
+},
+{
+"t": "z",
+"q": "Tap the parts of C that <b>move</b> when you draw |f(x)|.",
+"g": "oq299",
+"p": [
+-1,
+3
+],
+"a": [
+1
+],
+"s": [
+"Only the part under the x-axis moves",
+"Between −1 and 3"
+]
+},
+{
+"t": "f",
+"q": "x < 3. Write |x − 3| + 2x with no bars.",
+"a": [
+"ok70",
+"x+3"
+],
+"s": [
+"x − 3 < 0: |x − 3| = 3 − x",
+"3 − x + 2x",
+"= x + 3"
+],
+"c": [
+[
+"eq",
+"right for x < 3",
+"ok70",
+-9,
+3
+]
+],
+"l": "= "
+},
+{
+"t": "f",
+"q": "f(x) = x² − 5x + 1. Write f(|x|) for x < 0.",
+"a": [
+"ok71",
+"x^{2}+5x+1"
+],
+"s": [
+"x < 0: |x| = −x",
+"(−x)² − 5(−x) + 1",
+"= x² + 5x + 1"
+],
+"l": "$f(|x|)=$"
+},
+{
+"t": "p",
+"q": "C: y = f(x). Tap the points that are on the curve of |f(x)|.",
+"g": "oq273",
+"p": [
+[
+0,
+-2
+],
+[
+0,
+2
+],
+[
+1,
+1.5
+],
+[
+1,
+-1.5
+],
+[
+3,
+2.5
+],
+[
+-2,
+0
+]
+],
+"a": [
+1,
+2,
+4,
+5
+],
+"s": [
+"Under the axis: y changes sign: (0, 2), (1, 1.5)",
+"Over or on the axis: no change",
+"A curve of |f| is never under the axis"
+]
+},
+{
+"t": "n",
+"q": "f(x) = 0 has the solutions −4, 1 and 3. How many solutions has f(|x|) = 0? And |f(x)| = 0?",
+"a": [
+[
+"$a=$",
+4,
+"4"
+],
+[
+"$b=$",
+3,
+"3"
+]
+],
+"s": [
+"|x| = 1: ±1. |x| = 3: ±3. |x| = −4: impossible. So 4",
+"|f| = 0 is f = 0: 3"
+]
+},
+{
+"t": "m",
+"q": "The blue curve is y = |x² − 4|/2. Move the line y = m until there are exactly 3 common points.",
+"m": [
+"m",
+-1,
+4,
+0.5,
+1
+],
+"g": "om20",
+"a": [
+2
+],
+"w": "m = 2",
+"s": [
+"m > 2: 2 points. 0 < m < 2: 4 points",
+"At the middle top y = 2: 3 points"
+]
+},
+{
+"t": "n",
+"q": "This is |f(x)|, with f(x) = x² + bx + c and f(0) < 0. Find b and c.[[P oq300 0]]",
+"a": [
+[
+"$b=$",
+-1,
+"−1"
+],
+[
+"$c=$",
+-2,
+"−2"
+]
+],
+"s": [
+"Zeros −1 and 2",
+"f(x) = (x + 1)(x − 2)",
+"= x² − x − 2"
+]
+},
+{
+"t": "c",
+"q": "Tap ALL that is true for every f.",
+"o": [
+[
+"The curve of f(|x|) has the y-axis as axis",
+1
+],
+[
+"|f(x)| ≥ 0",
+1
+],
+[
+"f(|x|) = f(x) for x ≥ 0",
+1
+],
+[
+"|f(x)| is even",
+0
+],
+[
+"f(|x|) ≥ 0",
+0
+],
+[
+"|f(x)| = f(|x|)",
+0
+]
+],
+"s": [
+"f(|x|) is even",
+"|f| is never negative",
+"They are two different ideas"
+]
+},
+{
+"t": "o",
+"q": "Draw y = | |x| − 2 |, step by step.",
+"l": [
+"Draw y = x − 2",
+"Keep x ≥ 0 and mirror it: y = |x| − 2",
+"Turn up the part under the x-axis",
+"You get a W: zeros −2 and 2, top (0, 2)"
+],
+"s": [
+"First the inside |x|, then the outside |…|"
+]
+},
+{
+"t": "f",
+"q": "f(x) = |x − 1| + |x + 1|. Write f(x) with no bars for x > 1.",
+"a": [
+"ok24",
+"2x"
+],
+"s": [
+"x > 1: the two insides are positive",
+"x − 1 + x + 1 = 2x"
+],
+"c": [
+[
+"eq",
+"right for x > 1",
+"ok24",
+1,
+9
+]
+]
+},
+{
+"t": "n",
+"q": "|x² − 4x| = m has exactly 3 solutions. Find m.",
+"a": [
+[
+"$m=$",
+4,
+"4"
+]
+],
+"s": [
+"|x² − 4x|: the part between 0 and 4 goes up",
+"Its top: |f(2)| = 4",
+"y = 4: touches the top and cuts two times"
+]
+},
+{
+"t": "t",
+"q": "Fill the signs of u(x) = |x| − 2.",
+"x": [
+"−∞",
+"−2",
+"2",
+"+∞"
+],
+"s_": 0,
+"z": [
+"",
+"0",
+"0",
+""
+],
+"f": null,
+"k": [],
+"s": [
+"|x| = 2: x = ±2",
+"Far away: +",
+"Between: −"
+],
+"n": "u(x)",
+"sg": [
+"+",
+"−",
+"+"
+]
+},
+{
+"t": "n",
+"q": "f(|x|) = m has 4 solutions when p < m < q. f has this table. Find p and q.[[T ot2 0]]f(0) = 1.",
+"a": [
+[
+"$p=$",
+-3,
+"−3"
+],
+[
+"$q=$",
+1,
+"1"
+]
+],
+"s": [
+"Right side: from f(0) = 1 down to −3, then up",
+"Two solutions with x > 0 when −3 < m < 1",
+"The mirror gives 2 more"
+]
+},
+{
+"t": "s",
+"q": "Solve |x² − 3x| = 2.",
+"s": [
+"Two cases: x² − 3x = 2 or x² − 3x = −2",
+"x² − 3x − 2 = 0: x = (3 ± √17)/2",
+"x² − 3x + 2 = 0: x = 1 or 2",
+"4 solutions"
+]
+}
+]
+],
+"MD": [
+"# Three mirrors",
+"@ absg",
+"| $g(x)=|f(x)|$ || under the x-axis → mirror up",
+"| $g(x)=f(|x|)$ || keep x ≥ 0, mirror in the y-axis",
+"| $g(x)=−f(x)$ || all C, mirror in the x-axis",
+"| $g(x)=f(−x)$ || all C, mirror in the y-axis",
+"# Method: remove the | |",
+"- Find where the inside is 0",
+"- Inside ≥ 0: take | | away. Compare g with f",
+"- Inside ≤ 0: put a minus. Compare g with f again",
+"- g = f: **same curve**. g = −f: **mirror in the x-axis**",
+"# Example 1",
+"= g(x)=\\f{|x|}{x^2+1},\\quad f(x)=\\f{x}{x^2+1}",
+"- x ≥ 0: g = f, same curve",
+"- x ≤ 0: g = −f, mirror in the x-axis",
+"[[P oq156 0]]",
+"# Example 2",
+"= g(x)=x^2−4|x|+3=f(|x|),\\quad f(x)=x^2−4x+3",
+"- g(−x) = g(x): even. The y-axis is an axis",
+"- x ≥ 0: g = f. Then mirror",
+"[[P oq157 0]]",
+"# Example 3",
+"= g(x)=\\f{|x^2−4|}{x−1},\\quad f(x)=\\f{x^2−4}{x−1}",
+"- x ≤ −2 or x ≥ 2: g = f",
+"- −2 ≤ x ≤ 2: g = −f, mirror in the x-axis",
+"! $|x+1|(3x^2−3x−1)$ is not |f|. Only x + 1 has the | |: g = f for x ≥ −1 and g = −f for x ≤ −1."
+],
+"SV": [
+[
+[
+[
+"$f(x)=x^{2}+3x+5$. For x < 0, f(|x|) = ?",
+"$x^{2}−3x+5$",
+"$x^{2}+3x+5$",
+"$−x^{2}+3x+5$",
+"$−x^{2}−3x−5$",
+[
+"x < 0: |x| = −x",
+"Replace x by −x",
+"$x^{2}−3x+5$"
+]
+],
+[
+"f",
+"ok170",
+"x^{2}−3x+5",
+"$f(|x|)=$"
+]
+],
+[
+[
+"f(x) = 0 has the solutions −5 and 4. How many solutions has f(|x|) = 0?",
+"$2$",
+"$4$",
+"$1$",
+"$3$",
+[
+"We keep only the solutions ≥ 0",
+"Each solution > 0 gives two: x and −x"
+]
+],
+[
+"n",
+2,
+"2",
+""
+]
+],
+[
+[
+"f(x) = 0 has the solutions 3 and 4. How many solutions has f(|x|) = 0?",
+"$4$",
+"$2$",
+"$1$",
+"$3$",
+[
+"We keep only the solutions ≥ 0",
+"Each solution > 0 gives two: x and −x"
+]
+],
+[
+"n",
+4,
+"4",
+""
+]
+],
+[
+[
+"f(x) = 0 has the solutions −5 and 2. How many solutions has f(|x|) = 0?",
+"$2$",
+"$4$",
+"$1$",
+"$3$",
+[
+"We keep only the solutions ≥ 0",
+"Each solution > 0 gives two: x and −x"
+]
+],
+[
+"n",
+2,
+"2",
+""
+]
+],
+[
+[
+"$f(x)=x^{2}+6x−5$. For x < 0, f(|x|) = ?",
+"$x^{2}−6x−5$",
+"$x^{2}+6x−5$",
+"$−x^{2}+6x−5$",
+"$−x^{2}−6x+5$",
+[
+"x < 0: |x| = −x",
+"Replace x by −x",
+"$x^{2}−6x−5$"
+]
+],
+[
+"f",
+"ok171",
+"x^{2}−6x−5",
+"$f(|x|)=$"
+]
+]
+],
+[
+[
+[
+"f(−2) = −3. |f(−2)| = ?",
+"$3$",
+"$−3$",
+"$0$",
+"$−2$",
+[
+"Bars make it +",
+"3"
+]
+],
+[
+"n",
+3,
+"3",
+""
+]
+],
+[
+[
+"x ≥ −5. $|x+5|$ = ?",
+"$x+5$",
+"$−x−5$",
+"$x−5$",
+"$−x+5$",
+[
+"The inside is +: no change"
+]
+],
+[
+"f",
+"ok172",
+"x+5",
+""
+]
+],
+[
+[
+"$|x^{2}+2x−15|=−(x^{2}+2x−15)$ for:",
+"$\\left[−5\\,;\\,3\\right]$",
+"$\\left[3\\,;\\,+∞\\right[$",
+"$\\left]−∞\\,;\\,−5\\right]$",
+"$\\left]−∞\\,;\\,+∞\\right[$",
+[
+"We need the inside ≤ 0",
+"Roots −5 and 3: − between them"
+]
+],
+null
+],
+[
+[
+"f(−3) = −5. |f(−3)| = ?",
+"$5$",
+"$−5$",
+"$0$",
+"$−3$",
+[
+"Bars make it +",
+"5"
+]
+],
+[
+"n",
+5,
+"5",
+""
+]
+],
+[
+[
+"x ≥ −2. $|x+2|$ = ?",
+"$x+2$",
+"$−x−2$",
+"$x−2$",
+"$−x+2$",
+[
+"The inside is +: no change"
+]
+],
+[
+"f",
+"ok74",
+"x+2",
+""
+]
+]
+],
+[
+[
+[
+"f has a max 4 at x = −1 and a min −4 at x = 1. At x = 1, |f| has:",
+"a max 4",
+"a min −4",
+"a min 0",
+"a min 4",
+[
+"f(1) = −4 < 0",
+"This part goes up: the min becomes a max"
+]
+],
+null
+],
+[
+[
+"f has a max 4 at x = −5 and a min −5 at x = 6. At x = 6, |f| has:",
+"a max 5",
+"a min −5",
+"a max 4",
+"a min 5",
+[
+"f(6) = −5 < 0",
+"This part goes up: the min becomes a max"
+]
+],
+null
+],
+[
+[
+"f has a max 7 at x = −1 and a min −7 at x = 4. At x = 4, |f| has:",
+"a max 7",
+"a min −7",
+"a min 0",
+"a min 7",
+[
+"f(4) = −7 < 0",
+"This part goes up: the min becomes a max"
+]
+],
+null
+],
+[
+[
+"f has a max 6 at x = −4 and a min −1 at x = 3. At x = 3, |f| has:",
+"a max 1",
+"a min −1",
+"a max 6",
+"a min 1",
+[
+"f(3) = −1 < 0",
+"This part goes up: the min becomes a max"
+]
+],
+null
+],
+[
+[
+"f has a max 2 at x = −2 and a min −2 at x = 5. At x = 5, |f| has:",
+"a max 2",
+"a min −2",
+"a min 0",
+"a min 2",
+[
+"f(5) = −2 < 0",
+"This part goes up: the min becomes a max"
+]
+],
+null
+]
+]
+],
+"SM": {
+"1": [
+[
+"1.6",
+"1.4",
+"1.3"
+],
+[
+"1.5",
+"1.3",
+"1.2"
+],
+[
+"1.3",
+"1.6",
+"1.5"
+],
+[
+"1.2",
+"1.6",
+"1.5"
+],
+[
+"1.6",
+"1.0",
+"1.3"
+],
+[
+"1.1",
+"1.3",
+"1.2"
+],
+[
+"1.4",
+"1.0",
+"1.3"
+],
+[
+"0",
+10
+],
+[
+"0",
+4
+],
+[
+10
+],
+[
+"0",
+4
+],
+[
+11
+],
+[
+11
+],
+[
+"0",
+12
+],
+[
+"0",
+0
+],
+[
+"0",
+11
+],
+[
+"0",
+11
+],
+[
+"0",
+10
+],
+[
+"0",
+12
+],
+[
+"0",
+10
+]
+],
+"2": [
+[
+"2.1"
+],
+[
+"2.0"
+],
+[
+"0",
+10
+],
+[
+"0",
+20
+],
+[
+"0",
+12
+],
+[
+"0",
+12
+],
+[
+"0",
+12
+],
+[
+"0",
+10
+],
+[
+"0",
+4
+],
+[
+"1.6",
+"1.4",
+"1.0"
+],
+[
+"0",
+0
+],
+[
+"0",
+4
+],
+[
+"0",
+1
+],
+[
+"0",
+4
+],
+[
+"0",
+4
+],
+[
+"0",
+10
+],
+[
+"2.17"
+],
+[
+"2.16"
+],
+[
+"0",
+11
+],
+[
+"0",
+10
+]
+],
+"3": [
+[
+"0",
+4
+],
+[
+"0",
+4
+],
+[
+"0",
+10
+],
+[
+"0",
+10
+],
+[
+"0",
+4
+],
+[
+"0",
+4
+],
+[
+"0",
+0
+],
+[
+"0",
+10
+],
+[
+"0",
+10
+],
+[
+"0",
+11
+],
+[
+"0",
+10
+],
+[
+"0",
+12
+],
+[
+"0",
+4
+],
+[
+"0",
+4
+],
+[
+"0",
+4
+],
+[
+"0",
+12
+],
+[
+"0",
+10
+],
+[
+"0",
+10
+],
+[
+"0",
+11
+],
+[
+"0",
+12
+]
+],
+"5": [
+[],
+[
+"0",
+10
+],
+[
+"0",
+11
+],
+[
+"0",
+0
+],
+[
+"0",
+10
+],
+[
+1
+],
+[
+"0",
+10
+],
+[
+"0",
+10
+],
+[],
+[
+"0",
+1
+],
+[
+"0",
+10
+],
+[
+"0",
+11
+],
+[
+"0",
+1
+],
+[
+"0",
+1
+],
+[
+"0",
+11
+]
+]
+}
+}
