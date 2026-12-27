@@ -140,7 +140,8 @@ def draw(name,k,seen):
         seen.add(q+c);o.append([[q,c,*w,r[3]],r[4] if len(r)>4 else None])
     return o
 EX={};WX={};SV={};SM={};MD={}
-exec(RD('content.py'));UNITS=[UNIT];exec(RD('content2.py'));UNITS.append(UNIT);XTRA='';exec(RD('content3.py'))
+exec(RD('content.py'));UNITS=[UNIT];exec(RD('content2.py'));UNITS.append(UNIT);XTRA='';exec(RD('content3.py'));PH=os.path.join(HERE,'..','physics','')
+for f in sorted(z for z in os.listdir(PH) if re.match(r'content\d+\.py$',z)):exec(open(PH+f,encoding='utf-8').read())
 for K,LV in QS.items():
     seen=set();EX[K]=[];SM[K]={};SV[K]=[];fam={}
     def famo(g):
@@ -173,7 +174,8 @@ for K in WX:
         if q['t']=='f' and q['a'][0][0]=='@':AFX.append(f"sp{len(AFX)}:x=>{q['a'][0][1:]}");q['a'][0]=f'sp{len(AFX)-1}'
 XTRA+='Object.assign(AF,{'+','.join(AFX)+'});\n'
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js')+f"C[0].u.push({','.join(map(J,UNITS))});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js=re.sub(r'([A-Za-z])<sub>(\w+)(?:</sub>|<\\/sub>)',r'$\1_{\2}$',js);assert '<sub' not in js
 F=sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'..','index.html');s=open(F,encoding='utf-8').read()
 s=re.sub(r"/\*SPACE-START.*?/\*SPACE-END\*/\n",'',s,flags=re.S).replace("if(k==='S')return SPF(p);",'')
 MOVE=RD('move.js').strip()+'\n'
