@@ -361,7 +361,7 @@ o_('v and R are known with the time. Find a.','$a_t$ = v′ ; $a_n$ = v² ÷ R ;
 P2('A pulley: R = 0.2 m, ω = 5t (rad/s). At t = 1 s find $a_t$ and $a_n$.',[('$a_t=$',1),('$a_n=$',5)],'$a_t$ = Rθ″ = 0.2 × 5 = 1 ; $a_n$ = Rω² = 0.2 × 25 = 5',g_='ztP'),
 n('From rest on a circle, R = 9 m, $a_t$ = 4 m/s². When is $a_n$ = $a_t$?',1.5,'v = 4t ; 16t² ÷ 9 = 4 ; t = 1.5 s','t ='),
 P2('a = 13 m/s², $a_t$ = 5 m/s², v = 6 m/s. Find $a_n$ and R.',[('$a_n=$',12),('R =',3)],'√(169 − 25) = 12 ; 36 ÷ 12 = 3',g_='ztB'),
-s_(r'$\vec{OM}=t\,\vec i−t^2\,\vec j$. At t = 2 s find v, $a_t$, $a_n$ and R.','v = √(1 + 4t²) = √17 = 4.12 m/s ; $a_t$ = 4t ÷ v = 8 ÷ 4.12 = 1.94 ; a = 2, so $a_n$ = √(4 − 3.76) = 0.485 ; R = 17 ÷ 0.485 = 35 m'),
+s_(r'$\vec{OM}=t\,\vec i−t^2\,\vec j$. At t = 2 s find v, $a_t$, $a_n$ and R.','v = √(1 + 4t²) = √17 = 4.12 m/s ; $a_t$ = 4t ÷ v = 8 ÷ 4.12 = 1.94 ; a = 2, so $a_n$ = √(4 − 3.765) = 0.485 ; R = 17 ÷ 0.485 = 35 m'),
 s_('R = 2 m, s = 0.2t² + 1.2t (m). At t = 2 s find v, $a_t$, $a_n$, a, ω and θ″.','v = 0.4t + 1.2 = 2 m/s ; $a_t$ = 0.4 ; $a_n$ = 4 ÷ 2 = 2 ; a = √(0.16 + 4) = 2.04 m/s² ; ω = 1 rad/s and θ″ = 0.4 ÷ 2 = 0.2 rad/s²'),
 s_('A ball is thrown with $v_0$ = 10 m/s at 60° (g = 10). Find R at the top and at the start.','Top: v = 10 cos 60° = 5 and $a_n$ = g: R = 25 ÷ 10 = 2.5 m ; Start: $a_n$ = g cos 60° = 5 ; R = 100 ÷ 5 = 20 m')]
 WX['physics-20-6']=[

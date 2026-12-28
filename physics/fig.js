@@ -16,6 +16,7 @@ g+=ar(X(0),Y(h0),X(0)+56*Math.cos(A),Y(h0)-56*Math.sin(A),CB,'v₀',al>50?6:0,al
 if(t!==''){const x=X(a*tt),y=Y(h0+b*tt-5*tt*tt),w=b-10*tt,z=Math.min(3,56/Math.max(a,Math.abs(w),1));g+=(a?ar(x,y,x+a*z,y,CG,'vₓ'):'')+(Math.abs(w)*z>7?ar(x,y,x,y-w*z,'#e8630a','vᵧ',10):'')+dot(x,y,7)}
 if(q.includes('S')){const u=b/10;g+=ln(X(a*u),Y(0),X(a*u),Y(h0+b*u/2),CR,2,'5 5')+dot(X(a*u),Y(h0+b*u/2),4.5,CR)+tx(X(a*u),Y(h0+b*u/2)-10,'S',CR)+tx(X(a*u)+14,Y((h0+b*u/2)/2),'H',CR)}if(q.includes('D'))g+=dot(X(a*tf),Y(0),4.5,CR)+tx(X(a*tf),Y(0)+22,'D',CR);if(h0)g+=tx(X(0)-18,Y(h0/2)+6,'h')}
 else if(k==='vu'){const[u,z='']=p.split(';');H=190;g+=ln(70,170,230,170,'#171f5c',2)+ar(110,170,110,18,'#171f5c','z',-14,8,2)+tx(98,184,'O');const y=u==='s'?34:u==='d'?66:120;g+=(u==='s'?tx(182,40,'v = 0'):ar(150,y,150,y+(u==='d'?58:-58),CB,'v',14))+ar(206,70,206,128,CR,'g',14)+dot(150,y,8)}
+else if(PFX[k]){const o=PFX[k](p,{ln,tx,ar,dot,f1});g=o[0];H=o[1]}
 return `<svg class="fig" style="max-width:340px" viewBox="0 0 ${W} ${f1(H)}" role="img" aria-label="Physics figure"><g fill="none">${g}</g></svg>`};
 const NAT=(v,a)=>!a?'a = 0: uniform':!v?'v = 0':v*a>0?ok_('v and a have the same sign: accelerated',1):ok_('v and a have opposite signs: decelerated',0);
 Object.assign(XP,{

@@ -5,6 +5,6 @@
 - `move.js`: keeps old links and saved scores of these 4 lessons working.
 - `build.py`: question makers (answers are computed). `fig.js`, `xp.js`: drawings. `abs.json`, `abs.js`: lesson "Graphs with |x|".
 
-The builder also reads the folder `physics/` (units 20 Motion and 21 Projectiles of Physics). See `physics/README.md`.
+The builder also reads the folder `physics/` (Physics units 20 to 31). See `physics/README.md`.
 
 **After every new build of index.html, run:** `python3 probability/build.py`. It puts Probability and all of this back in the page. Running it twice changes nothing.
