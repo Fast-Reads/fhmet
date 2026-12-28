@@ -42,6 +42,9 @@ for k in range(1,7):
         a,b=map(int,ref.split('.'));SM[K]['5'].append([fam[(a,b)]*10] if (a,b) in fam else fam[('F',a,b)][:3])
 if __name__=='__main__':
     f=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'..','index.html');s=open(f,encoding='utf-8').read()
+    sys.path.insert(0,os.path.join(H,'..','space'));import clear as CL
+    PLG=[];CL.walk(EX,0,PLG);CL.walk(SV,0,PLG)
+    if os.environ.get('PLOG'):json.dump(PLG,open(os.environ['PLOG'],'w'),ensure_ascii=False)
     js=open(os.path.join(H,'unit.js'),encoding='utf-8').read()
     for n,o in(('MD',MD),('EX',EX),('SV',SV),('SM',SM)):js=js.replace(f'__{n}__',json.dumps(o,ensure_ascii=False).replace('</','<\\/'))
     if '/*PROB-START' in s:s=s[:s.index('/*PROB-START')]+s[s.index('/*PROB-END*/')+13:]

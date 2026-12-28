@@ -8,3 +8,7 @@
 The builder also reads the folder `physics/` (Physics units 20 to 31). See `physics/README.md`.
 
 **After every new build of index.html, run:** `python3 probability/build.py`. It puts Probability and all of this back in the page. Running it twice changes nothing.
+
+## Clear questions
+Every question is a full sentence: it says what we know (the curve, the line, the point) and what to find. No "Domain:", "m = ?" or "Common tangent:".
+`clear.py` turns short questions into sentences when we build (Space, Physics 20 to 31, Probability). The older lessons in `index.html` are already written this way: write new questions there as full sentences.
