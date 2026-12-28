@@ -185,10 +185,12 @@ we have the slope m || solve f′(x) = m to find x
 "tangent to the x-axis" || f(a) = 0 and f′(a) = 0
 the tangent passes through a point that is not on C || go to the lesson Tangent from a point
 == math-1-21
-$f(x_A)=y_A$: A is on C || the slope is $f'(x_A)$
-A is not on C, f has degree 2, we want the slope or the equation || **Way 1**: slope s, then Δ = 0
-A is not on C, and we want the x where it touches || **Way 2**: t is the x of M
-A is not on C, and f does not have degree 2 || **Way 2** only
+always || put the x of A in f. Look at the y of A
+the same number || A is on the curve. The slope is $f'(x_A)$
+not the same number, and we want the **slope** or the **equation** (degree 2) || way 1: slope s, then Δ = 0
+not the same number, and we want the **x where it touches** || way 2: t is this x
+f does not have degree 2 || way 2 only
+we have t, and want the point M || put t in f. This gives y
 == math-1-7
 is f differentiable at a? || first check: is f continuous at a?
 f is not continuous at a || not differentiable. Stop
@@ -200,15 +202,20 @@ the slope → ∞ || not differentiable: vertical tangent
 "study the variation" || find f′, solve f′ = 0, then make the sign table
 f′ > 0 || f goes up ↗
 f′ < 0 || f goes down ↘
+f′(x) = 0 || the tangent is horizontal: maybe a max or a min. Look at the sign
 f′ = 0, and the sign goes + then − || max
 f′ = 0, and the sign goes − then + || min
 f′ = 0, and the sign does not change || no max, no min
 a number is not in the domain || double bar in the table
-"f has a max equal to 10 at x = 2" || write f′(2) = 0 and f(2) = 10
+we have the x of the max or the min || **substitute**: put x in **f**. The y is the max or the min
+"the minimum is −1" || y = −1
+"the minimum is −1, at x = 2" || f(2) = −1 and f′(2) = 0
+! The min and the max are always a y. x is only the place.
 == math-1-22
 "the biggest" or "the smallest" || write this quantity with one letter, then derive
 there are two letters || use the condition to remove one
-the derivative is ready || solve: derivative = 0
+the derivative is ready || solve: derivative = 0. This gives the length x or w
+"find the biggest area" || **substitute**: put this length in the area
 the sign goes + then − || max
 the sign goes − then + || min
 the letter is a length || it must be > 0. Throw away the others
@@ -235,7 +242,8 @@ f(x) − y = 0 || they meet
 a tangent at a || factor $(x−a)^2$: it is never negative. Look at the other part
 two curves || study the sign of f(x) − g(x)
 == math-3-3
-we want the vertex || $x_S=−\f{b}{2a}$, then $y_S=f(x_S)$
+we want the vertex || $x_S=−\f{b}{2a}$, then put it in f to find $y_S$
+"the minimum is −1" || $y_S=−1$
 a > 0 || open up ∪: S is a min
 a < 0 || open down ∩: S is a max
 we want the number of points on the x-axis || Δ > 0: 2. Δ = 0: 1. Δ < 0: 0
