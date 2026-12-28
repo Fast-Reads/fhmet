@@ -180,7 +180,19 @@ def walk(o,phys=0,seen=None):
     elif isinstance(o,list):
         if len(o)>5 and isinstance(o[0],str) and isinstance(o[1],str) and isinstance(o[5],list):
             w=clear(o[0],o[1],phys)
+            if not phys:w=curve(w)
             if seen is not None:seen.append((o[0],w,o[1]))
             o[0]=w
         else:
             for v in o:walk(v,phys,seen)
+
+def curve(t):
+    # "C" alone, not explained -> "the curve of f"
+    if re.search(r'A, B, C|Cube|etrahedron|point C|C\(|C is not on|C is the curve|curve C|parabola C|line C|C: ',t):return t
+    n='the curve'+(' of f' if re.search(r'(?<![a-z])f(?![a-z])',t) else '')
+    o='';last=0
+    for m in re.finditer(r"(?<![\w$(\[{,/′])C(?![\w₁₂(,\])°'′{_}:])",t):
+        if t.count('$',0,m.start())%2:continue
+        a=t[:m.start()];cap=not a or re.search(r'(?:[.?!] |<br>)$',a)
+        o+=t[last:m.start()]+(n[0].upper()+n[1:] if cap else n);last=m.end()
+    return o+t[last:]
