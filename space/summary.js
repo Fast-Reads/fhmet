@@ -1,0 +1,1 @@
+const sumT=k=>mdB(SUMS[k]),sumS=k=>SUMS[k]&&k!=='math-1-21'?`<section class="sum"><h2>Summary: what do I do?</h2>${sumT(k)}</section>`:'',sumX=k=>SUMS[k]?`<details class="ms sum"><summary><span>Summary: what do I do?</span>${I.d}</summary>${sumT(k)}</details>`:'';

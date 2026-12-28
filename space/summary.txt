@@ -1,0 +1,745 @@
+== math-6-1
+no $x^2$ (a = 0) || not quadratic: solve bx + c = 0
+a + b + c = 0 || the roots are 1 and $\f{c}{a}$. No Δ needed
+a − b + c = 0 || the roots are −1 and $−\f{c}{a}$. No Δ needed
+b is even || use $Δ'=b'^2−ac$, with $b'=\f{b}{2}$
+all the other cases || use $Δ=b^2−4ac$
+Δ > 0 || 2 roots: $\f{−b±\r{Δ}}{2a}$
+Δ = 0 || 1 double root: $−\f{b}{2a}$
+Δ < 0 || no real root. Stop
+== math-6-2
+we have the equation, and want S and P || $S=−\f{b}{a}$ and $P=\f{c}{a}$
+we have the two roots, and want the equation || find S and P, then write $x^2−Sx+P=0$
+we know one root, and want the other || $x''=S−x'$, or $x''=\f{P}{x'}$
+we want the signs, and P < 0 || one root −, one root +
+we want the signs, and P > 0 || first check Δ ≥ 0. Then look at S: S > 0, two +. S < 0, two −
+we see $x'^2+x''^2$ || write $S^2−2P$
+we see $\f{1}{x'}+\f{1}{x''}$ || write $\f{S}{P}$
+== math-6-3
+Δ > 0 || outside the roots: sign of a. Between the roots: the opposite sign
+Δ = 0 || sign of a everywhere, and 0 at the root
+Δ < 0 || sign of a everywhere
+f(x) > 0 || take the parts with +, open brackets
+f(x) < 0 || take the parts with −, open brackets
+f(x) ≥ 0 or f(x) ≤ 0 || the same parts, but the roots are in: closed brackets
+"for every x, f(x) > 0" || we need Δ < 0 and a > 0
+"for every x, f(x) < 0" || we need Δ < 0 and a < 0
+== math-6-4
+$x^4$ and $x^2$ || put $X=x^2$
+x and $\r{x}$ || put $X=\r{x}$, with X ≥ 0
+we find X > 0, and $X=x^2$ || two roots: $\r{X}$ and $−\r{X}$
+we find X < 0 || throw it away
+$x^n−a^n$ || factor with (x − a)
+we know that f(p) = 0 || factor with (x − p)
+! X is not the answer. Go back to x at the end.
+== math-6-21
+the sum of the coefficients is 0 || 1 is a root
+the sum is not 0 || try the divisors of the last number, + and −
+f(p) = 0 || p is a root: divide by (x − p)
+f(p) ≠ 0 || p is not a root: try another number
+the rest of the division is not 0 || there is a mistake: do it again
+we have (x − p)(degree 2) || solve the degree 2 part with Δ
+a double root || C touches the x-axis
+a simple root || C cuts the x-axis
+== math-6-5
+$x^2$ has m in its coefficient || first look at a = 0 alone. Then a ≠ 0
+we want the number of roots || calculate Δ, and make its sign table in m
+Δ > 0 || 2 roots
+Δ = 0 || 1 double root
+Δ < 0 || no root
+we want the signs of the roots || put Δ, P and S in one table
+one root −, one root + || P < 0 is enough
+two roots + || Δ > 0, P > 0 and S > 0
+two roots − || Δ > 0, P > 0 and S < 0
+== math-7-1
+we want the vector AB || B minus A
+we want the length AB || find the vector AB (X, Y), then $\r{X^2+Y^2}$
+we want the midpoint || add the two points, and divide by 2
+are A, B, C on one line? || find $\overrightarrow{AB}$ and $\overrightarrow{AC}$. Collinear: yes
+are two vectors collinear? || calculate XY′ and X′Y. Equal: yes
+we have a new origin O′(a, b) || x = a + x′ and y = b + y′
+== math-7-2
+we have 2 points || first the slope $\f{y_B−y_A}{x_B−x_A}$, then the equation
+we have 1 point and the slope || $y−y_A=a(x−x_A)$
+we have 1 point and a direction vector (α, β) || $β(x−x_0)−α(y−y_0)=0$
+the two points have the same x || no slope: the line is x = c
+the two points have the same y || slope 0: the line is y = b
+we have ux + vy + w = 0, and want the slope || $−\f{u}{v}$ (with v ≠ 0)
+is A on the line? || put its x and y in the equation. True: yes
+== math-7-3
+we want a parallel line || keep the same slope
+we want a perpendicular line || the slope is $−\f{1}{a}$
+the slope is ready || put the point in y = ax + b, and find b
+same slope, not the same b || parallel
+same slope, same b || the same line
+not the same slope || they cut. To find the point, solve the two equations together
+a × a′ = −1 || perpendicular
+we want the distance from A to a line || use the form ux + vy + w = 0, then the formula
+== math-7-4
+we want S || take the numbers with t
+we want a point || put t = 0, and take the numbers alone
+is M on the line? || find t from x, then from y. The same t: yes
+we want the standard form || find t from one line, and put it in the other
+we want the parametric form || put x = t
+we have two lines, and S and S′ are not collinear || they cut
+S and S′ are collinear || put A′ in (d). True: the same line. False: parallel
+we want the common point || use two letters: t and t′
+== math-5-3
+is it a function? || draw vertical lines. Each one cuts the curve one time or never: yes
+we want the image of 2 || put x = 2, and calculate f(2)
+we want the x that give 5 || solve f(x) = 5
+the curve goes up from left to right || f is increasing
+the curve goes down || f is decreasing
+we want the max or the min || find the top or the bottom, and read its **y**
+== math-5-1
+polynomial || every x: ℝ
+x in a denominator || denominator ≠ 0
+x in a root || inside ≥ 0
+a root in the denominator || inside > 0
+$x^2$ in the root || find the roots, then use the sign of a trinomial
+two conditions || take the x that are good for the two
+a graph || look at the x-axis. Full point: in. Empty point: not in
+! Find the domain before you simplify.
+== math-5-2
+a graph || look at the **y-axis**, from the lowest to the highest
+a parabola, a > 0 || find the y of the vertex. Range: from this y to +∞
+a parabola, a < 0 || find the y of the vertex. Range: from −∞ to this y
+$5−x^2$, $\r{x}+3$… || start with $x^2≥0$ or $\r{x}≥0$, and build f
+a fraction || write f(x) = y and find x. Remove the y that are impossible
+x is in an interval || find f at the two ends, and also at the vertex if it is inside
+== math-2-1
+a polynomial || keep only the biggest power of x
+a fraction || keep the biggest power up and the biggest power down, then simplify
+number ÷ ∞ || 0
+∞ × number || ∞: look at the two signs
+∞ + ∞ || ∞
+∞ − ∞ or ∞ ÷ ∞ || indeterminate: keep the biggest power
+0 × ∞ or 0 ÷ 0 || indeterminate: change the form first
+== math-2-4
+we see $a^+$ || x comes from the right: a little more than a
+we see $a^−$ || x comes from the left: a little less than a
+is it $0^+$ or $0^−$? || take a number near a, like a + 0.1. Look at the sign
+the number is negative, like $−2^−$ || −2.1, not −1.9
+a graph, $x→2^−$ || walk on the left part to x = 2. Look at y
+a graph, $f(x)→2^+$ || the curve is over the line y = 2
+== math-2-3
+always || first, replace x by a
+we find a number || finished: this is the limit
+we find $\f{a}{0}$, with a ≠ 0 || ∞. Find the sign with $0^+$ or $0^−$, left and right
+we find $\f{0}{0}$, with no root || factor, then simplify
+we find $\f{0}{0}$, with a root || multiply by the conjugate
+left limit ≠ right limit || no limit at a
+== math-2-5
+$\r{x^2}$ and x → +∞ || write x
+$\r{x^2}$ and x → −∞ || write **−x**
+a big root at infinity || keep only the biggest term in it
+sin x or cos x, and x → ∞ || start with −1 ≤ sin x ≤ 1: sandwich
+f is bigger than g, and g → +∞ || f → +∞
+f is smaller than g, and g → −∞ || f → −∞
+the top and the bottom have the same degree || divide: number + rest
+== math-2-2
+f(x) → ∞ when x → a || vertical asymptote x = a
+f(x) → b when x → ∞ || horizontal asymptote y = b
+f(x) − (ax + b) → 0 when x → ∞ || oblique asymptote y = ax + b
+fraction: the bottom has the bigger degree || horizontal, y = 0
+fraction: the same degree || horizontal, y = $\f{a}{b}$ (first coefficients)
+fraction: the top has 1 degree more || oblique: divide
+fraction: denominator = 0, and numerator ≠ 0 || vertical
+== math-2-6
+is f continuous at a? || find f(a), then the limit at a
+limit = f(a) || continuous
+limit ≠ f(a), or no f(a) || not continuous
+the formula changes at a || find the left limit, the right limit and f(a). All 3 equal: continuous
+we want the number m || write limit = f(a), and solve
+a polynomial || always continuous. Nothing to do
+== math-1-1
+"use the definition" || write $\f{f(a+h)−f(a)}{h}$, simplify by h, then h → 0
+we have two points || slope = change of y ÷ change of x
+we have a line y = mx + p || the derivative is m
+we want f′(a) on a graph || read the slope of the tangent at x = a
+we want the tangent || $y=f'(a)(x−a)+f(a)$
+== math-1-2
+a number alone || 0
+a sum || derive each part
+number × u || keep the number, derive u
+u × v || $u'v+v'u$
+$\f{u}{v}$ || $\f{u'v−v'u}{v^2}$
+$\f{1}{u}$ || $−\f{u'}{u^2}$
+$\r{u}$ || $\f{u'}{2\r{u}}$
+$u^n$ || $n\,u^{n−1}×u'$
+! Look first: is it a sum, a product or a fraction? Then choose the rule.
+== math-1-3
+only x inside || the short rule
+more than x inside, like (3x + 1) || derive the outside, then **× u′**
+$(…)^n$ || $n\,u^{n−1}×u'$
+$\r{…}$ || $\f{u'}{2\r{u}}$
+sin(…) || u′ cos u
+cos(…) || −u′ sin u
+a power of a sin: $\sin^3(2x)$ || two chains: the power, then sin, then 2x
+== math-1-6
+we have x = a || point: f(a). Slope: f′(a). Then $y−f(a)=f'(a)(x−a)$
+we have the slope m || solve f′(x) = m to find x
+"horizontal tangent" || solve f′(x) = 0
+"parallel to y = mx + p" || solve f′(x) = m
+"perpendicular to y = mx + p" || solve f′(x) × m = −1
+"tangent to the x-axis" || f(a) = 0 and f′(a) = 0
+the tangent passes through a point that is not on C || go to the lesson Tangent from a point
+== math-1-21
+$f(x_A)=y_A$: A is on C || the slope is $f'(x_A)$
+A is not on C, f has degree 2, we want the slope or the equation || **Way 1**: slope s, then Δ = 0
+A is not on C, and we want the x where it touches || **Way 2**: t is the x of M
+A is not on C, and f does not have degree 2 || **Way 2** only
+== math-1-7
+is f differentiable at a? || first check: is f continuous at a?
+f is not continuous at a || not differentiable. Stop
+f is continuous || find the slope from the left and from the right
+the two slopes are the same number || differentiable
+the two slopes are different || not differentiable: a corner
+the slope → ∞ || not differentiable: vertical tangent
+== math-1-4
+"study the variation" || find f′, solve f′ = 0, then make the sign table
+f′ > 0 || f goes up ↗
+f′ < 0 || f goes down ↘
+f′ = 0, and the sign goes + then − || max
+f′ = 0, and the sign goes − then + || min
+f′ = 0, and the sign does not change || no max, no min
+a number is not in the domain || double bar in the table
+"f has a max equal to 10 at x = 2" || write f′(2) = 0 and f(2) = 10
+== math-1-22
+"the biggest" or "the smallest" || write this quantity with one letter, then derive
+there are two letters || use the condition to remove one
+the derivative is ready || solve: derivative = 0
+the sign goes + then − || max
+the sign goes − then + || min
+the letter is a length || it must be > 0. Throw away the others
+== math-1-5
+f″ > 0 || concave up ∪
+f″ < 0 || concave down ∩
+f″ = 0, and the sign changes || inflection point
+f″ = 0, and the sign does not change || not an inflection point
+f′(a) = 0 and f″(a) > 0 || min at a
+f′(a) = 0 and f″(a) < 0 || max at a
+we want the point I || put its x in **f**, not in f″
+== math-3-1
+always || first check that the domain is centered at a
+"x = a is an axis" || show f(2a − x) = f(x)
+"I(a, b) is a center" || show f(2a − x) + f(x) = 2b
+f(−x) = f(x) || even: the axis is the y-axis
+f(−x) = −f(x) || odd: the center is O
+the domain is not centered at a || no symmetry at a. Stop
+== math-3-2
+C and a line || calculate f(x) − y, then its sign
+f(x) − y > 0 || C is above
+f(x) − y < 0 || C is below
+f(x) − y = 0 || they meet
+a tangent at a || factor $(x−a)^2$: it is never negative. Look at the other part
+two curves || study the sign of f(x) − g(x)
+== math-3-3
+we want the vertex || $x_S=−\f{b}{2a}$, then $y_S=f(x_S)$
+a > 0 || open up ∪: S is a min
+a < 0 || open down ∩: S is a max
+we want the number of points on the x-axis || Δ > 0: 2. Δ = 0: 1. Δ < 0: 0
+"tangent to the x-axis" || Δ = 0
+"S is on the y-axis" || b = 0
+we want the sign of c || look where C cuts the y-axis
+== math-3-4
+we start || domain, limits, asymptotes, f′ and table, special points
+a limit gives ∞ at a number || draw the dashed line x = a
+a limit gives a number at ∞ || draw the dashed line y = b
+f′ = 0 || put the point, with a small horizontal tangent
+we draw || the asymptotes first, then the points, then the curve
+we have the graph, and want the table || read from left to right: ↗ or ↘? A dashed vertical line is a double bar
+== math-4-5
+Domain? || look at the x-axis: for which x is there a curve?
+f(x) > 0? || the curve is over the x-axis
+f′(x) > 0? || the curve goes up ↗
+f′(x) = 0? || the tangent is horizontal
+the drawing is **f′**, over the x-axis || f goes up ↗
+the drawing is **f′**, and it cuts the x-axis || + then −: max of f. − then +: min of f
+! Read the name of the curve first: f or f′?
+== math-4-1
+f(x) = 0 || where C cuts the x-axis. Read x
+f(x) > 0 || where C is over the x-axis. Read x
+f(x) < 0 || where C is under the x-axis. Read x
+f(x) = m || draw the horizontal line y = m. Count the common points
+f(x) = g(x) || where the two curves meet. Read x
+f(x) > g(x) || where $C_f$ is over $C_g$
+we want the sign of a root || left of the y-axis: −. Right: +
+== math-4-21
+g(x) = |f(x)| || the part under the x-axis goes up
+g(x) = f(|x|) || keep the right side (x ≥ 0), and mirror it in the y-axis
+g(x) = −f(x) || mirror all C in the x-axis
+g(x) = f(−x) || mirror all C in the y-axis
+the inside of the | | is ≥ 0 || take the | | away
+the inside of the | | is ≤ 0 || take the | | away, and put a minus
+only one part has the | | || study the sign of this part only
+== math-4-3
+"fixed point" || take m out: m(…) + (…) = 0. The two parts are 0
+"common points" of C and a line || write f(x) = y, all on one side
+it has degree 2 || study Δ in m
+it has degree 3 || find the known root, factor, then Δ
+"midpoint of [AB]" || $x_I=\f{S}{2}$. Do not find the roots
+"perpendicular tangents at A and B" || f′(x′) × f′(x″) = −1, then use S and P
+== math-4-4
+"find a, b, c" || each piece of information gives one equation
+"show that…" || the answer is given. You can use it in the next question
+"study f" || domain, limits, f′, table
+"position of C and (d)" || sign of f(x) − y
+"center" or "axis" || check the domain, then f(2a − x)
+"discuss f(x) = m" || use the curve, or Δ
+you are lost || read the last result again. It helps
+== math-20-1
+are two lines coplanar? || they cut or they are parallel: yes. Skew: no
+two lines have no common point || parallel or skew. Look for a plane with the two
+(d) and (P): 2 common points || (d) is in (P)
+(d) and (P): 1 common point || (d) cuts (P)
+(d) and (P): 0 common points || (d) // (P)
+we want the common line of two planes || find 2 points that are in the two planes
+we know only 1 common point || find 2 parallel lines, one in each plane. The common line is parallel to them
+== math-20-2
+show that (d) ⊥ (P) || find 2 lines of (P) that cut each other, with (d) ⊥ to each one
+show that two lines are orthogonal || find a plane with one of them, ⊥ to the other
+(d) // (d′), and (d′) ⊥ (P) || then (d) ⊥ (P)
+(d) ⊥ (Q), and (Q) // (P) || then (d) ⊥ (P)
+90° and they cut || perpendicular
+90° and they do not cut || orthogonal
+== math-20-3
+angle of 2 lines that cut || the acute angle between them
+angle of 2 lines that do not cut || draw a parallel through one point first
+angle of a line and a plane || go down ⊥ to the plane. The angle is at I, where the line cuts the plane
+angle of 2 planes || find the common line. In each plane, draw a ⊥ to it at one point
+show that 2 planes are ⊥ || find in one of them a line ⊥ to the other
+the triangle is ready || use tan, sin or cos
+== math-20-4
+MA = MB || M is in the mediator plane of [AB]
+show that (P) is the mediator plane of [AB] || find 3 points of (P), not on one line, each at the same distance from A and B
+common perpendicular of 2 skew lines || find a line that cuts the two, with 90° each time
+regular tetrahedron || two opposite edges are orthogonal
+a point is at the same distance from A, B and C || it is on the axis of the circle ABC
+volume of a tetrahedron || base × height ÷ 3
+show that 3 points are on one line || show that they are in two different planes
+== math-21-1
+the end of one is the start of the next || Chasles: $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$
+the same start || draw a parallelogram
+a minus || turn the vector: $−\overrightarrow{AC}=\overrightarrow{CA}$
+I is the midpoint of [BC] || $\overrightarrow{AB}+\overrightarrow{AC}=2\overrightarrow{AI}$
+G is the center of ABC || $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\vec 0$
+$\overrightarrow{AB}=\overrightarrow{DC}$ || ABCD is a parallelogram
+k > 0 || the same sense
+k < 0 || the opposite sense
+== math-21-2
+two vectors are equal || x = x′, y = y′ and z = z′
+do they have the same direction? || divide the 3 numbers. The same k 3 times: yes
+are 3 vectors coplanar? || write $\vec w=α\vec u+β\vec v$. Find α and β with 2 lines, then check the third
+the point is on an axis || the two other coordinates are 0
+the point is in a plane of the axes || the other coordinate is 0
+length || $\r{x^2+y^2+z^2}$
+== math-21-3
+we want the vector AB || B minus A, 3 times
+we want the length AB || $\r{x^2+y^2+z^2}$ of the vector AB
+midpoint || add 2 points, ÷ 2
+center of gravity || add 3 points, ÷ 3
+are A, B, C on one line? || $\overrightarrow{AC}=k\overrightarrow{AB}$, the same k 3 times
+are A, B, C, D in one plane? || $\overrightarrow{AD}=α\overrightarrow{AB}+β\overrightarrow{AC}$. Check the third line
+D, so that ABCD is a parallelogram || write $\overrightarrow{AB}=\overrightarrow{DC}$
+== math-9-1
+"or", "at least one" || A ∪ B
+"and", "both" || A ∩ B
+"not A" || $\bar{A}$
+"only A" || $A∩\bar{B}$
+"neither A nor B" || $\bar{A}∩\bar{B}$
+"only one" || only A, or only B
+a long bar over the two || cut the bar, and turn ∪ into ∩ (or ∩ into ∪)
+A ∩ B = ∅ || disjoint: they cannot happen together
+== math-9-2
+order counts, with repetition || $n^r$
+order counts, no repetition || $\f{n!}{(n−r)!}$
+all the n objects in a line || n!
+"with replacement" || with repetition
+2 different jobs, one person each || no repetition
+a number of 3 digits || the first digit is not 0
+there is a condition || draw the boxes. Fill the box with the condition first
+== math-9-3
+all are free || n!
+a group stays together || the group is 1 block. Order the blocks, then order inside
+some people are free || each free person is 1 block
+boy, girl, boy… and one more boy || a boy starts: boys! × girls!
+boy, girl, boy… and the same number || boys! × girls! × 2
+anagram, all letters different || n!
+anagram, a letter comes 2 times || n! ÷ 2!
+anagram with a fixed letter || put this letter first, then order the others
+== math-9-4
+all outcomes have the same chance || good outcomes ÷ all outcomes
+the die is not fair || the sum of all the P is 1. Find each P first
+"not A" || 1 − P(A)
+"A or B" || P(A) + P(B) − P(A ∩ B)
+A and B are disjoint || P(A ∪ B) = P(A) + P(B)
+"only A" || P(A) − P(A ∩ B)
+"neither A nor B" || 1 − P(A ∪ B)
+"only one" || P(A) + P(B) − 2P(A ∩ B)
+== math-9-5
+with replacement || the numbers do not change
+without replacement || one less each time
+one path of the tree || multiply
+two or more paths || add the paths
+"at least one" || 1 − P(none)
+"same color" || one path for each color, then add
+"one red and one blue" || two orders: RB and BR
+"3 different colors" || one path × 3!
+== math-9-6
+one line or one column || total of this line (or column) ÷ total of all
+"A and B" || the cell ÷ total of all
+"given B", "we know that B" || the cell ÷ total of **B**
+we have the P, not a table || $P(A/B)=\f{P(A∩B)}{P(B)}$
+two people, one after the other || the second time: one less up and one less down
+the table has empty cells || find the totals first
+== physics-20-1
+we have x and y, and want v || derive x and y
+we have v, and want a || derive again
+we want the size || $\r{v_x^2+v_y^2}$ or $\r{a_x^2+a_y^2}$
+we want the trajectory || find t from x, and put it in y
+"at the start" || put t = 0
+km/h → m/s || ÷ 3.6
+== physics-20-2
+constant speed || $x=vt+x_0$
+constant a, and we have t || $v=at+v_0$, or $x=\f{1}{2}at^2+v_0t+x_0$
+constant a, no t in the question || $v^2−v_0^2=2a(x−x_0)$
+it stops || v = 0
+v and a have the same sign || faster: accelerated
+v and a have opposite signs || slower: decelerated
+two bodies meet || $x_A=x_B$, with the same origin
+== physics-20-3
+we want a || find the slope of the line
+we want the distance || find the area under the line
+the line is horizontal || a = 0: constant speed
+the line is over the t axis || it goes forward
+the line is under the t axis || it goes back
+the line cuts the t axis || it turns back
+the path || add all the areas
+the position || areas under the axis are −
+== physics-20-4
+turns in one minute || f = turns ÷ 60
+we have f || ω = 2πf
+we have T || $ω=\f{2π}{T}$
+we have ω, and want v || v = Rω
+we have θ, and want the distance || s = Rθ, with θ in rad
+we want a || $a=\f{v^2}{R}$, to the center
+degrees || rad = degrees × π ÷ 180
+== physics-20-5
+the speed changes || $a_t=v'$
+the path is a curve || $a_n=\f{v^2}{R}$
+we want the size of a || $\r{a_t^2+a_n^2}$
+uniform on a circle || $a_t=0$, only $a_n$
+on a straight line || $a_n=0$, only $a_t$
+we want R || $R=\f{v^2}{a_n}$
+angle of v and a < 90° || accelerated
+angle of v and a > 90° || decelerated
+== physics-20-6
+the distances are equal || uniform
+the distances get bigger || accelerated
+speed at the dot 3 || distance from dot 2 to dot 4, ÷ 2τ
+acceleration at the dot 3 || $(\vec V_4−\vec V_2)$ ÷ 2τ
+there is a scale 1/5 || × 5 first, then cm → m
+horizontal table || constant speed on a line
+inclined table || a = g sin α
+== physics-1-1
+the part goes the same way as the axis || +
+the part goes the opposite way || −
+the force is along x || $F_y=0$
+the force is along y || $F_x=0$
+we have the two parts, and want F || $\r{F_x^2+F_y^2}$
+many forces || add all the x parts. Then add all the y parts
+== physics-1-2
+the part touches the angle || **cos**
+the part is in front of the angle || **sin**
+the same way as the axis || put +
+the opposite way || put −
+not sure? || test with 0°. The part that must be 0 takes sin
+== physics-1-3
+an incline || x along the slope, y perpendicular to it
+part of W along the slope || W sin α
+part of W perpendicular to the slope || W cos α
+the axis x goes down the slope || $W_x=+W\sin α$
+the axis x goes up the slope || $W_x=−W\sin α$
+N || only on y: $N_y=+N$
+== physics-2-1
+we want a || add the forces with their signs, then ÷ m
+ΣF = 0 || a = 0: at rest, or constant speed
+constant speed || a = 0, so ΣF = 0
+a and v in the same direction || faster
+a and v in opposite directions || slower
+forces on x and on y || write the law two times
+we have a, and want v or x || use the equations of motion
+== physics-2-2
+F is horizontal || N = mg
+F pulls up with an angle || N = mg − F sin α
+F pushes down with an angle || N = mg + F sin α
+we want a || on x: F cos α − f = ma
+we want N || on y: the sum is 0
+constant speed || F cos α = f
+nobody pulls, with friction || a = −f ÷ m: it slows down
+nobody pulls, no friction || a = 0: the same speed
+== physics-2-3
+goes down, no friction || a = g sin α
+goes up, no friction || a = −g sin α
+goes down, with friction || a = g sin α − f ÷ m
+goes up, with friction || a = −g sin α − f ÷ m
+F pulls it up || F − mg sin α − f = ma
+it is at rest or has a constant speed || a = 0
+we want N || N = mg cos α
+! x is always the way of the motion. f is always the opposite.
+== physics-21-1
+axis up || a = −g
+axis down || a = +g
+at the top || v = 0, but a is still g
+back to the hand || the same speed, down. The time is 2 times the time to the top
+"falls", "let go" || $v_0=0$
+at the ground || put z = 0, and find t
+no t in the question || $v^2−v_0^2=2a(z−z_0)$
+== physics-21-2
+we want the time of the fall || use y: $h=\f{1}{2}gt^2$
+we want where it lands || find t first, then x = $v_0$t
+we have the distance, and want $v_0$ || find t from h, then x ÷ t
+we want the speed at the ground || $\r{v_0^2+(gt)^2}$
+we want the trajectory || t = x ÷ $v_0$, put it in y
+the ball goes faster on x || the time of the fall does not change
+== physics-21-3
+α is given || $v_{0x}=v_0\cos α$ and $v_{0y}=v_0\sin α$
+a question about x || uniform: $x=v_{0x}\,t$
+a question about y || $y=−\f{1}{2}gt^2+v_{0y}\,t$
+at the top || $v_y=0$, and $v=v_{0x}$
+$v_y$ > 0 || it goes up
+$v_y$ < 0 || it comes down
+we want the trajectory || find t from x, and put it in y
+== physics-21-4
+"the maximum height" || put $v_y=0$, find t, then y
+"the range", same level || put y = 0, find t, then x
+it starts from a height h || add h to y, then solve y = 0
+"does it go over the wall?" || find t from x = d, then compare y with the wall
+"the biggest range" || α = 45°
+two angles, the same range || α and 90° − α
+a target, and α is unknown || write $\f{1}{\cos^2α}=1+\tan^2α$, and solve for tan α
+== physics-21-5
+we have the height h || r = R + h
+we want g up there || $g_0(\f{R}{R+h})^2$
+we want v || $R\r{\f{g_0}{R+h}}$
+we want T || $\f{2π(R+h)}{v}$
+two satellites of the same planet || Kepler: $\f{T^2}{r^3}$ is the same
+geostationary || T = 24 h, over the equator
+it goes farther || v is smaller, T is bigger
+== physics-22-1
+two bodies || $AG=\f{m_B×AB}{m_A+m_B}$
+bodies on the two sides of O || right is +, left is −
+three bodies or more || add mass × position, then ÷ the total mass
+a rod or a disk || put its mass at its center
+the answer is − || G is on the left of O
+== physics-22-2
+forces from outside || ΣF = M × a of G
+only internal forces || the speed of G does not change
+two bodies at rest push each other || $m_1v_1=m_2v_2$, in opposite ways
+A pushes B || B pushes A: the same size, the other way
+elevator, a is up || R = m(g + a)
+elevator, a is down || R = m(g − a)
+elevator, constant speed || R = mg
+== physics-22-3
+we want a || take all the wagons together: a = F ÷ total mass
+we want a tension || cut this string. T = mass behind × a
+there is friction || all together: F − f = Ma. For T, count also the friction of the part behind
+F has an angle β || use F cos β
+on a slope || take away Mg sin α too
+constant speed || a = 0
+the cable is cut || T = 0. The wagon slows down
+== physics-23-1
+F is ⊥ to (OA) || M = F × OA
+F has an angle α with (OA) || M = F × OA × sin α
+the line of F passes through O || M = 0
+F is parallel to the axis || M = 0
+it turns to the + side || +
+it turns to the other side || −
+many forces || add the moments, with their signs
+== physics-23-2
+the bar does not turn || the sum of the moments is 0
+the bar does not move || the sum of the forces is 0
+the bar has a weight || put it at the middle of the bar
+there is a force that we do not know, and do not want || take the moments about its point
+we want this force || after, use ΣF = 0
+a string with an angle || use sin for its moment
+a twisted wire || moment = Cθ, θ in rad
+== physics-23-3
+a small ball || md²
+a disk || ½mR²
+a hoop || mR²
+a sphere || ⅖mR²
+a rod, axis at its center || mL² ÷ 12
+many bodies on the axis || add their I
+the distance × 2 || I × 4
+== physics-23-4
+we have the forces || find M and I, then θ″ = M ÷ I
+we have the motion || find θ″, then M = I × θ″
+we have t || θ′ = θ″t + θ′₀
+no t in the question || $(θ')^2−(θ'_0)^2=2θ″(θ−θ_0)$
+it brakes, it stops || θ′ = 0 at the end, and θ″ is −
+turns || × 2π, to have rad
+== physics-23-5
+a mass and a pulley || one equation for each body, then a = rθ″
+2 masses || $a=\f{(M−m)g}{M+m+I/r^2}$
+1 mass || $a=\f{mg}{m+I/r^2}$
+M is on a table || $a=\f{mg}{M+m+I/r^2}$
+M is on a slope || Mg sin α in place of Mg
+tension, the mass goes down || T = m(g − a)
+tension, the mass goes up || T = m(g + a)
+the pulley has no mass || I = 0, and the two tensions are equal
+== physics-24-1
+we have the angle of F and the motion || W = F × d × cos α
+F is ⊥ to the motion (like N) || W = 0
+friction || W = −f × d
+weight, going down || W = +mgh
+weight, going up || W = −mgh
+on a slope || h = L sin α
+rotation || W = M × θ, θ in rad
+we want the power || P = W ÷ t
+== physics-24-2
+a body moves on a line || ½mv²
+a wheel turns on its axis || ½Iθ′²
+a wheel rolls || add the two
+we want v at the end || change of energy = sum of the works
+it starts from rest || $v_A=0$
+it stops || $v_B=0$, so f × d = ½mv²
+the question has forces and a distance, no time || use this theorem
+== physics-24-3
+no friction || E at the start = E at the end
+with friction || $E_B−E_A=−f×d$
+it starts from rest || only mgh at the start
+at the lowest point || put z = 0: only ½mv²
+at the highest point of a throw straight up || v = 0: only mgh
+a pendulum || h = L(1 − cos α)
+a slope with the length L || h = L sin α
+== physics-25-1
+the axis is t || read T
+the axis is x || read λ
+we have T || f = 1 ÷ T
+we want λ || λ = V × T
+another medium || f stays. V and λ change
+distance = λ, 2λ, 3λ… || in phase
+distance = ½λ, 1½λ… || opposite
+echo || d = V × t ÷ 2
+== physics-25-2
+always || first, calculate f ÷ fₑ
+1, 2, 3… turns || 1 spot at rest
+½ turn || 2 spots at rest
+⅓ turn || 3 spots at rest
+a little more than 1 turn || slowly forward
+a little less than 1 turn || slowly backward
+we want f || the biggest fₑ that shows only 1 spot at rest
+== physics-26-1
+we have a point M || find δ = d₂ − d₁, then δ ÷ λ
+δ ÷ λ is 0, 1, 2… || bright
+δ ÷ λ is 0.5, 1.5… || dark
+from bright to the next bright || λ ÷ 2
+from bright to the next dark || λ ÷ 4
+number of bright fringes || find all the k with −S₁S₂ < kλ < S₁S₂
+beats || the difference of the two f
+== physics-26-2
+we count n loops || L = n × λ ÷ 2
+we want V, and have the tension || $V=\r{\f{F}{μ}}$
+we want μ || m ÷ L, in kg/m
+we want f || $f=n\f{V}{2L}$
+"fundamental" || n = 1
+we have f₁ || fₙ = n × f₁
+== physics-27-1
+we have P and a distance r || $I=\f{P}{4πr^2}$
+we have P and an area S || I = P ÷ S
+the distance × 2 || I ÷ 4
+the distance × 3 || I ÷ 9
+the amplitude × 2 || I × 4
+f under 20 Hz || infrasound
+f over 20 000 Hz || ultrasound
+== physics-27-2
+we have I, and want dB || divide by 10⁻¹², take log, × 10
+we have dB, and want I || dB ÷ 10 is the power of 10. Then × 10⁻¹²
+I × 10 || + 10 dB
+I × 2 || + 3 dB
+the distance × 10 || − 20 dB
+2 sources || add the I, then find the dB
+! Never add the dB.
+== physics-28-1
+force between 2 charges || $F=k\f{|q_1q_2|}{d^2}$
+field of one charge || $E=k\f{|Q|}{d^2}$
+Q > 0 || E goes away from Q
+Q < 0 || E goes to Q
+a charge q in a field || F = |q| × E. q > 0: along E. q < 0: opposite
+2 fields, the same direction || add
+2 fields, opposite || subtract
+2 fields, ⊥ || Pythagoras
+== physics-28-2
+two plates || E = U ÷ d, d in metres
+we want U between 2 points along E || U = E × d
+the 2 points are ⊥ to E || U = 0
+we want the work || W = q × U, with the sign of q
+a small charge, like Na⁺ || use eV: number of e × volts
+V along E || it goes down
+== physics-28-3
+it floats || |q|E = mg
+E goes up, and it floats || q > 0
+E goes down, and it floats || q < 0
+from rest, we want v || ½mv² = qU
+we want a || a = qE ÷ m
+a ball on a string || tan α = qE ÷ mg
+we want the number of e || n = |q| ÷ e
+== physics-29-1
+we have C and U || Q = C × U
+constant current || Q = I × t
+energy, with U || ½CU²
+energy, with Q || Q² ÷ 2C
+the plates go farther || C is smaller
+d changes, still on the battery || U stays
+d changes, isolated || Q stays
+== physics-29-2
+parallel || the same U. Add the C
+series || the same Q. Add the 1 ÷ C
+a mix || first the small group, then the rest
+we want each U in series || Q ÷ C for each one
+we want each Q in parallel || C × U for each one
+a full one with an empty one || the total Q stays. U = Q ÷ (C₁ + C₂)
+== physics-29-3
+we want τ || R × C, in Ω and F
+charging, at t = 0 || $u_C=0$, i = E ÷ R
+charging, at t = τ || 63% of E
+discharging, at t = τ || 37% of U₀
+at t = 5τ || finished
+we have a graph, and want C || find 63% on the axis of u, read τ, then C = τ ÷ R
+we want i || (E − $u_C$) ÷ R
+== physics-30-1
+N and S || attract
+N and N, or S and S || repel
+the Earth, horizontal part || B cos I
+the Earth, vertical part || B sin I
+2 fields, ⊥ || sum: Pythagoras. Angle: tan α = B ÷ $B_h$
+2 fields, the same direction || add
+2 fields, opposite || subtract
+a needle || it follows the sum
+== physics-30-2
+a long wire || $2×10^{−7}\f{I}{d}$
+a flat coil || $2π×10^{−7}\f{NI}{R}$
+a solenoid || $4π×10^{−7}\f{NI}{L}$
+direction, long wire || thumb along I. The fingers turn like B
+direction, coil || fingers along I. The thumb shows B
+we have the diameter of a flat coil || R = diameter ÷ 2
+2 wires, the same direction of I || B = 0 between them
+== physics-31-1
+the wire is ⊥ to B || F = B × I × ℓ
+the wire has an angle α with B || × sin α
+the wire is parallel to B || F = 0
+we want the direction || right hand: thumb I, first finger B, middle finger F
+we turn back I or B || F turns back
+we turn back the two || F stays
+2 wires, the same direction of I || attract
+2 wires, opposite I || repel
+== physics-31-2
+flat rails, no friction || BIℓ = ma
+a spring, at rest || kx = BIℓ
+a wire that floats || BIℓ = mg
+slope, B ⊥ to the rails, at rest || BIℓ = mg sin α
+slope, B vertical, at rest || BIℓ = mg tan α
+it is not at rest || forces along the rails = ma
+we measure B with a dynamometer || F = T − T₀ = NBIℓ
