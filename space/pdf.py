@@ -1,4 +1,4 @@
-# Makes math-summary.pdf and physics-summary.pdf from tricks.txt and summary.txt. Run it after probability/build.py: python3 space/pdf.py
+# Makes math-summary.pdf, physics-summary.pdf and chemistry-summary.pdf from tricks.txt and summary.txt. Run it after probability/build.py: python3 space/pdf.py
 import os,subprocess,time
 from playwright.sync_api import sync_playwright as P
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -9,7 +9,7 @@ CSS='''@page{size:A4}body{background:#fff!important;color:#171f5c;font-size:11pt
 try:
   with P() as p:
     b=p.chromium.launch()
-    for c,n in(('math','Math'),('physics','Physics')):
+    for c,n in(('math','Math'),('physics','Physics'),('chemistry','Chemistry')):
         g=b.new_context(viewport={'width':800,'height':1000},color_scheme='light',service_workers='block').new_page();g.goto('http://127.0.0.1:8391/index.html#'+c);g.wait_for_selector('.unit')
         g.evaluate('''([k,css,n])=>{document.querySelectorAll('body style').forEach(z=>document.head.append(z));const h=pdfT(k);document.body.innerHTML='<main class="w '+k+'" style="padding:0;margin:0;max-width:none">'+h+'</main>';document.title='Fhmet '+n+' summary';const s=document.createElement('style');s.textContent=css;document.head.append(s);document.querySelectorAll('#pd a').forEach(a=>a.href='https://fast-reads.github.io/fhmet/'+a.hash)}''',[c,CSS,n])
         g.evaluate('document.fonts.ready');g.wait_for_timeout(500)

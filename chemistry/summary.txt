@@ -1,0 +1,201 @@
+== chemistry-1-1
+an atom loses n electrons || the ion has the charge n+
+an atom gains n electrons || the ion has the charge n−
+we want the formula of a solid || find how many of each ion make the total 0
+SO4^2-, NO3^- or HO^- comes 2 times or more || put ( ): Al2(SO4)3
+the solid dissolves in water || write its ions, with their numbers
+the solution is blue || Cu^2+
+the solution is pale green || Fe^2+
+the solution has no color || Zn^2+, Al^3+, Ag^+, Na^+…
+== chemistry-1-2
+an atom is not the same on the two sides || change the **big** number in front
+there is O2 alone || balance O last
+the result has a half, like ½ O2 || multiply everything by 2
+there are ions || check the atoms, **and** the total charge
+there is too much + on one side || add e^- on this side
+! Never change the small number inside a formula.
+== chemistry-1-3
+mL → L || ÷ 1000
+mg → g || ÷ 1000
+kg → g || × 1000
+h → s || × 3600
+mA → A || ÷ 1000
+g/mL → g/L || × 1000
+we multiply powers of 10 || add the powers
+we divide powers of 10 || subtract the powers
+! In n = C × V, the volume V is in **L**.
+== chemistry-2-1
+we have m and M, and want n || n = m ÷ M
+we have n and M, and want m || m = n × M
+we have m and n, and want M || M = m ÷ n
+we want M of a formula || add the mass of all the atoms
+we want n of an ion || n of the solid × the number of this ion
+== chemistry-2-2
+a gas, and we want n || n = V ÷ Vm
+a gas, and we want V || V = n × Vm
+a gas, and we want m || first n, then m = n × M
+a pure liquid, and we want n || m = d × V, then n = m ÷ M
+we want V of a liquid || V = m ÷ d
+! Vm is only for a gas.
+== chemistry-3-1
+we have n and V || C = n ÷ V, with V in L
+we have C and V || n = C × V
+we have n and C || V = n ÷ C
+we want [ion] || write the equation in water, then C × the number of this ion
+we take a part of the solution || C does not change, n is smaller
+== chemistry-3-2
+we have m and V || $C_m=\f{m}{V}$, in g/L
+g/L → mol/L || ÷ M
+mol/L → g/L || × M
+we want the mass in a volume || m = C × V × M
+== chemistry-3-3
+"20% by mass" || 20 g of solute in 100 g of **solution**
+%, density, M, and we want C || $C=\f{\%×ρ}{100×M}$, with ρ in g/L
+the density is in g/mL || × 1000 first
+we want the mass of solute || % × m(solution) ÷ 100
+we want % || m(solute) ÷ m(solution) × 100
+! m(solution) = m(solute) + m(water).
+== chemistry-3-4
+we add water || n does not change: C1 × V1 = C2 × V2
+we want the volume to take || V1 = V2 ÷ F
+we want the new concentration || C2 = C1 ÷ F
+we have two C or two V, and want F || F = C1 ÷ C2 = V2 ÷ V1
+we want the volume of **water** || V2 − V1
+"give the material" || volumetric pipet V1, volumetric flask V2, rubber bulb, wash bottle, dropper
+== chemistry-3-5
+we start from a solid || m = C × V × M
+"give the material" || balance, watch glass, spatula, funnel, volumetric flask, wash bottle, dropper
+"give the steps" || weigh, put in the flask, half of the water, shake, line mark, shake
+we start from a solution || this is a dilution: pipet
+too much water || C is too small: start again
+== chemistry-4-1
+we have n of A, and want n of B || $\f{n(A)}{a}=\f{n(B)}{b}$
+we have the mass of A || first n = m ÷ M, then the ratio
+we want the mass of B || first the ratio, then m = n × M
+a reactant at the time t || nt = n0 − nr
+a product at the time t || nt = n0 + nf
+== chemistry-4-2
+we have n0 of the two reactants || divide each one by its number: R
+the smallest R || limiting: 0 at the end
+the biggest R || in excess: n0 − nr is left
+R equal || stoichiometric: the two finish together
+we want a product || use the **limiting** reactant
+"an excess of Zn" || Zn is not limiting. The other one is
+== chemistry-4-3
+a reactant with the number a || n0 − ax
+a product with the number b || n0 + bx
+we want x at the end || put each reactant = 0, keep the **smallest** x
+we have one n at the time t || write n0 − ax = this n, and find x
+we have x || put it in all the columns
+== chemistry-5-1
+e^- on the right || oxidation: loss
+e^- on the left || reduction: gain
+it gives e^- || reducing agent, it is oxidized
+it takes e^- || oxidizing agent, it is reduced
+"write the couple" || Ox/Red: the ion first, Cu^2+/Cu
+== chemistry-5-2
+we want the net equation || write the two halves
+the e^- are not equal || multiply to have the same number
+the e^- are equal || add, and cancel the e^-
+the ion is SO4^2-, NO3^-, Na^+… || spectator: do not write it
+the end || check the atoms and the charge
+== chemistry-5-3
+the ion is **above** the metal || they react (gamma)
+the ion is **below** the metal || no reaction (anti-gamma)
+strongest oxidizing agent || top left
+strongest reducing agent || bottom right
+"A reacts with the ion of B" || B is above A
+"nothing happens" || the ion is below the metal
+== chemistry-5-4
+first || gamma rule: do they react?
+no reaction || "nothing is observed"
+Cu^2+ is used || the blue color fades
+Cu^2+ is formed || the solution becomes blue
+Fe^2+ is formed || a pale green color
+the ion becomes a metal || a deposit on the strip
+"interpretation" || say why: which ion is used, which one is formed
+"which beaker?" || take a metal between the two couples
+== chemistry-5-5
+the metal is below H2 (Zn, Fe, Mg, Al, Sn) || it reacts: H2 gas
+the metal is Cu or Ag || no reaction
+we want V(H2) || limiting reactant, n(H2), V = n × Vm
+we have V(H2), and want the metal || n(H2) = V ÷ Vm, ratio, m = n × M
+the metal is Al || 2 Al give 3 H2
+the acid is H2SO4 || n(H^+) = 2 × n(acid)
+== chemistry-5-6
+"composition of the solution" || [ion] of each ion in the water, in mol/L
+the ion that is formed || ratio, then ÷ V
+the ion that is left || (n0 − nr) ÷ V
+the spectator ion || the same C as at the start
+"at the end" || first find the limiting reactant
+we want to check || sum of + = sum of −
+== chemistry-5-7
+an alloy in an acid || only the metal below H2 reacts
+we have V(H2) || n(H2) → n(metal) → m(metal)
+we want the other metal || m(alloy) − m(metal)
+we want the % || m(metal) ÷ m(alloy) × 100
+we have the %, and want H2 || m = % × m(alloy) ÷ 100, then n, then V
+== chemistry-6-1
+the couple below (lowest E°) || anode, oxidation, sign −
+the couple above (highest E°) || cathode, reduction, sign +
+electrons || in the wire, anode → cathode
+current I || in the wire, + → −
+the anode strip || loses mass, its ion goes up
+the cathode strip || gains mass, its ion goes down
+the couple is H^+/H2 || the strip is Pt
+"write the symbol" || (−) anode, then the bridge, then cathode (+)
+== chemistry-6-2
+we have two E° || the lowest is the anode
+we want ΔE || E°(cathode) − E°(anode)
+ΔE > 0 || spontaneous
+ΔE ≥ 0.3 V || complete
+ΔE < 0 || not spontaneous
+we have ΔE and one E° || put them in the formula, and find the other
+the other electrode is SHE || its E° is 0
+== chemistry-6-3
+we have I and t || Q = I × t, in A and s
+we have Q, and want n(e^-) || Q ÷ 96 500
+we have n(e^-), and want the metal || ÷ the number of e^- in the half-reaction
+we want the mass of the cathode || start **+** m formed
+we want the mass of the anode || start **−** m used
+we want [ion] || start ± n ÷ V
+== chemistry-7-1
+an element alone || 0
+an ion of one atom || its charge
+O || −II (H2O2: −I)
+H || +I (NaH: −I)
+a compound || the sum is 0
+an ion of many atoms || the sum is the charge
+there are 2 atoms, like Cr2O7^2- || write 2x
+== chemistry-7-2
+an oxidation number changes || redox
+nothing changes || not redox
+the number goes up || oxidation: this reactant is the reducing agent
+the number goes down || reduction: this reactant is the oxidizing agent
+"write the couple" || the biggest number first: Ox/Red
+== chemistry-7-3
+always || two halves, each one alone
+the main atom || a number in front
+O is missing || add H2O
+H is missing || add H^+
+the charge is not equal || add e^-
+the two halves are ready || the same number of e^-, then add
+H^+ or H2O on the two sides || cancel
+== chemistry-7-4
+"in a basic medium" || balance like in acid first
+there are k H^+ || add k HO^- on the **two** sides
+H^+ and HO^- on one side || they become H2O
+H2O on the two sides || cancel
+H^+ is still there || a mistake: a base has no H^+
+== chemistry-7-5
+"use the oxidation numbers" || find the two atoms that change
+there are 2 atoms in the formula || total change = 2 × change
+total down x, total up y || a × x = b × y
+O is missing || add H2O
+H or the charge is not equal || add H^+
+== chemistry-7-6
+one reactant goes up and down || disproportionation
+"show it" || write its two couples: Ox in one, Red in the other
+two reactants give one product || the opposite: comproportionation. Some teachers use the same word for the two
+a mass in kg || × 1000 to have g
+a full problem || equation, n, ratio, then m, V or C

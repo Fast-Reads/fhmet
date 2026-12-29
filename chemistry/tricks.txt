@@ -1,0 +1,44 @@
+== chemistry
+# First, understand the words
+"calculate the quantity of matter" || find n, in mol || 2-1 || 5.6 g of Fe (56 g/mol): n = 5.6 ÷ 56 = 0.1 mol
+"at t = 0", "initial" || use n0 || 4-1 || CuSO4, 0.1 mol/L, 200 mL: n0 = 0.1 × 0.2 = 0.02 mol
+"at the instant t" || some of it reacted: nt = n0 − nr for a reactant ; nt = n0 + nf for a product || 4-1 4-3 || n0 = 0.02 and nr = 0.016: nt = 0.004 mol
+"at the end", "final", "∞" || find the limiting reactant ; it is 0 at the end || 4-2 || 0.02 mol of Cu^2+ and 0.08 mol of Mg: Cu^2+ is 0 at the end
+"in excess" || this one is **not** limiting ; the other one is || 4-2 || An excess of Zn in CuSO4: Cu^2+ is limiting
+# How do I find n?
+a solid, with its mass || n = m ÷ M || 2-1 || 4 g of NaOH (40 g/mol): n = 0.1 mol
+a gas, with its volume || n = V ÷ Vm || 2-2 || 2.4 L of H2, Vm = 24: n = 0.1 mol
+a pure liquid, with its volume || m = d × V ; n = m ÷ M || 2-2 || 23 mL of ethanol, d = 0.8, M = 46: n = 18.4 ÷ 46 = 0.4 mol
+a solution || V in L ; n = C × V || 1-3 3-1 || 250 mL, 0.1 mol/L: n = 0.1 × 0.25 = 0.025 mol
+an electric current || Q = I × t ; n(e^-) = Q ÷ 96 500 || 6-3 || 0.02 A for 7200 s: 144 C, n = 1.5 × 10^-3 mol
+# Solutions
+"find the concentration C" || find n ; V in L ; C = n ÷ V || 2-1 3-1 || 5.85 g of NaCl (58.5) in 500 mL: 0.1 ÷ 0.5 = 0.2 mol/L
+"find [Cl^-]", the concentration of an ion || write the equation in water ; C × the number of the ion || 1-1 3-1 || CuCl2, 0.1 mol/L: [Cl^-] = 0.2 mol/L
+%, density and M || take 1 L: its mass is ρ ; take % of it ; ÷ M || 3-3 || HCl 36.5%, 1200 g/L: 438 g in 1 L, C = 12 mol/L
+"prepare by dilution" || F = C1 ÷ C2 ; V1 = V2 ÷ F ; pipet V1, flask V2, water to the line mark || 3-4 || F = 100, V2 = 200 mL: V1 = 2 mL
+"prepare from the solid" || m = C × V × M ; balance, flask, half of the water, shake, line mark || 3-5 || NaCl, 100 mL, 0.1 mol/L: m = 0.585 g
+# A reaction
+"write the equation" || write the two halves ; make the e^- equal ; add || 5-1 5-2 || Al and Cu^2+: 2Al + 3Cu^2+ -> 2Al^3+ + 3Cu
+"find the mass of B", with the mass of A || n(A) = m ÷ M ; ratio: n(B) ; m(B) = n × M || 2-1 4-1 || 5.6 g of Fe gives 0.1 mol of Cu: 6.35 g
+"which is the limiting reactant?" || find the two n0 ; divide by their numbers ; the smallest is limiting || 4-2 || Mg 0.082 and H^+ 0.075 ÷ 2 = 0.0375: H^+
+"make the table" || t = 0 ; change −ax and +bx ; time t ; find x || 4-3 || 0.045 − 2x = 0.011: x = 0.017 mol
+"composition of the solution" || find the ions: formed, left, spectator ; find n of each one ; ÷ V ; check the charge || 4-2 5-6 || Fe in CuSO4: [Fe^2+] = 0.04, [Cu^2+] = 0.06, [SO4^2-] = 0.1
+# Oxidation and reduction
+"oxidizing or reducing agent?" || who loses e^-? It is the reducing agent ; who gains e^-? It is the oxidizing agent || 5-1 || Zn + Cu^2+: Zn is the reducing agent
+"does it react?" || put the two couples on the axis ; ion above metal: yes ; ion below metal: no || 5-3 || Cu and Zn^2+: no
+"order the couples" || a reaction: the ion is above the metal ; no reaction: it is below || 5-3 || Fe reacts with Ni^2+: Ni is above Fe
+"what do you observe?" || gamma rule ; color of the ion that goes, color of the ion that comes ; deposit || 5-3 5-4 || Zn in CuSO4: the blue fades, a deposit of Cu
+a metal in an acid || below H2: it reacts, 2H^+ + 2e^- -> H2 ; Cu and Ag: nothing || 5-5 || Zn + 2H^+ -> Zn^2+ + H2
+an alloy in an acid || only one metal reacts ; H2 gives its n, then its mass ; the rest is the other metal || 5-5 5-7 || 15 g of Cu and Fe, 0.2 mol of H2: 11.2 g of Fe, 3.8 g of Cu
+# A cell
+"anode and cathode" || lowest E°: anode, oxidation, − ; highest E°: cathode, reduction, + || 6-1 6-2 || Fe (−0.44) and Pb (−0.13): Fe is the anode
+"calculate ΔE" || E°(cathode) − E°(anode) ; > 0: spontaneous ; ≥ 0.3 V: complete || 6-2 || −0.13 − (−0.44) = 0.31 V: complete
+"write the symbol" || (−) anode metal, its ion ; the salt bridge ; the ion, cathode metal (+) || 6-1 || (−) Zn, Zn^2+, bridge, Cu^2+, Cu (+)
+"the new mass of the strip" || Q = I × t ; n(e^-) = Q ÷ 96 500 ; ÷ the number of e^- ; m = n × M ; cathode +, anode − || 6-3 || 1.5 × 10^-3 mol of e^-: 7.5 × 10^-4 mol of Cu, 0.048 g more
+# Balance
+"find the oxidation number" || O is −II, H is +I ; write the sum = the charge ; find x || 7-1 || SO4^2-: x − 8 = −2, x = +6
+"is it redox?" || find the oxidation numbers on the two sides ; one changes: yes || 7-1 7-2 || Ag^+ + Cl^- -> AgCl: no change, not redox
+"balance in acid" || halves ; atom, H2O, H^+, e^- ; the same e^-, then add || 7-3 || MnO4^- + 8H^+ + 5e^- -> Mn^2+ + 4H2O
+"balance in base" || balance in acid ; add HO^- on the two sides, as many as H^+ ; make H2O, and cancel || 7-3 7-4 || 14H^+ on the left: add 14HO^- on the two sides
+"with the oxidation numbers" || find the total change of each one ; down = up gives a and b ; H2O, then H^+ || 7-1 7-5 || Cr 6 and Fe 1: 1 Cr2O7^2- and 6 Fe^2+
+"show that it is a disproportionation" || the same species goes up and down ; write its two couples || 7-6 || ClO3^-/ClO^- and ClO^-/Cl^-

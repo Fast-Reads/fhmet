@@ -5,7 +5,7 @@
 - `move.js`: keeps old links and saved scores of these 4 lessons working.
 - `build.py`: question makers (answers are computed). `fig.js`, `xp.js`: drawings. `abs.json`, `abs.js`: lesson "Graphs with |x|".
 
-The builder also reads the folder `physics/` (Physics units 20 to 31). See `physics/README.md`.
+The builder also reads the folder `physics/` (Physics units 20 to 31). See `physics/README.md`. Then it reads `chemistry/`: see `chemistry/README.md`.
 
 **After every new build of index.html, run:** `python3 probability/build.py`. It puts Probability and all of this back in the page. Running it twice changes nothing.
 
@@ -15,6 +15,6 @@ Every question is a full sentence: it says what we know (the curve, the line, th
 
 `summary.txt`: the "if this, do this" summary of every lesson (Math and Physics). It is shown under the lesson and in the exercise pages. Edit it, then run `python3 probability/build.py`.
 
-`tricks.txt`: the page "All the tricks" (#math-all, #physics-all): the question says this || steps || lessons. After a change in `tricks.txt` or `summary.txt`, run `python3 probability/build.py`, then `python3 space/pdf.py` to make the two PDFs again.
+`tricks.txt`: the page "All the tricks" (#math-all, #physics-all, #chemistry-all): the question says this || steps || lessons. After a change in `tricks.txt` or `summary.txt`, run `python3 probability/build.py`, then `python3 space/pdf.py` to make the three PDFs again.
 
 `examples.txt`: one worked example for each lesson summary (key || question || step >> step). In `tricks.txt` the last part of each line is its example.

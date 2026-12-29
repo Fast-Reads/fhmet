@@ -142,10 +142,15 @@ def draw(name,k,seen):
 EX={};WX={};SV={};SM={};MD={}
 exec(RD('content.py'));UNITS=[UNIT];exec(RD('content2.py'));UNITS.append(UNIT);XTRA='';exec(RD('content3.py'));PH=os.path.join(HERE,'..','physics','')
 for f in sorted(z for z in os.listdir(PH) if re.match(r'content\d+\.py$',z)):exec(open(PH+f,encoding='utf-8').read())
+CHM=os.path.join(HERE,'..','chemistry','');CRD=lambda f:open(CHM+f,encoding='utf-8').read()       # the course Chemistry
+_g0=set(G);_ns=dict(globals())                                               # its own names: nothing of Math or Physics changes
+for f in('content1.py','content2.py'):exec(CRD(f),_ns)
+AW,CUN,chm,chmd,chall=(_ns[k] for k in('AW','CUN','chm','chmd','chall'))
+assert _ns['QS'] is QS and _ns['G'] is G
 for K,LV in QS.items():
     seen=set();EX[K]=[];SM[K]={};SV[K]=[];fam={}
     def famo(g):
-        if g not in fam:fam[g]=len(SV[K]);SV[K].append(draw(g,5 if g in("ppP","opQ") else 8,seen))
+        if g not in fam:fam[g]=len(SV[K]);SV[K].append(draw(g,5 if g in("ppP","opQ") or K[0]=="c" else 8,seen))
         return fam[g]*10
     for v,(txt,gs) in enumerate(LV,1):
         A=[]
@@ -164,6 +169,17 @@ for K,LV in QS.items():
             elif t in TG:sm.append(['0',famo(TG[t])])
             else:sm.append(['0']+[f'{v}.{j}' for j,(p,u) in enumerate(M) if u==t and j!=i][:2])
         EX[K].append(o);SM[K][str(v)]=sm
+    if K in AW:                                                            # chemistry: written questions with a number, made by the question makers
+        W_=[]
+        for g in AW[K]:
+            for _ in range(3000):
+                try:z=G[g]()
+                except AssertionError:continue
+                if len(z)>4 and z[0]+z[1] not in seen:break
+            else:raise SystemExit('no number: '+g)
+            seen.add(z[0]+z[1]);W_.append(dict(t='n',q=z[0],a=[[z[4][3],z[4][1],z[4][2]]],s=z[3],g_=g))
+        WX[K]=[x for p in it.zip_longest(W_,WX[K]) for x in p if x]
+        for x in WX[K]:x['e']=2
     EX[K]+=[None,WX[K]];sm=[]
     for q in WX[K]:sm.append(['0']+([famo(q.pop('g_'))] if 'g_' in q else []))
     SM[K]['5']=sm
@@ -174,27 +190,28 @@ for K in WX:
         if q['t']=='f' and q['a'][0][0]=='@':AFX.append(f"sp{len(AFX)}:x=>{q['a'][0][1:]}");q['a'][0]=f'sp{len(AFX)-1}'
 XTRA+='Object.assign(AF,{'+','.join(AFX)+'});\n'
 sys.path.insert(0,HERE);import clear as CL
+for K in AW:EX[K],SV[K],WX[K],MD[K]=chall(EX[K]),chall(SV[K]),None,[chmd(l) for l in MD[K]];WX[K]=EX[K][4]
 CLG=[];CL.walk(EX,0,CLG);CL.walk(SV,0,CLG)
 for K in WX:
-    for q in WX[K]:q['q']=(lambda t:t if K.startswith('physics') else CL.curve(t))(CL.clear(q['q'],'',K.startswith('physics')))
+    for q in WX[K]:q['q']=q['q'] if K in AW else (lambda t:t if K.startswith('physics') else CL.curve(t))(CL.clear(q['q'],'',K.startswith('physics')))
 if os.environ.get('CLEARLOG'):json.dump(CLG,open(os.environ['CLEARLOG'],'w'),ensure_ascii=False)
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));if(s[0]==='%')return CHF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});C.push({{id:'chemistry',n:'Chemistry',u:{J(CUN)}}});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+CRD('fig.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
 js=re.sub(r'(\d) °"',r'\1°"',js)
 js=re.sub(r'([A-Za-zε])<sub>(\w+)(?:</sub>|<\\/sub>)',r'$\1_{\2}$',js);assert '<sub' not in js
 # The summary "if this, do this" of every lesson: under the lesson (before the exercises) and in the exercise pages. Text: summary.txt
 SUMS={}
-for b in RD('summary.txt').split('== ')[1:]:
+for b in RD('summary.txt').split('== ')[1:]+chm(CRD('summary.txt')).split('== ')[1:]:
     k,*r=b.strip().split('\n');assert k not in SUMS,k;SUMS[k]=[x if x[:2]=='! ' else '| '+x for x in r]
     assert all(x[0]=='!' or x.count(' || ')==1 for x in SUMS[k]) and all(x.count('$')%2==0 for x in SUMS[k]),k
 # One worked example for each summary: examples.txt (key || question || step >> step)
 SUMQ={}
-for x in RD('examples.txt').strip().split('\n'):
+for x in RD('examples.txt').strip().split('\n')+chm(CRD('examples.txt')).strip().split('\n'):
     k,q,w=x.split(' || ');assert k in SUMS and k not in SUMQ and x.count('$')%2==0,x;SUMQ[k]=[q,w.split(' >> ')]
 assert set(SUMQ)==set(SUMS),set(SUMS)-set(SUMQ)
 # "All the tricks": the question says this -> the steps -> the lessons. Text: tricks.txt
 TR_={}
-for b in RD('tricks.txt').split('== ')[1:]:
+for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1:]:
     c,*r=b.strip().split('\n');TR_[c]=[]
     for x in r:
         if x[:2]=='# ':TR_[c].append([x[2:],[]]);continue

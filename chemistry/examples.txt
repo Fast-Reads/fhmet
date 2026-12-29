@@ -1,0 +1,29 @@
+chemistry-1-1 || Find the formula of aluminum sulfate, then write its equation in water. || Al^3+ and SO4^2-: 2 × 3 = 6+ and 3 × 2 = 6− >> The formula: Al2(SO4)3 >> Al2(SO4)3 -> 2Al^3+ + 3SO4^2-
+chemistry-1-2 || Balance Al + O2 -> Al2O3. || O: 2 and 3, so we take 6: 3O2 and 2Al2O3 >> Al: 4 on the right, so 4Al >> 4Al + 3O2 -> 2Al2O3
+chemistry-1-3 || Find n in 50 mL of a solution with C = 0.2 mol/L. || V = 50 ÷ 1000 = 0.05 L >> n = 0.2 × 0.05 = 0.01 mol
+chemistry-2-1 || Find n in 4.9 g of H2SO4 (H 1, S 32, O 16). || M = 2 + 32 + 4 × 16 = 98 g/mol >> n = 4.9 ÷ 98 = 0.05 mol
+chemistry-2-2 || Find the mass of 12 L of O2 (Vm = 24 L/mol, M = 32 g/mol). || n = 12 ÷ 24 = 0.5 mol >> m = 0.5 × 32 = 16 g
+chemistry-3-1 || We dissolve 0.05 mol of CuCl2 in 250 mL of solution. Find C and [Cl^-]. || C = 0.05 ÷ 0.25 = 0.2 mol/L >> CuCl2 -> Cu^2+ + 2Cl^- >> [Cl^-] = 2 × 0.2 = 0.4 mol/L
+chemistry-3-2 || We dissolve 2 g of NaOH (40 g/mol) in 500 mL of solution. Find the two concentrations. || Mass concentration: 2 ÷ 0.5 = 4 g/L >> C = 4 ÷ 40 = 0.1 mol/L
+chemistry-3-3 || H2SO4: 98% by mass, ρ = 1840 g/L, M = 98 g/mol. Find C. || 1 L has the mass 1840 g >> H2SO4 in it: 98 × 1840 ÷ 100 = 1803 g >> C = 1803 ÷ 98 = 18.4 mol/L
+chemistry-3-4 || HCl: 2 mol/L. We want 100 mL at 0.1 mol/L. Which volume do we take? || F = 2 ÷ 0.1 = 20 >> V1 = 100 ÷ 20 = 5 mL >> A pipet of 5 mL and a volumetric flask of 100 mL
+chemistry-3-5 || We want 200 mL of KOH (56 g/mol) at 0.5 mol/L. Which mass do we weigh? || n = 0.5 × 0.2 = 0.1 mol >> m = 0.1 × 56 = 5.6 g
+chemistry-4-1 || 2Al + 3Cl2 -> 2AlCl3. 5.4 g of Al (27 g/mol) react. Find n(Cl2). || n(Al) = 5.4 ÷ 27 = 0.2 mol >> $\f{n(Al)}{2}=\f{n(Cl2)}{3}$ >> n(Cl2) = 3 × 0.2 ÷ 2 = 0.3 mol
+chemistry-4-2 || N2 + 3H2 -> 2NH3, with 0.2 mol of N2 and 0.3 mol of H2. Find n(NH3) at the end. || R(N2) = 0.2. R(H2) = 0.3 ÷ 3 = 0.1 >> The smallest: H2 is limiting >> n(NH3) = 2 × 0.1 = 0.2 mol
+chemistry-4-3 || Zn + 2H^+ -> Zn^2+ + H2, with 0.1 mol of Zn and 0.12 mol of H^+. Find the end. || Zn: 0.1 − x. H^+: 0.12 − 2x >> 0.1 − x = 0: x = 0.1. 0.12 − 2x = 0: x = 0.06. We keep 0.06 >> Zn: 0.04 mol. H^+: 0. Zn^2+: 0.06. H2: 0.06
+chemistry-5-1 || Zn + Cu^2+ -> Zn^2+ + Cu. Find the agents and the couples. || Zn -> Zn^2+ + 2e^-: oxidation. Zn is the reducing agent >> Cu^2+ + 2e^- -> Cu: reduction. Cu^2+ is the oxidizing agent >> Couples: Cu^2+/Cu and Zn^2+/Zn
+chemistry-5-2 || Write the net equation of Al with Ag^+. || Al -> Al^3+ + 3e^- >> Ag^+ + e^- -> Ag, × 3 >> Al + 3Ag^+ -> Al^3+ + 3Ag
+chemistry-5-3 || Does Fe react with Pb^2+? And with Zn^2+? || Pb^2+ is above Fe: yes, Fe + Pb^2+ -> Fe^2+ + Pb >> Zn^2+ is below Fe: no reaction
+chemistry-5-4 || A strip of Fe is in CuSO4. What do we observe? || Cu^2+ is above Fe: they react >> The color goes from blue to pale green >> A red-brown deposit of Cu is on the strip
+chemistry-5-5 || 1.12 g of Fe (56 g/mol) reacts with an excess of HCl. Find V(H2) (Vm = 24). || Fe + 2H^+ -> Fe^2+ + H2 >> n(Fe) = 1.12 ÷ 56 = 0.02 mol = n(H2) >> V = 0.02 × 24 = 0.48 L
+chemistry-5-6 || An excess of Zn is in 100 mL of CuSO4, 0.2 mol/L. Find the final solution. || Cu^2+ is limiting: [Cu^2+] = 0 >> n(Zn^2+) = 0.02 mol: [Zn^2+] = 0.02 ÷ 0.1 = 0.2 mol/L >> SO4^2- is a spectator: 0.2 mol/L
+chemistry-5-7 || 10 g of brass (Cu and Zn) with acid give 1.2 L of H2 (Vm = 24, Zn 65.4). Find the % of Zn. || Only Zn reacts: n(Zn) = n(H2) = 1.2 ÷ 24 = 0.05 mol >> m(Zn) = 0.05 × 65.4 = 3.27 g >> 3.27 ÷ 10 × 100 = 32.7%
+chemistry-6-1 || A cell with Mg^2+/Mg and Ag^+/Ag. Find the anode, the cathode and the two halves. || Mg is below: anode, Mg -> Mg^2+ + 2e^- >> Ag is above: cathode, Ag^+ + e^- -> Ag >> The electrons go from Mg to Ag in the wire
+chemistry-6-2 || E°(Ag^+/Ag) = 0.80 V and E°(Ni^2+/Ni) = −0.23 V. Find ΔE. || Ni has the lowest E°: anode. Ag is the cathode >> ΔE = 0.80 − (−0.23) = 1.03 V >> More than 0.3 V: complete
+chemistry-6-3 || A cell gives 0.5 A for 193 s. Find the mass of Cu formed (63.5 g/mol). || Q = 0.5 × 193 = 96.5 C >> n(e^-) = 96.5 ÷ 96 500 = 0.001 mol >> n(Cu) = 0.001 ÷ 2 = 0.0005 mol >> m = 0.0005 × 63.5 = 0.032 g
+chemistry-7-1 || Find the oxidation number of Mn in MnO4^-. || x + 4(−2) = −1 >> x = −1 + 8 = +7 >> Mn is +VII
+chemistry-7-2 || Is N2 + 3H2 -> 2NH3 a redox reaction? || N: 0 → −III, down: N2 is the oxidizing agent >> H: 0 → +I, up: H2 is the reducing agent >> Yes, it is redox
+chemistry-7-3 || Balance MnO4^- + Fe^2+ -> Mn^2+ + Fe^3+ in acid. || MnO4^- + 8H^+ + 5e^- -> Mn^2+ + 4H2O >> Fe^2+ -> Fe^3+ + e^-, × 5 >> MnO4^- + 5Fe^2+ + 8H^+ -> Mn^2+ + 5Fe^3+ + 4H2O
+chemistry-7-4 || The acid equation has 2H^+ on the left and 1H2O on the right. Write it in base. || Add 2HO^- on the two sides >> Left: 2H^+ + 2HO^- become 2H2O. Right: 1H2O and 2HO^- >> Cancel 1H2O: 1H2O on the left, 2HO^- on the right
+chemistry-7-5 || Find a and b for a MnO4^- and b Fe^2+. || Mn: +VII → +II, change 5. Fe: +II → +III, change 1 >> a × 5 = b × 1 >> a = 1 and b = 5
+chemistry-7-6 || Is 2H2O2 -> 2H2O + O2 a disproportionation? || O in H2O2: −I >> In H2O: −II (down). In O2: 0 (up) >> The same species goes up and down: yes

@@ -176,7 +176,8 @@ def clear(t,a='',phys=0):
 def walk(o,phys=0,seen=None):
     # o = lists of questions [question, correct, w1, w2, w3, [steps], ...]: writes every question again
     if isinstance(o,dict):
-        for k,v in o.items():walk(v,phys or str(k).startswith('physics'),seen)
+        for k,v in o.items():
+            if not str(k).startswith('chemistry'):walk(v,phys or str(k).startswith('physics'),seen)   # chemistry: already full sentences
     elif isinstance(o,list):
         if len(o)>5 and isinstance(o[0],str) and isinstance(o[1],str) and isinstance(o[5],list):
             w=clear(o[0],o[1],phys)
