@@ -16,6 +16,8 @@ we want the signs, and P > 0 || first check Δ ≥ 0. Then look at S: S > 0, two
 we see $x'^2+x''^2$ || write $S^2−2P$
 we see $\f{1}{x'}+\f{1}{x''}$ || write $\f{S}{P}$
 == math-6-3
+"factor", "write it as $a(x−x')(x−x'')$" || find the roots, then put them in. Keep **a** in front
+root 2, root −1 || the factors are (x − 2) and (x + 1): the sign changes
 Δ > 0 || outside the roots: sign of a. Between the roots: the opposite sign
 Δ = 0 || sign of a everywhere, and 0 at the root
 Δ < 0 || sign of a everywhere
@@ -200,7 +202,7 @@ the two slopes are different || not differentiable: a corner
 the slope → ∞ || not differentiable: vertical tangent
 == math-1-4
 "study the variation" || find f′, solve f′ = 0, then make the sign table
-f′ > 0 || f goes up ↗
+f′ > 0 || f goes up ↗. (f > 0 is different: over the x-axis)
 f′ < 0 || f goes down ↘
 f′(x) = 0 || the tangent is horizontal: maybe a max or a min. Look at the sign
 f′ = 0, and the sign goes + then − || max

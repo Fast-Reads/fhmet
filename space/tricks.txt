@@ -1,0 +1,103 @@
+== math
+# First, understand the words
+"find f(2)" || put x = 2 in f ; the result is a **y** || 5-3
+"solve f(x) = 2" || write the formula = 2 ; find the **x** || 4-1
+"the point is on the curve" || put its x in f ; you must find its y || 5-3
+"substitute" || replace the letter by the number, with brackets: $(−1)^2=1$ || 1-4
+"show that…" || the answer is given: do the steps to find it ; if you do not find it, still use it in the next question || 4-4
+# f or f′? What does the sign say?
+f(x) > 0 || the curve is **over** the x-axis || 4-5
+f(x) < 0 || the curve is **under** the x-axis || 4-5
+f(x) = 0 || the curve meets the x-axis || 4-1
+f′(x) > 0 || the curve goes **up** ↗ || 1-4
+f′(x) < 0 || the curve goes **down** ↘ || 1-4
+f′(x) = 0 || the tangent is **flat** ; maybe a max or a min: look at the sign of f′ || 1-4
+f(2) and f′(2) || f(2) is the **y** of the point ; f′(2) is the **slope** at this point || 1-6
+# Quadratic: roots, factors, sign
+"solve $ax^2+bx+c=0$" || put all on one side ; find Δ ; find the roots || 6-1
+"factor", "write it as $a(x−x')(x−x'')$" || find the roots with Δ ; put them in $a(x−x')(x−x'')$ ; keep a in front ; root 2 gives (x − 2), root −1 gives (x + 1) || 6-1 6-3
+"solve f(x) > 0" or "f(x) < 0" || put 0 on one side ; find the roots ; make the sign table ; take the parts with + (or −) || 6-1 6-3
+degree 3 || find one root p: try 1, −1, 2, −2… ; divide by (x − p) ; solve the degree 2 part || 6-21
+"sum and product of the roots" || $S=−\f{b}{a}$ and $P=\f{c}{a}$ || 6-2
+"for which m…" || find Δ with m ; study its sign || 6-5
+# Domain, limits, asymptotes
+"find the domain" || a fraction: denominator ≠ 0 ; a root: inside ≥ 0 ; two conditions: take the x good for the two || 5-1
+a limit when x → ∞ || keep the biggest power up, and the biggest power down ; simplify ; put ∞ || 2-1
+a limit when x → a || put x = a ; a number: finished ; $\f{a}{0}$: ∞, find the sign on the left and on the right ; $\f{0}{0}$: factor or conjugate, simplify, put a again || 2-4 2-3
+"find the asymptotes" || limit at a = ∞: vertical, **x = a** ; limit at ∞ = b: horizontal, **y = b** ; limit at ∞ = ∞: maybe oblique, show f(x) − (ax + b) → 0 || 2-1 2-3 2-2
+"is f continuous at a?" || find f(a) ; find the limit at a, left and right ; all equal: yes || 2-3 2-6
+# Derivative
+"find f′(x)" || is it a sum, a product, a fraction, a power or a root? ; take the rule of this form ; more than x inside: multiply by u′ || 1-2 1-3
+"is f differentiable at a?" || first, f must be continuous at a ; find the slope on the left and on the right ; the same number: yes || 2-6 1-7
+# Tangent
+"tangent at x = a" || put a in **f**: this gives the point ; find f′, and put a in **f′**: this gives the slope ; write $y=f'(a)(x−a)+f(a)$ || 1-2 1-6
+"horizontal tangent" || solve f′(x) = 0 ; put this x in f to have the point || 1-6
+"tangent parallel to y = mx + p" || the slopes are equal: solve f′(x) = m ; put this x in f || 7-3 1-6
+"tangent perpendicular to y = mx + p" || solve f′(x) × m = −1 ; put this x in f || 7-3 1-6
+"tangent through a point A" || put the x of A in f: is A on the curve? ; yes: tangent at A ; no, and we want the slope (degree 2): slope s, then Δ = 0 ; no, and we want the x where it touches: call it t || 1-21
+# Max, min, table
+"is f increasing or decreasing?" || find f′ ; solve f′(x) = 0 ; make the sign table of f′ ; + is ↗, − is ↘ || 1-2 6-3 1-4
+"find the max or the min" || solve f′(x) = 0: this gives x ; check that the sign of f′ changes ; put x in **f**: this y is the max or the min || 6-1 1-4
+"the minimum is −1, at x = 2" || it means f(2) = −1 ; and f′(2) = 0 || 1-4
+"find a and b" || each piece of information gives one equation: a point gives f(…) = …, a slope gives f′(…) = … ; solve the equations together || 1-4 4-4
+"the biggest area", "the smallest perimeter" || write it with one letter ; derive ; solve derivative = 0 ; check the sign ; put the letter back to have the answer || 1-22
+"inflection point" || find f″ ; solve f″(x) = 0 ; check that the sign changes ; put x in **f** || 1-5
+# Curve
+"study f and draw its curve" || domain ; limits, then asymptotes ; f′ and its sign ; table, with the max and the min ; draw the asymptotes, the points, then the curve || 5-1 2-1 2-2 1-4 3-4
+"where does the curve cut the axes?" || x-axis: solve f(x) = 0 ; y-axis: find f(0) || 4-1
+"where do the curve and the line meet?" || solve f(x) = y of the line || 4-1
+"position of the curve and the line" || find f(x) − y ; make its sign table ; + is above, − is below || 6-3 3-2
+"how many solutions has f(x) = m?" || draw the horizontal line y = m ; count the common points || 4-1
+"center" or "axis" of symmetry || the domain must have a in the middle ; axis: f(2a − x) = f(x) ; center: f(2a − x) + f(x) = 2b || 3-1
+"draw |f(x)|" || the part under the x-axis goes up || 4-21
+# Lines
+"equation of a line" || find the slope ; put one point in $y−y_A=a(x−x_A)$ || 7-2
+"parallel", "perpendicular" || parallel: the same slope ; perpendicular: the product of the slopes is −1 || 7-3
+# Space and vectors
+"show that a line ⊥ a plane" || find two lines of the plane that cut each other ; show that the line is ⊥ to each one || 20-2
+"show that A, B, C are on one line" || find $\overrightarrow{AB}$ and $\overrightarrow{AC}$ ; the same k for all the numbers: yes || 21-3
+# Probability
+"how many ways?" || does the order count? ; can we repeat? ; draw the boxes || 9-2
+"and", then "or" || along one path: multiply ; two paths: add || 9-5
+"at least one" || 1 − P(none) || 9-5
+"given that B" || divide by the total of B || 9-6
+== physics
+# Always, for every problem
+any problem || write the numbers with units: m, kg, s ; draw the picture and the forces ; choose the axis ; write the law with letters, then put the numbers ; write the unit of the answer || 1-1
+"at rest" or "constant speed" || a = 0 ; so the sum of the forces is 0 || 2-1
+# Motion
+we have x, and want v or a || derive once: v ; derive two times: a || 20-1
+there is t in the question || $v=at+v_0$ ; $x=\f{1}{2}at^2+v_0t+x_0$ || 20-2
+no t in the question || $v^2−v_0^2=2a(x−x_0)$ || 20-2
+a graph of v || the slope is a ; the area is the distance || 20-3
+a circle || v = Rω ; $a=\f{v^2}{R}$, to the center || 20-4
+# Forces
+a force has an angle || cos: the part that touches the angle ; sin: the part in front of the angle ; put the sign from the axis || 1-2
+"find the acceleration" || draw the forces ; take x along the motion ; write ΣF = ma on x || 2-1 2-2
+an incline || along the slope: mg sin α ; N = mg cos α ; friction is opposite to the motion || 1-3 2-3
+wagons and strings || all together: find a ; cut one string: find T || 22-3
+# Falling and throwing
+a ball goes up || at the top, v = 0 ; a is always g, down || 21-1
+a throw || x: constant speed ; y: constant acceleration −g ; the two have the same t || 21-2 21-3
+"maximum height" || put $v_y=0$ ; find t ; put t in y || 21-4
+"range" || put y = 0 ; find t ; put t in x || 21-4
+# Rotation
+"the bar is at rest" || the sum of the moments is 0 ; the sum of the forces is 0 || 23-1 23-2
+"find the angular acceleration" || find the moment M ; find I ; θ″ = M ÷ I || 23-3 23-4
+a pulley with masses || one equation for each body ; then a = rθ″ || 23-5
+# Work and energy
+forces and a distance, no time || kinetic energy: change = sum of the works || 24-1 24-2
+no friction || energy at the start = energy at the end || 24-3
+with friction || the change of energy is −f × d || 24-3
+# Waves and sound
+a wave || f = 1 ÷ T ; λ = V × T || 25-1
+"bright or dark?" || find δ = d₂ − d₁ ; divide by λ ; 0, 1, 2: bright. 0.5, 1.5: dark || 26-1
+a string with n loops || L = n × λ ÷ 2 || 26-2
+sound level || find I ; then dB = 10 log(I ÷ 10⁻¹²) || 27-1 27-2
+# Electricity and magnetism
+two charges || $F=k\f{|q_1q_2|}{d^2}$ ; the same sign: repel. Opposite: attract || 28-1
+two plates || E = U ÷ d ; F = |q| × E || 28-2 28-3
+capacitors || Q = CU ; parallel: add the C ; series: add the 1 ÷ C || 29-1 29-2
+charging, discharging || τ = RC ; at τ: 63% when it charges, 37% when it discharges ; at 5τ: finished || 29-3
+the field of a wire or a coil || take the formula of its shape ; find the direction with the right hand || 30-2
+a wire in a field B || F = BIℓ sin α ; right hand for the direction || 31-1 31-2

@@ -1,0 +1,17 @@
+# Makes math-summary.pdf and physics-summary.pdf from tricks.txt and summary.txt. Run it after probability/build.py: python3 space/pdf.py
+import os,subprocess,time
+from playwright.sync_api import sync_playwright as P
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sv=subprocess.Popen(['python3','-m','http.server','8391','--bind','127.0.0.1','-d',R],stdout=-3,stderr=-3);time.sleep(1)
+CSS='''@page{size:A4}body{background:#fff!important;color:#171f5c;font-size:11pt;line-height:1.4;margin:0}#pd h1{font-size:22pt;margin:0 0 4pt}#pd h2{font-size:15pt;margin:14pt 0 6pt;break-after:avoid}#pd h3{font-size:12pt;margin:0 0 2pt;break-after:avoid}#pd>p{margin:0 0 6pt}
+#pd .tr{display:grid;grid-template-columns:5fr 8fr;column-gap:14pt;padding:5pt 0;break-inside:avoid;border-top:1px solid #d5d8e2}#pd .tr .lk{grid-column:2;font-size:9.5pt;color:#5b606b}#pd .tr .lk a{padding:0;display:inline;color:#5b606b;text-decoration:none}#pd .tr ol{margin:0;padding-left:16pt}#pd .tr ol.o1{padding-left:0}#pd .tr li{margin:1pt 0}#pd .tr li:has(.mfrac){margin:7pt 0}#pd .trs{margin:0}
+#pd .tb>div{min-height:0!important;display:grid!important;grid-template-columns:5fr 8fr!important;column-gap:14pt;align-items:start;padding:3.5pt 0!important;break-inside:avoid;font-size:11pt;border-top:1px solid #d5d8e2}#pd .tb>div>*{margin:0;padding:0}#pd .tr>p:first-child{font-weight:600}#pd .tb{margin:0}#pd .no{break-inside:avoid;margin:4pt 0;padding:5pt 8pt}#pd .pdl{break-inside:avoid;margin:0 0 14pt}#pd .pdn{break-before:page}'''
+try:
+  with P() as p:
+    b=p.chromium.launch()
+    for c,n in(('math','Math'),('physics','Physics')):
+        g=b.new_context(viewport={'width':800,'height':1000},color_scheme='light',service_workers='block').new_page();g.goto('http://127.0.0.1:8391/index.html#'+c);g.wait_for_selector('.unit')
+        g.evaluate('''([k,css,n])=>{document.querySelectorAll('body style').forEach(z=>document.head.append(z));const h=pdfT(k);document.body.innerHTML='<main class="w '+k+'" style="padding:0;margin:0;max-width:none">'+h+'</main>';document.title='Fhmet '+n+' summary';const s=document.createElement('style');s.textContent=css;document.head.append(s);document.querySelectorAll('#pd a').forEach(a=>a.href='https://fast-reads.github.io/fhmet/'+a.hash)}''',[c,CSS,n])
+        g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
+        g.pdf(path=f'{R}/{c}-summary.pdf',format='A4',print_background=True,display_header_footer=True,header_template='<span></span>',footer_template=f'<div style="width:100%;text-align:center;font-size:9px;color:#5b606b">Fhmet {n} &nbsp; <span class="pageNumber"></span> / <span class="totalPages"></span></div>',margin=dict(top='14mm',bottom='16mm',left='15mm',right='15mm'))
+finally:sv.kill()

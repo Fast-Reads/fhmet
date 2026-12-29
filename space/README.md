@@ -14,3 +14,5 @@ Every question is a full sentence: it says what we know (the curve, the line, th
 `clear.py` turns short questions into sentences when we build (Space, Physics 20 to 31, Probability). The older lessons in `index.html` are already written this way: write new questions there as full sentences.
 
 `summary.txt`: the "if this, do this" summary of every lesson (Math and Physics). It is shown under the lesson and in the exercise pages. Edit it, then run `python3 probability/build.py`.
+
+`tricks.txt`: the page "All the tricks" (#math-all, #physics-all): the question says this || steps || lessons. After a change in `tricks.txt` or `summary.txt`, run `python3 probability/build.py`, then `python3 space/pdf.py` to make the two PDFs again.
