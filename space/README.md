@@ -16,3 +16,5 @@ Every question is a full sentence: it says what we know (the curve, the line, th
 `summary.txt`: the "if this, do this" summary of every lesson (Math and Physics). It is shown under the lesson and in the exercise pages. Edit it, then run `python3 probability/build.py`.
 
 `tricks.txt`: the page "All the tricks" (#math-all, #physics-all): the question says this || steps || lessons. After a change in `tricks.txt` or `summary.txt`, run `python3 probability/build.py`, then `python3 space/pdf.py` to make the two PDFs again.
+
+`examples.txt`: one worked example for each lesson summary (key || question || step >> step). In `tricks.txt` the last part of each line is its example.

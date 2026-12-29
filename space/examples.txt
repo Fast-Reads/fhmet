@@ -1,0 +1,94 @@
+math-6-1 || Solve $x^2−x−6=0$. || Δ = (−1)² − 4 × 1 × (−6) = 1 + 24 = 25, and √Δ = 5 >> $x'=\f{1+5}{2}=3$ and $x''=\f{1−5}{2}=−2$
+math-6-2 || $x^2−7x+10=0$. Find S, P and the signs of the roots. || S = 7 and P = 10 >> Δ = 49 − 40 = 9 > 0: the roots exist >> P > 0 and S > 0: two roots + (they are 2 and 5)
+math-6-3 || Solve $x^2−x−6<0$. || The roots are −2 and 3 >> a = 1 > 0: + outside, − between >> We want −: ]−2 ; 3[
+math-6-4 || Solve $x^4−5x^2+4=0$. || Put $X=x^2$: $X^2−5X+4=0$ >> X = 1 or X = 4 >> x² = 1: x = 1 or −1. x² = 4: x = 2 or −2
+math-6-21 || Solve $x^3−2x^2−5x+6=0$. || 1 − 2 − 5 + 6 = 0: 1 is a root >> Divide by (x − 1): $(x−1)(x^2−x−6)=0$ >> The roots: 1, 3 and −2
+math-6-5 || $x^2−4x+m=0$. For which m are there 2 roots? || Δ = 16 − 4m >> 2 roots: 16 − 4m > 0 >> m < 4
+math-7-1 || A(1, 2) and B(4, 6). Find the length AB and the midpoint. || The vector AB is (4 − 1, 6 − 2) = (3, 4) >> AB = √(9 + 16) = 5 >> Midpoint: ((1 + 4) ÷ 2, (2 + 6) ÷ 2) = (2.5, 4)
+math-7-2 || Find the line (AB), with A(1, 2) and B(3, 8). || Slope: (8 − 2) ÷ (3 − 1) = 3 >> y − 2 = 3(x − 1) >> y = 3x − 1
+math-7-3 || Find the line perpendicular to y = 2x + 1 that passes through A(4, 1). || The slope is $−\f{1}{2}$ >> Put A in y = −½x + b: 1 = −2 + b, so b = 3 >> y = −½x + 3
+math-7-4 || (d): x = 1 + 2t, y = 3 − t. Is M(5, 1) on (d)? || From x: 5 = 1 + 2t, so t = 2 >> From y: 1 = 3 − t, so t = 2 >> The same t: yes
+math-5-3 || f(x) = x² − 4x + 3. Find f(2). Then solve f(x) = 3. || f(2) = 4 − 8 + 3 = −1 >> f(x) = 3: x² − 4x = 0, so x(x − 4) = 0 >> x = 0 or x = 4
+math-5-1 || Find the domain of $f(x)=\f{\r{x−1}}{x−3}$. || The root: x − 1 ≥ 0, so x ≥ 1 >> The denominator: x ≠ 3 >> D = [1 ; 3[ ∪ ]3 ; +∞[
+math-5-2 || Find the range of f(x) = x² − 4x + 3. || a = 1 > 0: the vertex is the lowest point >> x = 4 ÷ 2 = 2, and f(2) = −1 >> The range is [−1 ; +∞[
+math-2-1 || Find $\l{x→+∞}\f{2x^2+1}{x^2−3x}$. || Biggest power up: 2x². Down: x² >> $\f{2x^2}{x^2}=2$ >> The limit is 2
+math-2-4 || Find $\l{x→2^{+}}\f{1}{x−2}$. || Take a number a little more than 2: 2.1 >> 2.1 − 2 = 0.1, so the bottom is $0^+$ >> 1 ÷ 0⁺ = +∞
+math-2-3 || Find $\l{x→3}\f{x^2−9}{x−3}$. || Put x = 3: $\f{0}{0}$ >> Factor: $\f{(x−3)(x+3)}{x−3}=x+3$ >> Put x = 3 again: 6
+math-2-5 || Find $\l{x→−∞}\f{\r{x^2+1}}{x}$. || Keep the biggest term in the root: $\r{x^2}$ >> x → −∞, so $\r{x^2}=−x$ >> $\f{−x}{x}=−1$
+math-2-2 || Find the asymptotes of $f(x)=\f{2x+1}{x−3}$. || x = 3: 7 ÷ 0 gives ∞. Vertical asymptote x = 3 >> x → ∞: $\f{2x}{x}=2$. Horizontal asymptote y = 2
+math-2-6 || f(x) = x + 1 for x ≤ 2, and f(x) = x² − 1 for x > 2. Is f continuous at 2? || f(2) = 3, and the left limit is 3 >> Right limit: 4 − 1 = 3 >> All 3 equal: continuous
+math-1-1 || f(x) = x². Find f′(3) with the definition. || $\f{(3+h)^2−9}{h}=\f{6h+h^2}{h}=6+h$ >> h → 0: f′(3) = 6
+math-1-2 || Derive $f(x)=\f{x}{x+1}$. || A fraction: u = x, v = x + 1, u′ = 1, v′ = 1 >> $f'(x)=\f{1(x+1)−1×x}{(x+1)^2}$ >> $f'(x)=\f{1}{(x+1)^2}$
+math-1-3 || Derive $f(x)=(3x+1)^4$. || u = 3x + 1 and u′ = 3 >> $f'(x)=4(3x+1)^3×3$ >> $f'(x)=12(3x+1)^3$
+math-1-6 || f(x) = x² − 2x. Find the tangent at x = 3. || Point: f(3) = 9 − 6 = 3 >> Slope: f′(x) = 2x − 2, so f′(3) = 4 >> y = 4(x − 3) + 3 = 4x − 9
+math-1-21 || f(x) = x² and A(1, −3). At which x do the tangents through A touch the curve? || f(1) = 1, not −3: A is not on the curve. We want x: way 2 >> Tangent at x = t: y = 2t(x − t) + t² >> Put x = 1 and y = −3: −3 = 2t(1 − t) + t² >> t² − 2t − 3 = 0: t = −1 and t = 3
+math-1-7 || Is f(x) = |x − 2| differentiable at 2? || f is continuous at 2 >> Left slope −1, right slope 1 >> Different: not differentiable, a corner
+math-1-4 || Find the max or the min of f(x) = x² − 6x + 5. || f′(x) = 2x − 6 = 0: x = 3 >> f′ goes − then +: a min >> Substitute in f: f(3) = 9 − 18 + 5 = −4 >> The minimum is −4, at x = 3
+math-1-22 || Two numbers have the sum 10. Find their biggest product. || One letter: P = x(10 − x) = 10x − x² >> P′ = 10 − 2x = 0: x = 5 >> + then −: a max. P = 5 × 5 = 25
+math-1-5 || Find the inflection point of f(x) = x³ − 3x². || f′(x) = 3x² − 6x and f″(x) = 6x − 6 >> f″ = 0 for x = 1, and the sign changes >> f(1) = 1 − 3 = −2: I(1, −2)
+math-3-1 || f(x) = x² − 4x. Show that x = 2 is an axis of symmetry. || The domain is ℝ: centered at 2 >> f(4 − x) = (4 − x)² − 4(4 − x) = x² − 4x >> f(4 − x) = f(x): yes
+math-3-2 || Compare the curve of f(x) = x² and the line y = 2x + 3. || f(x) − y = x² − 2x − 3, roots −1 and 3 >> Between −1 and 3: −, C is below >> Outside: +, C is above
+math-3-3 || Find the vertex of y = x² − 4x + 3. || $x_S=\f{4}{2}=2$ >> $y_S=4−8+3=−1$, so S(2, −1) >> a = 1 > 0: S is a min
+math-3-4 || Study $f(x)=\f{1}{x−1}$. || Domain: x ≠ 1 >> Asymptotes: x = 1 and y = 0 >> $f'(x)=−\f{1}{(x−1)^2}<0$: ↘ on each part >> Draw the two dashed lines, then two parts that go down
+math-4-5 || The curve goes down to the point (1, −2), then goes up. What do we read? || f(1) = −2: the point is under the x-axis >> At x = 1 the tangent is flat: f′(1) = 0 >> ↘ then ↗: the minimum is −2
+math-4-1 || f(x) = x². How many solutions has f(x) = 4? || Draw the line y = 4 >> It cuts the curve at 2 points >> 2 solutions: x = −2 and x = 2
+math-4-21 || How do we draw y = |x² − 4| from y = x² − 4? || Between −2 and 2, the curve is under the x-axis >> This part goes up: (0, −4) becomes (0, 4) >> The rest does not change
+math-4-3 || The curves y = x² + mx − m pass through a fixed point. Find it. || Take m out: y = x² + m(x − 1) >> x − 1 = 0, so x = 1 >> y = 1: the point is (1, 1)
+math-4-4 || f(x) = ax² + b. The curve passes through (0, 1), and f′(1) = 6. Find a and b. || The point: f(0) = b = 1 >> The slope: f′(x) = 2ax, so 2a = 6 and a = 3 >> f(x) = 3x² + 1
+math-20-1 || ABCDEFGH is a cube, with E over A and G over C. Are (AB) and (CG) coplanar? || They have no common point >> They are not parallel >> Not coplanar: skew
+math-20-2 || ABCDEFGH is a cube, with E over A. Show that (AE) ⊥ (ABCD). || (AE) ⊥ (AB) and (AE) ⊥ (AD): sides of squares >> (AB) and (AD) are in (ABCD), and they cut at A >> So (AE) ⊥ (ABCD)
+math-20-3 || A cube has the side 1, with G over C. Find the angle of (AG) and the plane (ABCD). || Go down from G: we arrive at C. The angle is GAC >> AC = √2 and CG = 1 >> tan = 1 ÷ √2, so about 35°
+math-20-4 || MA = MB, NA = NB and PA = PB. M, N, P are not on one line. What is the plane (MNP)? || Each point is at the same distance from A and B >> 3 points, not on one line, make one plane >> (MNP) is the mediator plane of [AB]
+math-21-1 || Simplify $\overrightarrow{AB}+\overrightarrow{CD}+\overrightarrow{BC}$. || Change the order: $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}$ >> Chasles: $\overrightarrow{AC}+\overrightarrow{CD}=\overrightarrow{AD}$
+math-21-2 || Do u(1, 2, 3) and v(2, 4, 6) have the same direction? || 2 ÷ 1 = 2, 4 ÷ 2 = 2, 6 ÷ 3 = 2 >> The same k 3 times: yes, v = 2u
+math-21-3 || Are A(1, 0, 2), B(3, 1, 1) and C(5, 2, 0) on one line? || The vector AB is (2, 1, −1), and AC is (4, 2, −2) >> AC = 2 AB: yes
+math-9-1 || In a class of 30, 12 play football, 10 play tennis, and 4 play both. How many play at least one? || 12 + 10 − 4 = 18 play at least one >> Neither: 30 − 18 = 12
+math-9-2 || How many numbers of 3 digits can we write with 1, 2, 3, 4, 5? || No repetition: 5 × 4 × 3 = 60 >> With repetition: 5 × 5 × 5 = 125
+math-9-3 || 5 people stand in a line. A and B stay together. How many ways? || AB is 1 block, so we order 4 blocks: 4! = 24 >> Inside the block: 2! = 2 >> 24 × 2 = 48
+math-9-4 || P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. Find P(A ∪ B). || 0.5 + 0.4 − 0.2 = 0.7 >> Neither: 1 − 0.7 = 0.3
+math-9-5 || A bag has 3 red and 2 blue balls. We take 2, without replacement. Find P(same color). || RR: $\f{3}{5}×\f{2}{4}=\f{6}{20}$ >> BB: $\f{2}{5}×\f{1}{4}=\f{2}{20}$ >> Add: $\f{8}{20}=\f{2}{5}$
+math-9-6 || 25 students are girls, and 10 of these girls play music. We know that the student is a girl. Find P(she plays music). || "We know that": divide by the total of the girls >> $\f{10}{25}=\f{2}{5}$
+physics-20-1 || x = 2t² and y = 3t (in m). Find the speed at t = 1 s. || $v_x=4t=4$ and $v_y=3$ >> v = √(16 + 9) = 5 m/s
+physics-20-2 || A car starts from rest with a = 2 m/s². Find its speed after 100 m. || No t in the question: v² − 0 = 2 × 2 × 100 = 400 >> v = 20 m/s
+physics-20-3 || v goes from 0 to 10 m/s in 5 s, in a straight line on the graph. Find a and the distance. || Slope: a = 10 ÷ 5 = 2 m/s² >> Area of the triangle: 5 × 10 ÷ 2 = 25 m
+physics-20-4 || A wheel with R = 0.5 m makes 120 turns in one minute. Find v at its edge. || f = 120 ÷ 60 = 2 Hz >> ω = 2π × 2 = 12.6 rad/s >> v = 0.5 × 12.6 = 6.3 m/s
+physics-20-5 || On a circle with R = 2 m, v = 4 m/s and $a_t$ = 6 m/s². Find a. || $a_n=\f{4^2}{2}=8$ m/s² >> a = √(6² + 8²) = 10 m/s²
+physics-20-6 || τ = 0.05 s. From dot 2 to dot 4 there are 6 cm. Find the speed at dot 3. || 6 cm = 0.06 m, and 2τ = 0.1 s >> v = 0.06 ÷ 0.1 = 0.6 m/s
+physics-1-1 || $F_x$ = 3 N and $F_y$ = −4 N. Find F. || F = √(3² + (−4)²) = √25 >> F = 5 N
+physics-1-2 || F = 10 N makes 60° with the x-axis, up and to the right. Find $F_x$ and $F_y$. || x touches the angle: $F_x$ = 10 cos 60° = 5 N >> y is in front of it: $F_y$ = 10 sin 60° = 8.7 N
+physics-1-3 || W = 20 N on an incline of 30°. The axis x goes down the slope. Find $W_x$ and $W_y$. || $W_x$ = +20 sin 30° = 10 N >> $W_y$ = −20 cos 30° = −17.3 N
+physics-2-1 || m = 2 kg. A force of 10 N pulls right, and 4 N pulls left. Find a. || ΣF = 10 − 4 = 6 N >> a = 6 ÷ 2 = 3 m/s², to the right
+physics-2-2 || m = 5 kg, F = 30 N horizontal, f = 10 N, g = 10. Find N and a. || y: N = mg = 50 N >> x: 30 − 10 = 5a, so a = 4 m/s²
+physics-2-3 || m = 2 kg goes down a slope of 30°, with f = 4 N and g = 10. Find a. || mg sin 30° = 20 × 0.5 = 10 N >> 10 − 4 = 2a >> a = 3 m/s²
+physics-21-1 || We throw a ball up at 20 m/s, with g = 10. Find the time to the top and the height. || At the top v = 0: 20 − 10t = 0, so t = 2 s >> h = 20 × 2 − 5 × 2² = 20 m
+physics-21-2 || A ball leaves a table of 20 m at 5 m/s, horizontal, with g = 10. Where does it land? || y: 20 = 5t², so t = 2 s >> x = 5 × 2 = 10 m
+physics-21-3 || $v_0$ = 20 m/s and α = 30°, with g = 10. Find $v_{0x}$, $v_{0y}$ and the time to the top. || $v_{0x}$ = 20 cos 30° = 17.3 m/s and $v_{0y}$ = 20 sin 30° = 10 m/s >> At the top: 10 − 10t = 0, so t = 1 s
+physics-21-4 || $v_{0x}$ = 17.3 m/s and $v_{0y}$ = 10 m/s, with g = 10. Find the maximum height and the range. || Top: t = 1 s, so y = 10 × 1 − 5 × 1² = 5 m >> Ground: 10t − 5t² = 0, so t = 2 s >> Range: x = 17.3 × 2 = 34.6 m
+physics-21-5 || A satellite is at the height h = R, and $g_0$ = 10. Find g there. || r = R + h = 2R >> $g=10×(\f{R}{2R})^2=10×\f{1}{4}$ >> g = 2.5 m/s²
+physics-22-1 || $m_A$ = 1 kg, $m_B$ = 3 kg and AB = 40 cm. Find AG. || $AG=\f{3×40}{1+3}$ >> AG = 30 cm: G is near B, the big mass
+physics-22-2 || On ice, A (60 kg) and B (40 kg) are at rest. They push each other. A moves at 2 m/s. Find the speed of B. || 60 × 2 = 40 × v >> v = 3 m/s, in the opposite way
+physics-22-3 || F = 10 N pulls a wagon of 2 kg, and a string pulls a wagon of 3 kg behind it. No friction. Find a and T. || Together: a = 10 ÷ 5 = 2 m/s² >> Cut the string: T = 3 × 2 = 6 N
+physics-23-1 || F = 10 N, OA = 0.5 m, and the angle of F with (OA) is 30°. Find the moment. || M = 10 × 0.5 × sin 30° >> M = 2.5 N·m
+physics-23-2 || A bar turns about its middle. 20 N hang at 0.3 m on the left. Where do we hang 30 N to have equilibrium? || Moments: 20 × 0.3 = 30 × d >> d = 0.2 m, on the right
+physics-23-3 || A disk has m = 2 kg and R = 0.1 m. Find I. || I = ½ × 2 × 0.1² >> I = 0.01 kg·m²
+physics-23-4 || M = 0.2 N·m and I = 0.05 kg·m². It starts from rest. Find the angular speed after 5 s. || θ″ = 0.2 ÷ 0.05 = 4 rad/s² >> θ′ = 4 × 5 = 20 rad/s
+physics-23-5 || 3 kg and 2 kg hang on the two sides of a pulley with no mass. g = 10. Find a and T. || a = (3 − 2) × 10 ÷ (3 + 2) = 2 m/s² >> The 2 kg goes up: T = 2 × (10 + 2) = 24 N
+physics-24-1 || F = 20 N makes 60° with the motion, for 5 m. Find W. || W = 20 × 5 × cos 60° >> W = 50 J
+physics-24-2 || A body of 2 kg starts from rest. The sum of the works is 36 J. Find v. || ½ × 2 × v² − 0 = 36 >> v² = 36, so v = 6 m/s
+physics-24-3 || A ball falls from 5 m, from rest, no friction, g = 10. Find its speed at the ground. || mgh = ½mv², so v² = 2 × 10 × 5 = 100 >> v = 10 m/s
+physics-25-1 || T = 0.02 s and V = 10 m/s. Find f and λ. || f = 1 ÷ 0.02 = 50 Hz >> λ = 10 × 0.02 = 0.2 m
+physics-25-2 || A disk with one spot makes 100 turns per second. What do we see with fₑ = 200 Hz? || 100 ÷ 200 = ½ turn between two flashes >> 2 spots at rest
+physics-26-1 || λ = 2 cm, d₁ = 10 cm and d₂ = 13 cm. Is M bright or dark? || δ = 13 − 10 = 3 cm >> 3 ÷ 2 = 1.5: dark
+physics-26-2 || A string of 1.2 m has 3 loops. Find λ. || 1.2 = 3 × λ ÷ 2 >> λ = 0.8 m
+physics-27-1 || I = 8 W/m² at 1 m from the source. Find I at 2 m. || The distance × 2: I ÷ 4 >> I = 2 W/m²
+physics-27-2 || I = 10⁻⁵ W/m². Find the level in dB. || 10⁻⁵ ÷ 10⁻¹² = 10⁷ >> log = 7, then 7 × 10 = 70 dB
+physics-28-1 || Two charges, 2 µC and 3 µC, are 0.3 m apart. Find the force. || $F=9×10^9×\f{2×10^{−6}×3×10^{−6}}{0.3^2}$ >> F = 0.6 N. The same sign: they repel
+physics-28-2 || U = 200 V between two plates, with d = 4 cm. Find E. || d = 0.04 m >> E = 200 ÷ 0.04 = 5000 V/m
+physics-28-3 || A drop of 2 × 10⁻⁶ kg floats. E = 10⁴ V/m goes up, g = 10. Find q. || |q|E = mg = 2 × 10⁻⁵ N >> |q| = 2 × 10⁻⁵ ÷ 10⁴ = 2 × 10⁻⁹ C >> E goes up and it floats: q is +
+physics-29-1 || C = 10 µF and U = 20 V. Find Q and the energy. || Q = 10⁻⁵ × 20 = 2 × 10⁻⁴ C >> Energy: ½ × 10⁻⁵ × 20² = 2 × 10⁻³ J
+physics-29-2 || 3 µF and 6 µF. Find C in parallel, then in series. || Parallel: 3 + 6 = 9 µF >> Series: ⅓ + ⅙ = ½, so C = 2 µF
+physics-29-3 || R = 1000 Ω, C = 100 µF and E = 10 V. Find τ, and u at t = τ when it charges. || τ = 1000 × 100 × 10⁻⁶ = 0.1 s >> u = 63% of 10 = 6.3 V >> Finished at 5τ = 0.5 s
+physics-30-1 || The field of the Earth is 5 × 10⁻⁵ T, and I = 60°. Find the horizontal part. || B cos 60° = 5 × 10⁻⁵ × 0.5 >> 2.5 × 10⁻⁵ T
+physics-30-2 || A long wire has I = 5 A. Find B at 10 cm. || $B=2×10^{−7}×\f{5}{0.1}$ >> B = 10⁻⁵ T
+physics-31-1 || B = 0.5 T, I = 4 A, and the wire has 0.2 m in the field, ⊥ to B. Find F. || F = 0.5 × 4 × 0.2 = 0.4 N >> With an angle of 30°: 0.4 × ½ = 0.2 N
+physics-31-2 || Flat rails, no friction. F = BIℓ = 0.4 N and m = 0.1 kg. Find a. || BIℓ = ma: 0.4 = 0.1 × a >> a = 4 m/s²

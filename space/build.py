@@ -187,15 +187,20 @@ SUMS={}
 for b in RD('summary.txt').split('== ')[1:]:
     k,*r=b.strip().split('\n');assert k not in SUMS,k;SUMS[k]=[x if x[:2]=='! ' else '| '+x for x in r]
     assert all(x[0]=='!' or x.count(' || ')==1 for x in SUMS[k]) and all(x.count('$')%2==0 for x in SUMS[k]),k
+# One worked example for each summary: examples.txt (key || question || step >> step)
+SUMQ={}
+for x in RD('examples.txt').strip().split('\n'):
+    k,q,w=x.split(' || ');assert k in SUMS and k not in SUMQ and x.count('$')%2==0,x;SUMQ[k]=[q,w.split(' >> ')]
+assert set(SUMQ)==set(SUMS),set(SUMS)-set(SUMQ)
 # "All the tricks": the question says this -> the steps -> the lessons. Text: tricks.txt
 TR_={}
 for b in RD('tricks.txt').split('== ')[1:]:
     c,*r=b.strip().split('\n');TR_[c]=[]
     for x in r:
         if x[:2]=='# ':TR_[c].append([x[2:],[]]);continue
-        q,w,k=x.split(' || ');k=k.split();assert all(f'{c}-{z}' in SUMS for z in k) and x.count('$')%2==0,x
-        TR_[c][-1][1].append([q,w.split(' ; '),k])
-js=js.replace('/*SPACE-END*/',f"const TRICKS={J(TR_)};\nconst SUMS={J(SUMS)};\n"+RD('summary.js')+RD('tricks.js')+'/*SPACE-END*/')
+        q,w,k,ex_=x.split(' || ');k=k.split();assert all(f'{c}-{z}' in SUMS for z in k) and x.count('$')%2==0,x
+        TR_[c][-1][1].append([q,w.split(' ; '),k,ex_])
+js=js.replace('/*SPACE-END*/',f"const TRICKS={J(TR_)};\nconst SUMQ={J(SUMQ)},SUMS={J(SUMS)};\n"+RD('summary.js')+RD('tricks.js')+'/*SPACE-END*/')
 F=sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'..','index.html');s=open(F,encoding='utf-8').read()
 s=re.sub(r"/\*SPACE-START.*?/\*SPACE-END\*/\n",'',s,flags=re.S).replace("if(k==='S')return SPF(p);",'')
 MOVE=RD('move.js').strip()+'\n'
