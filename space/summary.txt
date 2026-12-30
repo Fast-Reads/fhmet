@@ -237,7 +237,9 @@ f(−x) = f(x) || even: the axis is the y-axis
 f(−x) = −f(x) || odd: the center is O
 the domain is not centered at a || no symmetry at a. Stop
 == math-3-2
-C and a line || calculate f(x) − y, then its sign
+"relative position" || is C above or below the line?
+we have f(x) || calculate f(x) − y, then its sign
+we have only the graph || walk from left to right: is C over the line or under it? Look again after each vertical asymptote
 f(x) − y > 0 || C is above
 f(x) − y < 0 || C is below
 f(x) − y = 0 || they meet

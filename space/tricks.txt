@@ -46,7 +46,7 @@ a limit when x → a || put x = a ; a number: finished ; $\f{a}{0}$: ∞, find t
 "study f and draw its curve" || domain ; limits, then asymptotes ; f′ and its sign ; table, with the max and the min ; draw the asymptotes, the points, then the curve || 5-1 2-1 2-2 1-4 3-4 || $\f{1}{x−1}$: x ≠ 1, dashed lines x = 1 and y = 0, f′ < 0: two parts that go down
 "where does the curve cut the axes?" || x-axis: solve f(x) = 0 ; y-axis: find f(0) || 4-1 || f(x) = x² − 4x + 3: x-axis at 1 and 3, y-axis at f(0) = 3
 "where do the curve and the line meet?" || solve f(x) = y of the line || 4-1 || f(x) = x² and y = 2x + 3: x² − 2x − 3 = 0, x = −1 or x = 3
-"position of the curve and the line" || find f(x) − y ; make its sign table ; + is above, − is below || 6-3 3-2 || f(x) = x² and y = 2x + 3: x² − 2x − 3 is − between −1 and 3, so the curve is below there
+"relative position" of the curve and the line || find f(x) − y ; make its sign table ; + is above, − is below || 6-3 3-2 || f(x) = x² and y = 2x + 3: x² − 2x − 3 is − between −1 and 3, so the curve is below there
 "how many solutions has f(x) = m?" || draw the horizontal line y = m ; count the common points || 4-1 || f(x) = x² and m = 4: 2 common points, 2 solutions
 "center" or "axis" of symmetry || the domain must have a in the middle ; axis: f(2a − x) = f(x) ; center: f(2a − x) + f(x) = 2b || 3-1 || f(x) = x² − 4x: f(4 − x) = x² − 4x = f(x), so x = 2 is an axis
 "draw |f(x)|" || the part under the x-axis goes up || 4-21 || |x² − 4|: the point (0, −4) becomes (0, 4)
