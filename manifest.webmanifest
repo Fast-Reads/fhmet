@@ -1,7 +1,7 @@
 {
  "name": "Fhmet فهمت",
  "short_name": "Fhmet",
- "description": "Math, Physics, Chemistry, Biology and English for Grade 11",
+ "description": "Math and Physics for Grade 11",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -13,8 +13,8 @@
   }
  ],
  "display": "standalone",
- "background_color": "#fff7ea",
- "theme_color": "#fff7ea",
+ "background_color": "#171f5c",
+ "theme_color": "#171f5c",
  "lang": "en",
  "icons": [
   {
