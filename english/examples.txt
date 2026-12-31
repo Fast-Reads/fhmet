@@ -1,0 +1,11 @@
+english-9-1 || My parents _____ at home. || My parents = they >> they → are >> My parents are at home.
+english-9-2 || Write the plural of “city”. || t + y: consonant + y >> y → ies >> cities
+english-9-3 || _____ two windows in my room. || Two: many >> There are two windows in my room.
+english-9-4 || The phone of Lina: say it with ’s. || person + ’s + thing >> Lina’s phone
+english-9-5 || Look! He _____ (run). || Look: now >> he → is, run → running >> He is running.
+english-9-6 || She _____ (watch) TV every night. || every night >> she: + es after ch >> She watches TV every night.
+english-9-7 || _____ he play football? || he → does >> Does he play football?
+english-9-8 || I _____ (go) to school yesterday. || yesterday: past >> go is irregular: went >> I went to school yesterday.
+english-9-9 || We _____ (travel) next month. || next month: future >> will + verb >> We will travel next month.
+english-9-10 || A plane is _____ (fast) than a car. || than: two things >> fast is short: + er >> A plane is faster than a car.
+english-9-11 || You want the salt. What do you say? || Could I have …, please? >> Could I have the salt, please?

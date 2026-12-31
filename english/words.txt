@@ -1,0 +1,694 @@
+# The words of the course. == lesson | title | the unit. Then: word | Arabic | small picture (- = none) | own sentence with the word in [ ]
+== 1-1 | Meeting and greeting
+hello | مرحبا | 👋 | We say “[hello]” when we meet a person.
+goodbye | مع السلامة | - | We say “[goodbye]” when we leave.
+good morning | صباح الخير | 🌅 | At 8 a.m., we say “[good morning]”.
+good evening | مساء الخير | - | At 7 p.m., we say “[good evening]”.
+good night | تصبح على خير | 🌙 | Before I sleep, I say “[good night]” to my mother.
+thank you | شكراً | - | She gives me a gift, so I say “[thank you]”.
+name | اسم | 📛 | My [name] is Lina.
+friend | صديق | - | Sami is my best [friend]. We play together every day.
+smile | يبتسم | 😊 | I [smile] when I am happy.
+wave | يلوّح بيده | - | The bus leaves, and I [wave] with my hand.
+hug | يعانق | 🤗 | I put my two arms around my grandmother and [hug] her.
+kiss | يقبّل | 😘 | I [kiss] my mother on her face.
+shake hands | يصافح | 🤝 | Two people meet, and they [shake hands].
+introduce | يعرّف بشخص | - | Let me [introduce] my sister. This is Maya.
+bow | ينحني | 🙇 | In Japan, people [bow] to say hello: they bend their body.
+greet | يسلّم على | - | I [greet] my teacher when I enter the class: “Hello!”
+== 1-2 | Personal information
+first name | الاسم الأول | - | In “Lina Haddad”, Lina is the [first name].
+last name | اسم العائلة | - | In “Lina Haddad”, Haddad is the [last name].
+address | عنوان | 🏠 | Write your [address]: the street, the building and the city.
+city | مدينة | 🏙️ | Beirut is a big [city].
+country | بلد | 🌍 | Lebanon is a small [country].
+street | شارع | 🛣️ | Cars drive in the [street].
+phone number | رقم الهاتف | 📞 | Give me your [phone number], and I will call you.
+date of birth | تاريخ الميلاد | 📅 | My [date of birth] is May 3, 2010.
+place of birth | مكان الميلاد | - | My [place of birth] is Tripoli: I was born there.
+age | عمر | - | What is your [age]? I am sixteen.
+male | ذكر | 👨 | A man is [male].
+female | أنثى | 👩 | A woman is [female].
+form | استمارة | 📝 | Fill out this [form] with your name and your phone.
+sign | يوقّع | ✍️ | Please [sign] your name at the end of the letter.
+spell | يتهجّى | - | Can you [spell] your name? Yes: L-I-N-A.
+print | يكتب بأحرف منفصلة | - | Do not join the letters: [print] your name.
+== 1-3 | Everyday conversation
+conversation | محادثة | 💬 | Two people talk: this is a [conversation].
+start | يبدأ | - | “Hi! How are you?” is a good way to [start] to talk.
+ask | يسأل | ❓ | I do not know the way, so I [ask] a man.
+answer | يجيب | - | She asks a question, and I [answer] it.
+thank | يشكر | 🙏 | My friend helps me, and I [thank] him.
+apologize | يعتذر | - | I am late. I [apologize]: “I am sorry”.
+invite | يدعو | 💌 | I [invite] all my friends to my birthday party.
+accept | يقبل | ✅ | “Do you want to come?” “Yes!” I [accept].
+refuse | يرفض | ❌ | “Do you want to come?” “No, thank you.” I [refuse].
+offer | يعرض | - | “Do you want some tea?” I [offer] tea to my guest.
+agree | يوافق | 👍 | You say it is good, and I say it is good too: I [agree].
+disagree | يخالف الرأي | 👎 | You say it is good, but I say it is bad: I [disagree].
+explain | يشرح | - | I do not understand. Please [explain] it one more time.
+compliment | يمدح | - | “Your dress is beautiful!” I [compliment] my friend.
+help | يساعد | 🆘 | This box is heavy. Can you [help] me?
+sorry | آسف | 😔 | I broke your cup. I am [sorry].
+== 2-1 | Places and people at school
+school | مدرسة | 🏫 | Children learn in a [school].
+teacher | معلّم | 🧑‍🏫 | The [teacher] explains the lesson.
+student | طالب | 🧑‍🎓 | A [student] learns in the class.
+principal | مدير المدرسة | - | The [principal] is the head of the school.
+counselor | مرشد | - | I have a problem, so I talk with the school [counselor].
+classroom | صف | - | Our [classroom] has twenty desks.
+hallway | ممر | - | Walk in the [hallway] to go from one class to another.
+restroom | حمّام عام | 🚻 | I want to wash my hands. Where is the [restroom]?
+locker | خزانة | - | I put my bag in my [locker], and I close it with a key.
+office | مكتب | 🏢 | The principal works in an [office].
+cafeteria | كافيتيريا | 🍽️ | We eat lunch in the [cafeteria].
+library | مكتبة | 📚 | I read and borrow books in the [library].
+computer lab | مختبر الكمبيوتر | 💻 | We learn to use computers in the [computer lab].
+auditorium | قاعة المسرح | 🎭 | The whole school watches the play in the [auditorium].
+gym | قاعة رياضة | 🏀 | We play basketball inside, in the [gym].
+coach | مدرّب | - | The [coach] trains the football team.
+playground | ملعب | 🛝 | At the break, the small children run in the [playground].
+== 2-2 | In the classroom
+board | لوح | - | The teacher writes on the [board].
+desk | طاولة الدرس | - | I put my book on my [desk] and I write.
+chair | كرسي | 🪑 | Sit down on the [chair].
+clock | ساعة حائط | 🕒 | The [clock] on the wall shows 3 o’clock.
+map | خريطة | 🗺️ | We find Lebanon on the [map].
+bookcase | خزانة كتب | - | All our books are in the [bookcase].
+computer | كمبيوتر | 🖥️ | I write an email on the [computer].
+headphones | سمّاعات | 🎧 | I put the [headphones] on my ears to listen.
+pencil | قلم رصاص | ✏️ | I write with a [pencil], then I erase it.
+pen | قلم حبر | 🖊️ | This [pen] writes with blue ink.
+eraser | ممحاة | - | I made a mistake with my pencil. Give me an [eraser].
+pencil sharpener | مبراة | - | My pencil is broken. I need a [pencil sharpener].
+chalk | طبشورة | - | The teacher writes on the black board with white [chalk].
+notebook | دفتر | 📓 | I write my homework in my [notebook].
+textbook | كتاب مدرسي | 📖 | Open your [textbook] at page 20 and read the lesson.
+dictionary | قاموس | - | I find the meaning of a new word in the [dictionary].
+alphabet | الأبجدية | 🔤 | The English [alphabet] has 26 letters.
+== 2-3 | What we do in class
+raise your hand | ارفع يدك | 🙋 | You want to talk? [Raise your hand].
+listen | يستمع | 👂 | Be quiet and [listen] to the teacher.
+talk | يتكلّم | 🗣️ | I [talk] with my friend on the phone.
+write | يكتب | ✍️ | I [write] a letter with a pen.
+read | يقرأ | 📖 | I [read] a story before I sleep.
+stand up | يقف | 🧍 | You are on your chair. Now [stand up].
+sit down | يجلس | - | You are tired. Please [sit down] on this chair.
+open | يفتح | 📂 | It is hot. Please [open] the window.
+close | يغلق | - | It is cold. Please [close] the door.
+copy | ينسخ | - | Look at the board and [copy] the sentence in your notebook.
+draw | يرسم | 🎨 | I [draw] a house with my colors.
+translate | يترجم | - | I [translate] the word from English to Arabic.
+look up | يبحث عن كلمة | 🔍 | I do not know this word. I will [look up] the word in a dictionary.
+share | يتشارك | - | I have one book and you have none. Let us [share] it.
+circle | يضع دائرة | ⭕ | Draw a round line: [circle] the right answer.
+underline | يضع خطاً تحت | - | Draw a line under the word: [underline] it.
+match | يصل بين | 🔗 | Draw a line from each word to its picture: [match] them.
+fill in | يملأ الفراغ | - | There is an empty place in the sentence. [Fill in] the blank.
+choose | يختار | - | There are four answers. [Choose] one.
+== 2-4 | Tests and success
+test | امتحان | 📝 | I study tonight because I have a [test] tomorrow.
+goal | هدف | 🎯 | My [goal] is to learn ten words every day.
+study | يدرس | - | I [study] at home for three hours before the exam.
+take notes | يدوّن ملاحظات | 📝 | The teacher talks, and I [take notes] in my notebook.
+participate | يشارك | - | I raise my hand and answer: I [participate] in class.
+pass | ينجح | 🎉 | I got 15 over 20, so I [pass] the test.
+fail | يرسب | - | He got 3 over 20. If he does not study, he will [fail].
+score | نتيجة | 💯 | My [score] is 18 over 20.
+grade | علامة | 🅰️ | An “A” is a very good [grade].
+progress | تقدّم | 📈 | My marks go up each month: I make [progress].
+mistake | خطأ | ❌ | “2 + 2 = 5” is a [mistake].
+correct | يصحّح | ✔️ | Find your mistake and [correct] it.
+erase | يمحو | - | The word is wrong. [Erase] it with your eraser.
+check your work | راجع عملك | - | You finished? Read it again and [check your work].
+hand in | يسلّم | - | The time is finished. [Hand in] your papers to the teacher.
+answer sheet | ورقة الإجابة | - | Write your answers on the [answer sheet], not in the book.
+break | استراحة | ☕ | We are tired. Let us take a [break] for ten minutes.
+== 3-1 | Numbers
+eleven | أحد عشر | - | Ten plus one is [eleven].
+twelve | اثنا عشر | 🕛 | There are [twelve] months in a year.
+thirteen | ثلاثة عشر | - | Ten plus three is [thirteen].
+fifteen | خمسة عشر | - | Ten plus five is [fifteen].
+twenty | عشرون | - | Two times ten is [twenty].
+thirty | ثلاثون | - | Three times ten is [thirty].
+forty | أربعون | - | Four times ten is [forty].
+fifty | خمسون | - | Five times ten is [fifty].
+eighty | ثمانون | - | Eight times ten is [eighty].
+hundred | مئة | 💯 | Ten times ten is one [hundred].
+thousand | ألف | - | Ten times one hundred is one [thousand].
+million | مليون | - | One thousand times one thousand is one [million].
+billion | مليار | - | One thousand million is one [billion].
+first | الأوّل | 🥇 | January is the [first] month.
+second | الثاني | 🥈 | February is the [second] month.
+third | الثالث | 🥉 | March is the [third] month.
+fifth | الخامس | - | May is the [fifth] month.
+twelfth | الثاني عشر | - | December is the [twelfth] month.
+== 3-2 | Fractions and measures
+half | نصف | 🌓 | 50% is one [half].
+third | ثلث | - | I cut the cake in 3 equal parts. Each part is one [third].
+quarter | ربع | - | 25% is one [quarter].
+whole | كامل | 🍕 | He ate the [whole] pizza: nothing is left.
+percent | بالمئة | - | 100 [percent] of the class is here: all the students.
+calculator | آلة حاسبة | 🧮 | I use a [calculator] for hard numbers.
+calculate | يحسب | - | Add the numbers: [calculate] the total.
+divide | يقسم | ➗ | [Divide] 10 by 2: the answer is 5.
+multiply | يضرب | ✖️ | [Multiply] 10 by 2: the answer is 20.
+measure | يقيس | 📐 | I [measure] the table with a ruler: it is 2 meters.
+convert | يحوّل | - | [Convert] 2 meters into centimeters: 200 cm.
+ruler | مسطرة | 📏 | I draw a straight line with a [ruler].
+height | ارتفاع | - | How tall is it? Its [height] is 3 meters.
+length | طول | - | How long is it? Its [length] is 5 meters.
+width | عرض | - | How wide is it? Its [width] is 2 meters.
+depth | عمق | - | How deep is the pool? Its [depth] is 2 meters.
+== 3-3 | Telling the time
+hour | ساعة من الوقت | ⌛ | One [hour] is sixty minutes.
+minute | دقيقة | - | One [minute] is sixty seconds.
+second | ثانية | - | Sixty of them make one minute: a [second].
+o’clock | الساعة تماماً | 🕐 | It is 5:00. It is five [o’clock].
+half past | والنصف | 🕜 | It is 1:30. It is [half past] one.
+a quarter after | والربع | - | It is 1:15. It is [a quarter after] one.
+a quarter to | إلا ربع | - | It is 1:45. It is [a quarter to] two.
+morning | صباح | 🌄 | I eat breakfast in the [morning].
+noon | منتصف النهار | ☀️ | 12:00 in the day is [noon].
+afternoon | بعد الظهر | - | From 1 p.m. to 5 p.m., it is the [afternoon].
+evening | مساء | 🌆 | We eat dinner in the [evening].
+night | ليل | 🌃 | We sleep at [night].
+midnight | منتصف الليل | - | 12:00 at night is [midnight].
+sunrise | شروق الشمس | 🌅 | The day starts at [sunrise]: the sun comes up.
+sunset | غروب الشمس | 🌇 | The sun goes down: this is the [sunset].
+early | مبكراً | - | The class is at 8:00. I come at 7:30: I am [early].
+on time | على الوقت | - | The class is at 8:00. I come at 8:00: I am [on time].
+late | متأخّر | - | The class is at 8:00. I come at 8:20: I am [late].
+== 3-4 | The calendar
+day | يوم | - | One [day] has 24 hours.
+week | أسبوع | - | One [week] has seven days.
+month | شهر | 🗓️ | July is a [month].
+year | سنة | - | One [year] has 365 days.
+today | اليوم | - | [Today] is Monday, so tomorrow is Tuesday.
+tomorrow | غداً | - | Today is Monday. [Tomorrow] is Tuesday.
+yesterday | أمس | - | Today is Monday. [Yesterday] was Sunday.
+Sunday | الأحد | - | The day after Saturday is [Sunday].
+Tuesday | الثلاثاء | - | The day after Monday is [Tuesday].
+Wednesday | الأربعاء | - | The day before Thursday is [Wednesday].
+Thursday | الخميس | - | The day before Friday is [Thursday].
+weekend | عطلة نهاية الأسبوع | 🏖️ | Saturday and Sunday are the [weekend].
+January | كانون الثاني | - | The first month is [January].
+February | شباط | - | The shortest month is [February]: 28 days.
+August | آب | - | The month after July is [August].
+December | كانون الأول | - | The last month is [December].
+spring | الربيع | 🌸 | The flowers open in [spring].
+summer | الصيف | 🏖 | It is very hot, and we swim in the sea: it is [summer].
+fall | الخريف | 🍂 | The leaves go down from the trees in [fall].
+winter | الشتاء | ⛄ | It is very cold, and it snows: it is [winter].
+== 3-5 | Special days
+birthday | عيد ميلاد | 🎂 | I am 16 today. It is my [birthday]!
+wedding | عرس | 💒 | My cousin marries today. We go to the [wedding].
+anniversary | ذكرى سنوية | - | My parents married 20 years ago today. It is their [anniversary].
+appointment | موعد | - | I have an [appointment] with the doctor at 4:00.
+vacation | إجازة | 🧳 | No work for two weeks: I am on [vacation].
+holiday | عيد وعطلة | - | The bank is closed today because it is a [holiday].
+New Year’s Day | رأس السنة | 🎆 | January 1 is [New Year’s Day].
+Independence Day | عيد الاستقلال | - | A country remembers the day when it became free: [Independence Day].
+Labor Day | عيد العمال | 👷 | May 1 is [Labor Day] in Lebanon.
+celebrate | يحتفل | 🎉 | We sing and dance: we [celebrate].
+gift | هدية | 🎁 | It is her birthday. I give her a [gift].
+candle | شمعة | 🕯️ | He is one year old: there is one [candle] on the cake.
+party | حفلة | 🥳 | Many friends come to my house for a [party].
+every day | كل يوم | - | Monday, Tuesday, Wednesday… I drink water [every day].
+once a week | مرة في الأسبوع | - | I swim only on Mondays: [once a week].
+twice a week | مرتين في الأسبوع | - | I swim on Mondays and Fridays: [twice a week].
+== 3-6 | Weather
+weather | طقس | 🌦️ | How is the [weather] today? It is sunny.
+hot | حارّ | 🥵 | It is 40 degrees Celsius: it is very [hot].
+warm | دافئ | - | It is 24 degrees Celsius: not hot and not cold. It is nice and [warm].
+cool | بارد قليلاً | - | It is 16 degrees Celsius: a little cold. It is [cool].
+cold | بارد | 🥶 | It is 3 degrees Celsius: put on your coat. It is [cold].
+freezing | متجمّد | 🧊 | It is under 0 degrees, and the water becomes ice: it is [freezing].
+sunny | مشمس | ☀️ | There are no clouds. I see the sun: it is [sunny].
+cloudy | غائم | ☁️ | The sky is gray. I do not see the sun: it is [cloudy].
+raining | تمطر | 🌧️ | Take your umbrella: it is [raining].
+snowing | تثلج | 🌨️ | Everything is white: it is [snowing].
+windy | عاصف | 💨 | My hat flies away: it is [windy].
+foggy | ضبابي | 🌫️ | I cannot see the road, only white air near the ground: it is [foggy].
+humid | رطب | - | There is a lot of water in the hot air: it is [humid].
+lightning | برق | ⚡ | I see a quick light in the sky: [lightning].
+thunderstorm | عاصفة رعدية | ⛈️ | Rain, big noise and lights in the sky: it is a [thunderstorm].
+degrees | درجات | 🌡️ | The temperature is 25 [degrees].
+== 4-1 | Opposites
+big | كبير | 🐘 | An elephant is [big].
+little | صغير | 🐭 | A mouse is [little].
+fast | سريع | 🚀 | A plane is [fast].
+slow | بطيء | 🐢 | A turtle is [slow].
+hard | قاسٍ | 🪨 | A stone is [hard]: my hand cannot press it.
+soft | طريّ | 🧸 | A pillow is [soft].
+thick | سميك | - | This book has 900 pages: it is [thick].
+thin | رفيع | - | This book has 10 pages: it is [thin].
+full | ممتلئ | - | No more water, please. My glass is [full].
+empty | فارغ | - | There is nothing in my glass: it is [empty].
+loud | صاخب | 📢 | I hear the music from the street: it is very [loud].
+quiet | هادئ | 🤫 | Nobody talks in the library: it is [quiet].
+heavy | ثقيل | 🏋️ | I cannot carry this box: it is too [heavy].
+light | خفيف | 🪶 | A feather is very [light].
+same | نفسه | - | My shirt is blue and your shirt is blue: the [same] color.
+different | مختلف | - | My shirt is blue and your shirt is red: the colors are [different].
+good | جيد | 👍 | I like this film: it is [good].
+bad | سيّئ | 👎 | I do not like this film: it is [bad].
+expensive | غالٍ | 💎 | This ring costs 5000 dollars: it is [expensive].
+cheap | رخيص | - | This pen costs a few cents: it is [cheap].
+beautiful | جميل | 🌹 | Look at these flowers and the sea: a [beautiful] place!
+ugly | بشع | - | There is garbage everywhere: the street is [ugly].
+easy | سهل | - | “1 + 1” is an [easy] problem.
+difficult | صعب | - | Nobody in the class can solve it: it is [difficult].
+== 4-2 | Colors
+red | أحمر | 🔴 | Blood is [red].
+yellow | أصفر | 🟡 | A lemon is [yellow].
+blue | أزرق | 🔵 | On a sunny day, the sky is [blue].
+orange | برتقالي | 🟠 | A carrot is [orange].
+green | أخضر | 🟢 | Grass is [green].
+purple | أرجواني | 🟣 | Mix red and blue: you get [purple].
+pink | زهري | 🩷 | Mix red and white: you get [pink].
+brown | بني | 🟤 | Chocolate is [brown].
+black | أسود | ⚫ | The night sky is [black].
+white | أبيض | ⚪ | Snow is [white].
+gray | رمادي | 🩶 | Mix black and white: you get [gray].
+turquoise | فيروزي | - | Mix blue and green: you get [turquoise].
+beige | بيج | - | Sand has a very light brown color: [beige].
+dark blue | أزرق غامق | - | Blue with some black in it is [dark blue].
+light blue | أزرق فاتح | - | Blue with a lot of white in it is [light blue].
+colorful | ملوّن | 🌈 | A rainbow has many colors: it is [colorful].
+== 4-3 | Where is it?
+on the left | على اليسار | ⬅️ | Look at a clock. The 9 is [on the left].
+on the right | على اليمين | ➡️ | Look at a clock. The 3 is [on the right].
+in the middle | في الوسط | 🎯 | In A–B–C, B is [in the middle].
+above | فوق | ⬆️ | The plane flies [above] the clouds.
+below | أسفل | ⬇️ | From the plane, I see the clouds [below] me.
+in | في داخل | 📥 | The milk is [in] the fridge.
+on | على | - | The cup is [on] the table. It touches the table.
+under | تحت | - | The cat sleeps [under] the bed, on the floor.
+in front of | أمام | - | The teacher stands [in front of] the students. They all see her face.
+behind | خلف | - | I sit [behind] Sami: I see only his back.
+next to | بجانب | - | The bank and the school touch each other: the bank is [next to] the school.
+between | بين | - | In A–B–C, B is [between] A and C.
+near | قريب من | - | The shop is [near] my house: one minute on foot.
+far from | بعيد عن | - | The airport is [far from] my house: two hours by car.
+inside | في الداخل | - | It is raining. Let us play [inside] the house.
+outside | في الخارج | 🌳 | The sun is nice. Let us play [outside], in the garden.
+== 5-1 | Money and shopping
+money | مال | 💰 | I need [money] to buy a car.
+coin | قطعة نقدية | 🪙 | A small round piece of metal money is a [coin].
+bill | ورقة نقدية | 💵 | Paper money: a 20-dollar [bill].
+change | فكّة | - | I pay 10 dollars for a 7-dollar book. The man gives me 3 dollars of [change].
+borrow | يستعير | - | I have no pen. Can I [borrow] your pen?
+lend | يعير | - | You need my pen? Yes, I can [lend] it to you.
+pay back | يسدّد | - | You gave me 5 dollars yesterday. I will [pay back] the money today.
+cash | نقداً | 💵 | I have no card. I pay in [cash], with bills and coins.
+credit card | بطاقة ائتمان | 💳 | I pay with my plastic [credit card].
+check | شيك | - | He writes the amount and signs the [check] of his bank.
+price | سعر | 🏷️ | What is the [price] of this shirt? 15 dollars.
+receipt | إيصال | 🧾 | You paid? Keep the [receipt]: this paper shows it.
+sale | تنزيلات | - | Everything is 50% cheaper today: there is a big [sale].
+tax | ضريبة | - | The price is 10 dollars, and 1 dollar of [tax] goes to the government.
+total | المجموع | - | 5 + 5 + 2: the [total] is 12 dollars.
+buy | يشتري | 🛍️ | I go to the shop to [buy] bread.
+sell | يبيع | - | The baker makes bread to [sell] it.
+return | يرجع بضاعة | ↩️ | This shirt is too small. I will [return] it and take my money back.
+exchange | يبدّل | 🔄 | This shirt is too small. I will [exchange] it for a bigger one.
+== 5-2 | The telephone
+phone | هاتف | 📱 | My [phone] is ringing. My mother is calling me.
+charger | شاحن | 🔌 | My battery is empty. Where is my [charger]?
+signal | إشارة | 📶 | I cannot hear you: the [signal] is weak here.
+text message | رسالة نصية | 💬 | I write “Where are you?” and send a [text message].
+voice message | رسالة صوتية | 🎙️ | I do not write. I talk, and I send a [voice message].
+dial | يطلب رقماً | - | Take the phone and [dial] the number.
+hang up | يغلق الخط | - | The call is finished. Say goodbye and [hang up].
+press | يضغط | 👇 | [Press] the green button to answer.
+call | يتّصل | 📲 | I will [call] you on the phone tonight.
+missed call | مكالمة فائتة | - | You called, but I was asleep. I have one [missed call].
+area code | رمز المنطقة | - | The numbers 03, 06 or 01 at the start are the [area code].
+country code | رمز البلد | - | +961 is the [country code] of Lebanon.
+local call | مكالمة محلية | - | I call a person in my city: it is a [local call].
+international call | مكالمة دولية | 🌐 | I call my aunt in Canada: it is an [international call].
+emergency | حالة طارئة | 🚨 | There is a fire! This is an [emergency].
+stay on the line | ابقَ على الخط | - | Do not hang up. Please [stay on the line].
+== 6-1 | Ages and looks
+man | رجل | 👨 | My father is a [man].
+woman | امرأة | 👩 | My mother is a [woman].
+men | رجال | - | One man, two [men].
+women | نساء | - | One woman, two [women].
+baby | طفل رضيع | 👶 | A [baby] drinks milk and cannot walk.
+toddler | طفل يتعلّم المشي | - | He is two years old, and he walks a little: he is a [toddler].
+child | ولد | 🧒 | He is eight years old: he is a [child].
+teenager | مراهق | - | She is fifteen: she is a [teenager].
+adult | بالغ | 🧑 | He is thirty: he is an [adult].
+elderly | مسنّ | 👵 | My grandfather is ninety: he is [elderly].
+young | صغير السن | - | She is only five: she is very [young].
+tall | طويل القامة | 🦒 | He is 2 meters: he is very [tall].
+short | قصير القامة | - | He cannot reach the shelf, because he is [short].
+thin | نحيف | - | He eats very little, and his arms are small: he is [thin].
+cute | ظريف | 🐱 | Look at this small cat! It is so [cute].
+attractive | جذّاب | - | Everybody looks at him, because he is [attractive].
+blind | كفيف | 🧑‍🦯 | He cannot see: he is [blind].
+deaf | أصمّ | 🧏 | She cannot hear: she is [deaf].
+pregnant | حامل | 🤰 | She will have a baby in May: she is [pregnant].
+== 6-2 | Hair
+hair | شعر | 💇 | I wash my [hair] with shampoo.
+long hair | شعر طويل | - | It goes down to the middle of her back: she has [long hair].
+short hair | شعر قصير | - | It is only two centimeters: he has [short hair].
+straight | أملس | - | It goes down like a line, with no waves: her hair is [straight].
+wavy | مموّج | 🌊 | It goes left and right, like the sea: her hair is [wavy].
+curly | مجعّد | 👨‍🦱 | It makes small circles: his hair is [curly].
+bald | أصلع | 👨‍🦲 | He has no hair at all: he is [bald].
+blond | أشقر | 👱 | Yellow hair is [blond].
+bangs | غرّة | - | The short hair over her eyes is called [bangs].
+beard | لحية | 🧔 | The hair on the chin of a man is a [beard].
+mustache | شارب | 🥸 | The hair between the nose and the mouth is a [mustache].
+comb | مشط | - | It is flat, with many teeth. I use a [comb] for my hair.
+brush | فرشاة | - | It has a handle and many small hairs: a hair [brush].
+scissors | مقص | ✂️ | He cuts the paper with [scissors].
+blow dryer | مجفّف الشعر | - | My hair is wet. I dry it with hot air from the [blow dryer].
+cut | يقصّ | - | My hair is too long. Please [cut] it.
+dye | يصبغ | - | Her hair is gray. She wants to [dye] it brown.
+== 6-3 | Family
+mother | أمّ | - | The woman who has me as a child is my [mother].
+father | أب | - | My mother’s husband is my [father].
+parents | الوالدان | 👫 | My mother and my father are my [parents].
+sister | أخت | - | My parents have a daughter and me. She is my [sister].
+brother | أخ | - | My parents have a son and me. He is my [brother].
+grandmother | جدة | 👵 | My mother’s mother is my [grandmother].
+grandfather | جدّ | 👴 | My father’s father is my [grandfather].
+aunt | خالة أو عمّة | - | My mother’s sister is my [aunt].
+uncle | خال أو عمّ | - | My father’s brother is my [uncle].
+cousin | ابن العم أو الخال | - | My uncle’s son is my [cousin].
+husband | زوج | - | A married man is a [husband].
+wife | زوجة | - | A married woman is a [wife].
+son | ابن | - | They have a boy: he is their [son].
+daughter | ابنة | - | They have a girl: she is their [daughter].
+niece | بنت الأخ أو الأخت | - | My brother’s daughter is my [niece].
+nephew | ابن الأخ أو الأخت | - | My brother’s son is my [nephew].
+mother-in-law | حماة | - | My husband’s mother is my [mother-in-law].
+twins | توأم | 👯 | Two children born on the same day from one mother are [twins].
+married | متزوّج | 💍 | He has a wife: he is [married].
+single | أعزب | - | She has no husband: she is [single].
+divorced | مطلّق | 💔 | They were married, but not any more: they are [divorced].
+relatives | أقارب | - | My uncles, aunts and cousins are my [relatives].
+== 6-4 | Taking care of a baby
+hold | يحمل | - | Put your arms under the baby and [hold] him.
+feed | يطعم | 🥄 | The baby is hungry. I [feed] him with a spoon.
+bathe | يحمّم | 🛁 | The baby is dirty. I [bathe] him in warm water.
+dress | يلبّس | 👕 | After the bath, I [dress] the baby: a shirt and pants.
+change a diaper | يغيّر الحفاض | - | It is wet and it smells. I must [change a diaper].
+comfort | يواسي | - | The baby is crying. I [comfort] him: “It is OK, I am here.”
+praise | يثني على | 👏 | “Good job!” I [praise] my son.
+play | يلعب | 🎲 | The children [play] with a ball.
+sing | يغنّي | 🎤 | I [sing] a song, and the baby sleeps.
+bottle | زجاجة | 🍼 | The baby drinks milk from a [bottle].
+bib | مريلة | - | He eats and makes his shirt dirty. Put a [bib] on him.
+high chair | كرسي طعام للطفل | - | The baby sits with us at the table in his [high chair].
+stroller | عربة أطفال | - | The baby cannot walk. I push him in a [stroller].
+car seat | كرسي السيارة | - | In the car, the baby is safe in his [car seat].
+teddy bear | دبدوب | 🧸 | She sleeps with her [teddy bear], a soft animal.
+pacifier | لهّاية | - | The baby has a [pacifier] in his mouth, and he is quiet.
+diaper | حفاض | - | A baby cannot use the toilet. He wears a [diaper].
+== 7-1 | Daily routine
+wake up | يستيقظ | ⏰ | The alarm rings at 6:00, and I [wake up].
+get up | ينهض من السرير | - | I am awake, but still in bed. Now I [get up] and stand.
+take a shower | يستحمّ | 🚿 | I [take a shower] with soap and warm water.
+brush my teeth | أنظّف أسناني | 🪥 | I [brush my teeth] after I eat.
+get dressed | يرتدي ثيابه | 👔 | I put on my shirt and my pants: I [get dressed].
+eat breakfast | يتناول الفطور | 🍳 | At 7 a.m., I [eat breakfast]: bread and cheese.
+go to school | يذهب إلى المدرسة | 🎒 | I take my bag and I [go to school].
+take the bus | يركب الباص | 🚌 | I have no car, so I [take the bus].
+drive to work | يقود إلى العمل | 🚗 | My parents have a car. They [drive to work] together.
+make lunch | يحضّر الغداء | 🥪 | At noon, I cook: I [make lunch].
+come home | يعود إلى البيت | - | The school ends at 2:00, and I [come home].
+do homework | يحلّ الواجبات | - | In the afternoon, I sit at my desk and [do homework].
+clean the house | ينظّف البيت | 🧹 | It is dirty. On Saturday, we [clean the house].
+exercise | يتمرّن | 🏃 | I run and I jump every day: I [exercise].
+have dinner | يتناول العشاء | 🍲 | In the evening, we all sit at the table and [have dinner].
+relax | يسترخي | 🛋️ | I do nothing, and I listen to soft music: I [relax].
+watch TV | يشاهد التلفاز | 📺 | We sit on the sofa and [watch TV].
+go to bed | يذهب إلى الفراش | 🛏️ | It is 10 p.m. I am tired. I [go to bed].
+== 7-2 | Life events
+be born | يولد | 👶 | Thousands of babies will [be born] today.
+start school | يبدأ المدرسة | 🎒 | Children [start school] when they are about five.
+graduate | يتخرّج | 🎓 | I finish my last year, and I [graduate].
+learn to drive | يتعلّم القيادة | 🚘 | She is 18, and she wants a car. She will [learn to drive].
+get a job | يحصل على وظيفة | 💼 | I need a salary. I want to [get a job].
+fall in love | يقع في الحب | ❤️ | They meet, their hearts jump, and they [fall in love].
+get engaged | يخطب | 💍 | He gives her a ring: they [get engaged]. The wedding is next year.
+get married | يتزوّج | 👰 | They wear a white dress and a black suit: they [get married].
+have a baby | ينجب طفلاً | - | She is pregnant. In June, she will [have a baby].
+buy a home | يشتري بيتاً | 🏡 | They do not want to rent any more. They want to [buy a home].
+move | ينتقل إلى بيت آخر | 📦 | We put everything in boxes, because we [move] to a new house.
+immigrate | يهاجر إلى بلد | ✈️ | They leave Lebanon to live in Canada: they [immigrate].
+travel | يسافر | 🧳 | I love to [travel] and see new countries.
+retire | يتقاعد | - | He is 65, and he stops working: he will [retire].
+volunteer | يتطوّع | - | I help old people for no money: I [volunteer].
+die | يموت | - | Without water, plants [die].
+passport | جواز سفر | 🛂 | You need a [passport] to go to another country.
+birth certificate | شهادة ميلاد | - | The paper that shows the day you were born is a [birth certificate].
+driver’s license | رخصة قيادة | - | You need a [driver’s license] to drive a car.
+degree | شهادة جامعية | 📜 | After four years at the university, she has a [degree].
+== 7-3 | Feelings 1
+happy | سعيد | 😀 | I passed my test. I am [happy].
+sad | حزين | 😢 | My cat is lost. I am [sad], and I cry.
+angry | غاضب | 😠 | He broke my phone! I am [angry].
+hungry | جائع | - | I did not eat today. I am [hungry].
+thirsty | عطشان | - | I need water. I am [thirsty].
+full | شبعان | - | I ate two plates. I cannot eat more: I am [full].
+sleepy | نعسان | 😴 | It is midnight, and my eyes close. I am [sleepy].
+tired | تعبان | 😫 | I worked for ten hours. I am [tired].
+sick | مريض | 🤒 | I have a fever, and I stay in bed. I am [sick].
+scared | خائف | 😱 | There is a snake! I am [scared].
+nervous | متوتّر | 😬 | My exam starts in one minute. My hands move: I am [nervous].
+bored | ضَجِر | 😑 | There is nothing to do. I am [bored].
+excited | متحمّس | 🤩 | Tomorrow I travel for the first time! I am so [excited].
+surprised | متفاجئ | 😲 | A party for me? I did not know! I am [surprised].
+in love | مغرم | 😍 | He thinks about her all day. He is [in love].
+calm | هادئ البال | 😌 | The others are afraid, but I breathe slowly: I am [calm].
+== 7-4 | Feelings 2
+worried | قلق | 😟 | My son is late and his phone is off. I am [worried].
+relieved | مرتاح بعد قلق | 😮‍💨 | My son is home, and he is fine. I am [relieved].
+proud | فخور | - | My daughter is the first in her class. I am [proud] of her.
+lonely | وحيد | - | I have no friends in this city. I am [lonely].
+homesick | مشتاق إلى الوطن | - | I live far away, and I miss my country. I am [homesick].
+embarrassed | محرج | 😳 | I fell in front of all the class. My face is red: I am [embarrassed].
+confused | محتار | 😕 | Left or right? I do not understand the map. I am [confused].
+frustrated | محبط | 😤 | I tried ten times, and it still does not work. I am [frustrated].
+disgusted | مشمئزّ | 🤢 | There is an insect in my food. I am [disgusted].
+disappointed | خائب الأمل | 😞 | I waited for a bike, but I got a pen. I am [disappointed].
+uncomfortable | غير مرتاح | - | My shoes are too small. I am [uncomfortable].
+in pain | متألّم | 🤕 | I broke my leg. I am [in pain].
+exhausted | مرهق جداً | 🥱 | Very tired: [exhausted].
+furious | غاضب جداً | 😡 | Very angry: [furious].
+terrified | مرعوب | - | Very scared: [terrified].
+starving | يتضوّر جوعاً | - | Very hungry: [starving].
+overjoyed | في غاية السعادة | - | Very happy: [overjoyed].
+== 8-1 | The house
+house | بيت | 🏠 | We live in a [house] with four rooms.
+roof | سقف خارجي | - | The rain falls on the [roof] of the house.
+door | باب | 🚪 | Open the [door] and come in.
+window | نافذة | 🪟 | I look at the street from the [window].
+floor | أرضية | - | Do not put your bag on the table. Put it on the [floor].
+wall | حائط | 🧱 | There is a picture on the [wall].
+bedroom | غرفة نوم | 🛏️ | I sleep in my [bedroom].
+bathroom | حمّام | 🛁 | I take a shower in the [bathroom].
+kitchen | مطبخ | - | My mother cooks in the [kitchen].
+living room | غرفة الجلوس | 🛋️ | We watch TV together in the [living room].
+dining room | غرفة الطعام | - | The guests eat at a big table in the [dining room].
+attic | علّية | - | The room under the roof is the [attic].
+basement | طابق سفلي | - | The room under the house is the [basement].
+garage | كراج | - | My father puts the car in the [garage].
+stairs | درج | 🪜 | I go up the [stairs] to the second floor.
+elevator | مصعد | 🛗 | I live on the tenth floor. I take the [elevator].
+== 8-2 | Find a home
+rent | يستأجر | - | We do not buy the flat. We [rent] it and pay each month.
+apartment | شقة | 🏢 | We live in a small [apartment] on the third floor.
+furnished | مفروش | 🛋️ | There are beds, tables and chairs in it: the flat is [furnished].
+unfurnished | غير مفروش | - | There is nothing in the rooms: the flat is [unfurnished].
+utilities | خدمات الماء والكهرباء | 💡 | Water, gas and electricity are [utilities].
+advertisement | إعلان | 📰 | I saw an [advertisement] in the newspaper: “House for sale”.
+manager | مدير المبنى | - | Something is broken in the building. Call the [manager].
+landlord | صاحب البيت | - | I pay the rent to the [landlord]: he owns the flat.
+tenant | مستأجر | - | He lives in the flat and pays the rent: he is the [tenant].
+lease | عقد إيجار | 📄 | I sign the [lease] to rent the flat for one year.
+neighbor | جار | - | She lives in the house next to me: she is my [neighbor].
+loan | قرض | 🏦 | I do not have the money for a house. The bank gives me a [loan].
+pack | يوضّب في صناديق | 📦 | Tomorrow we leave. Put your things in boxes: [pack].
+unpack | يفرغ الصناديق | - | We are in the new house. Open the boxes: [unpack].
+paint | يدهن | 🖌️ | The walls are gray. I want to [paint] them white.
+arrange | يرتّب | - | Where do we put the sofa? Let us [arrange] the furniture.
+== 8-3 | The apartment building
+building | مبنى | 🏢 | This [building] has ten floors.
+balcony | شرفة | - | I drink coffee on the [balcony] and look at the street.
+entrance | مدخل | - | You go into the building by the [entrance].
+exit | مخرج | 🚪 | You go out of the building by the [exit].
+fire escape | سلّم الحريق | 🔥 | There is a fire! Do not use the elevator. Take the [fire escape].
+mailbox | صندوق البريد | 📫 | The letters are in my [mailbox].
+intercom | إنتركوم | - | He is at the street door. He talks to me on the [intercom].
+key | مفتاح | 🔑 | I open the door with my [key].
+lock | قفل | 🔒 | I close the door and turn the key in the [lock].
+smoke detector | كاشف الدخان | - | Something burns, and the [smoke detector] makes a loud noise.
+peephole | عين الباب | 👁️ | Who is it? I look at him from the small hole in the door: the [peephole].
+swimming pool | مسبح | 🏊 | We swim in the [swimming pool].
+parking space | موقف سيارة | 🅿️ | I cannot leave my car here. I need a [parking space].
+security camera | كاميرا مراقبة | 📹 | The [security camera] films everybody who comes in.
+trash bin | سلة المهملات | 🗑️ | Do not throw the paper on the ground. Put it in the [trash bin].
+upstairs | الطابق الأعلى | ⬆️ | I live on floor 2. My aunt lives on floor 3: she is [upstairs].
+downstairs | الطابق الأسفل | ⬇️ | I live on floor 2. The shop is on floor 1: it is [downstairs].
+== 8-4 | Places to live
+urban area | منطقة حضرية | 🌆 | A place with tall buildings, noise and many people is an [urban area].
+suburbs | ضواحٍ | 🏘️ | Many families live in the [suburbs], near the city but not in it.
+village | قرية | - | Only 300 people live here, and all know each other: it is a [village].
+countryside | ريف | 🌾 | Fields, trees and animals, far from the city: the [countryside].
+farm | مزرعة | 🚜 | The man grows wheat and has cows on his [farm].
+townhouse | بيت متلاصق | - | A tall, thin house that touches the next house is a [townhouse].
+mobile home | بيت متنقّل | 🚐 | A house with wheels: a [mobile home].
+dormitory | سكن طلاب | - | Students of the university sleep in the [dormitory].
+nursing home | دار للمسنّين | - | Old and sick people live and get care in a [nursing home].
+shelter | ملجأ | ⛺ | After the storm, people with no home sleep in a [shelter].
+crowded | مزدحم | - | There are too many people in the street: it is [crowded].
+peaceful | هادئ ومريح | 🕊️ | No cars and no noise, only birds: this place is [peaceful].
+traffic | زحمة سير | 🚦 | The cars do not move: there is a lot of [traffic].
+crops | محاصيل | 🌽 | Wheat, corn and beans in the field are [crops].
+== 8-5 | House and yard
+yard | حوش | - | The children play on the grass around the house, in the [yard].
+garden | حديقة | 🌷 | My grandmother plants flowers and tomatoes in her [garden].
+gate | بوابة | - | The door in the wall of the garden is a [gate].
+chimney | مدخنة | - | The smoke goes out of the house from the [chimney].
+driveway | مدخل السيارة | - | The small road from the street to the garage is the [driveway].
+doorbell | جرس الباب | 🔔 | Ring! Somebody presses the [doorbell].
+doorknob | مقبض الباب | - | Turn the round [doorknob] to open the door.
+steps | درجات | - | Two or three [steps] go up to the front door.
+grass | عشب | 🌱 | The green [grass] is long. We must cut it.
+flowers | أزهار | 💐 | Roses are [flowers].
+hose | خرطوم ماء | - | I water the plants with a long [hose].
+hammock | أرجوحة نوم | - | He sleeps between two trees in a [hammock].
+grill | شوّاية | 🍖 | We cook meat outside, over the fire, on the [grill].
+satellite dish | صحن لاقط | 📡 | The big round [satellite dish] on the roof is for TV.
+fence | سياج | - | A line of wood around the garden is a [fence].
+take a nap | يأخذ قيلولة | 😴 | After lunch, I sleep for 20 minutes: I [take a nap].
+== 8-6 | The kitchen
+refrigerator | برّاد | - | The milk stays cold in the [refrigerator].
+freezer | ثلاجة تجميد | 🧊 | The ice cream stays hard in the [freezer].
+stove | موقد غاز | - | Put the pot on the [stove] and cook the soup.
+oven | فرن | - | The cake is baking in the [oven].
+microwave | مايكروويف | - | The food is cold. Heat it for one minute in the [microwave].
+sink | مجلى | 🚰 | I wash the plates in the [sink].
+dishwasher | جلّاية | - | I do not wash the plates by hand. A machine does it: the [dishwasher].
+cabinet | خزانة مطبخ | - | The plates are behind a small door on the wall, in the [cabinet].
+drawer | درج خزانة | - | Pull the [drawer]: the spoons are in it.
+shelf | رفّ | - | The spices are on the [shelf], a flat piece of wood on the wall.
+counter | سطح المطبخ | - | I cut the vegetables on the [counter], next to the sink.
+pot | طنجرة | 🍲 | I cook soup in a deep [pot].
+pan | مقلاة | 🍳 | I fry an egg in a flat [pan].
+teakettle | غلّاية | 🫖 | I boil water for tea in the [teakettle].
+toaster | محمّصة خبز | 🍞 | Put two pieces of bread in the [toaster].
+blender | خلّاط | - | Banana, milk and honey: mix them in the [blender] to drink.
+cutting board | لوح تقطيع | - | Do not cut the bread on the table. Put it on the [cutting board].
+mixing bowl | وعاء خلط | 🥣 | Put the flour and the eggs in a big [mixing bowl].
+== 8-7 | At the table
+plate | صحن | 🍽️ | Put the rice and the meat on my [plate].
+bowl | زبدية | 🥣 | I eat my soup from a [bowl].
+fork | شوكة | 🍴 | I eat my salad with a [fork].
+knife | سكين | 🔪 | I cut my meat with a [knife].
+spoon | ملعقة | 🥄 | I eat my soup with a [spoon].
+cup | فنجان | ☕ | She drinks a small [cup] of tea.
+mug | كوب كبير | - | He drinks his coffee in a big, heavy [mug], with no plate under it.
+glass | كأس زجاج | 🥛 | I drink a [glass] of cold water.
+napkin | محرمة | - | Your mouth is dirty. Take a [napkin].
+tablecloth | غطاء طاولة | - | The white [tablecloth] covers all the table.
+salt | ملح | 🧂 | The soup has no taste. It needs [salt].
+pepper | بهار | - | This black powder makes me sneeze: it is [pepper].
+sugar | سكّر | 🍬 | I like my tea sweet, with two spoons of [sugar].
+teapot | إبريق شاي | 🫖 | I pour the tea from the [teapot] into the cups.
+tray | صينية | - | She carries six cups at once on a [tray].
+vase | مزهرية | 🏺 | Put water in the [vase] for the flowers.
+fan | مروحة | 🪭 | It is hot. Turn on the [fan] to move the air.
+== 8-8 | The living room
+sofa | كنبة | 🛋️ | Three people can sit on the [sofa].
+armchair | فوتيه | - | My grandfather sits alone in his big soft [armchair].
+throw pillow | وسادة زينة | - | The small colored [throw pillow] on the sofa is nice behind my back.
+coffee table | طاولة وسط | - | Put the cups on the low [coffee table] in front of the sofa.
+carpet | سجّاد | - | The floor is cold, so we put a big [carpet] on it.
+lamp | لمبة | 💡 | It is dark. Turn on the [lamp].
+television | تلفزيون | 📺 | We watch the news on the [television].
+painting | لوحة | 🖼️ | An artist made this [painting] with many colors.
+fireplace | موقدة | 🔥 | In winter, the wood burns in the [fireplace].
+curtains | ستائر | - | The sun is too strong. Close the [curtains].
+houseplant | نبتة منزلية | 🪴 | Give some water to the green [houseplant] in the corner.
+basket | سلّة | 🧺 | Put the fruit in the [basket].
+candle | شمعة | 🕯️ | There is no electricity. Light a [candle].
+remote control | جهاز تحكّم | - | I change the channel with the [remote control].
+speaker | مكبّر صوت | 🔊 | The music comes out of the [speaker].
+light bulb | لمبة إنارة | - | The lamp does not work. Change its [light bulb].
+== 8-9 | The bathroom
+bathtub | مغطس | 🛁 | I lie down in warm water in the [bathtub].
+shower | دوش | 🚿 | I stand under the water in the [shower].
+toilet | مرحاض | 🚽 | Flush the [toilet] after you use it.
+faucet | حنفية | 🚰 | Turn off the [faucet]: do not waste the water.
+soap | صابون | 🧼 | Wash your hands with [soap].
+towel | منشفة | - | I am wet. Give me a dry [towel].
+mirror | مرآة | 🪞 | I see my face in the [mirror].
+toothbrush | فرشاة أسنان | 🪥 | I clean my teeth with a [toothbrush].
+toothpaste | معجون أسنان | - | Put some white [toothpaste] on your brush.
+toilet paper | ورق حمّام | 🧻 | The roll near the toilet is empty: we need [toilet paper].
+drain | مصرف الماء | - | The dirty water goes down the [drain].
+tile | بلاط | - | The wall is covered with small square pieces: each one is a [tile].
+shower curtain | ستارة الدوش | - | Close the [shower curtain], or the water will go on the floor.
+scale | ميزان | ⚖️ | I stand on the [scale]: 60 kilos.
+hamper | سلة غسيل | - | Put your dirty clothes in the [hamper].
+medicine cabinet | خزانة أدوية | 💊 | The pills are in the [medicine cabinet], far from the children.
+bath mat | دعّاسة حمّام | - | Dry your feet on the [bath mat] on the floor.
+== 8-10 | The bedroom
+bed | سرير | 🛏️ | I sleep in my [bed].
+mattress | فرشة | - | The big soft part of the bed is the [mattress].
+pillow | مخدّة | - | I put my head on the [pillow].
+sheet | شرشف | - | The thin white cloth on the bed is a [sheet].
+blanket | بطانية | - | I am cold at night. Give me a warm [blanket].
+closet | خزانة ثياب | 👗 | I hang my shirts in the [closet].
+dresser | جارور ثياب | - | My socks are in the second drawer of the [dresser].
+nightstand | كومودينا | - | The small table next to the bed is the [nightstand].
+alarm clock | منبّه | ⏰ | The [alarm clock] rings at 6:00 every morning.
+lampshade | غطاء اللمبة | - | The part that covers the light of the lamp is the [lampshade].
+rug | سجّادة صغيرة | - | The small [rug] next to my bed is for my feet.
+photo | صورة | 📷 | This is a [photo] of my family at the beach.
+frame | إطار | 🖼️ | Put the photo in a wooden [frame] on the wall.
+light switch | زرّ الضوء | - | Press the [light switch] on the wall: the light turns on.
+outlet | مأخذ كهرباء | 🔌 | Put the charger in the [outlet] in the wall.
+blinds | ستائر معدنية | - | The window has [blinds]: thin lines that open and close.
+quilt | لحاف | - | My grandmother made this thick [quilt] from many pieces of cloth.
+== 8-11 | The kids’ room
+crib | سرير طفل | - | The baby sleeps in a [crib] with high sides.
+bunk beds | سرير بطابقين | - | My brother sleeps up, and I sleep down: we have [bunk beds].
+toy | لعبة | 🪀 | A child plays with a [toy].
+ball | طابة | ⚽ | Kick the [ball]!
+doll | دمية | 🪆 | She has a small [doll] with a dress and long hair.
+puzzle | بازل | 🧩 | We put the 100 pieces together: it is a [puzzle].
+blocks | مكعّبات | 🧊 | He makes a tower with wooden [blocks].
+crayons | أقلام شمع | 🖍️ | The child colors the picture with [crayons].
+coloring book | دفتر تلوين | - | It has pictures with no colors. The child colors them: a [coloring book].
+stuffed animal | حيوان محشو | 🧸 | A soft toy rabbit is a [stuffed animal].
+toy chest | صندوق ألعاب | - | Put all your toys in the [toy chest] and close it.
+dollhouse | بيت دمى | - | The dolls live in a small [dollhouse].
+wallpaper | ورق جدران | - | The wall is not painted. It has [wallpaper] with small stars.
+night light | ضوء ليلي | 🌙 | He is scared of the dark. Leave the small [night light] on.
+kite | طائرة ورق | 🪁 | It is windy. Let us fly the [kite].
+story | قصة | 📖 | Read me a [story] before I sleep.
+== 8-12 | Housework
+sweep | يكنس | 🧹 | I [sweep] the floor with a broom.
+mop | يمسح الأرض | 🪣 | First I sweep. Then I [mop] the floor with water.
+vacuum | يكنس بالكهرباء | - | I [vacuum] the carpet with a machine.
+dust | ينفض الغبار | - | There is gray powder on the books. I [dust] them.
+wash the dishes | يجلي الصحون | 🍽️ | After dinner, I [wash the dishes] in the sink.
+dry the dishes | ينشّف الصحون | - | You wash them, and I [dry the dishes] with a towel.
+make the bed | يرتّب السرير | 🛏️ | In the morning, I put the blanket and the pillow in place: I [make the bed].
+change the sheets | يغيّر الشراشف | - | The bed is not clean. I [change the sheets].
+put away | يضع في مكانه | - | The toys are on the floor. [Put away] your toys.
+scrub | يفرك | 🧽 | The sink is very dirty. I [scrub] it hard with a brush.
+wipe | يمسح | - | There is milk on the counter. [Wipe] it with a cloth.
+polish | يلمّع | ✨ | I [polish] the wood, and it shines.
+empty the trash | يفرغ سلة المهملات | 🗑️ | The bin in the kitchen is full. [Empty the trash].
+recycle | يعيد التدوير | ♻️ | Old paper can become new paper. We [recycle] it.
+do the laundry | يغسل الثياب | 🧺 | My clothes are dirty. I [do the laundry] in the washing machine.
+iron | يكوي | - | My shirt is not flat. I [iron] it with hot steam.

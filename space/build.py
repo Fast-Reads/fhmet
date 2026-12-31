@@ -153,10 +153,15 @@ BIO=os.path.join(HERE,'..','biology','');BRD=lambda f:open(BIO+f,encoding='utf-8
 _nb={k:v for k,v in globals().items() if k not in('AW','CUN','_ns')}
 for f in('lib.py','content1.py','content2.py'):exec(BRD(f),_nb)
 assert _nb['QS'] is QS and _nb['G'] is G and _nb['RN'] is RN;BUN,CHK=_nb['BUN'],set(AW);AW.update(_nb['AW'])          # CHK: the lessons of Chemistry
+ENG=os.path.join(HERE,'..','english','');ERD=lambda f:open(ENG+f,encoding='utf-8').read()       # the course English: also its own names
+_ne={k:v for k,v in globals().items() if k not in('AW','CUN','_ns','BUN','_nb')}
+for f in('g_','o_','c_'):_ne[f]=_ns[f]
+for f in('lib.py','content.py'):exec(ERD(f),_ne)
+assert _ne['QS'] is QS and _ne['G'] is G;EUN,VOC,STO=_ne['EUN'],_ne['VOC'],_ne['STO'];AW.update(_ne['AW'])
 for K,LV in QS.items():
     seen=set();EX[K]=[];SM[K]={};SV[K]=[];fam={}
     def famo(g):
-        if g not in fam:fam[g]=len(SV[K]);SV[K].append(g if K[0]=="b" else draw(g,5 if g in("ppP","opQ") or K[0]=="c" else 8,seen))
+        if g not in fam:fam[g]=len(SV[K]);SV[K].append(g if K[0] in "be" else draw(g,5 if g in("ppP","opQ") or K[0]=="c" else 8,seen))
         return fam[g]*10
     for v,(txt,gs) in enumerate(LV,1):
         A=[]
@@ -168,7 +173,7 @@ for K,LV in QS.items():
         while i<len(A) or j<len(B):
             if j*len(A)<i*len(B) or i>=len(A):M.append(B[j]);j+=1
             else:M.append(A[i]);i+=1
-        assert len(M)>=20,(K,v,len(M));o=[];sm=[]
+        assert len(M)>=(6 if K.startswith('english-10') else 20),(K,v,len(M));o=[];sm=[]
         for i,(q,t) in enumerate(M):
             o.append(q+[RN[t]] if v==1 else q)
             if t[0]=='@':sm.append([famo(t[1:])])
@@ -189,7 +194,7 @@ for K,LV in QS.items():
     EX[K]+=[None,WX[K]];sm=[]
     for q in WX[K]:sm.append(['0']+([famo(q.pop('g_'))] if 'g_' in q else []))
     SM[K]['5']=sm
-    if K[0]=='b':SV[K]=[draw(g,5,seen,1) for g in SV[K]]                       # biology: the similar questions at the end, so the levels get the new ones first
+    if K[0] in 'be':SV[K]=[draw(g,5,seen,1) for g in SV[K]]                       # biology, English: the similar questions at the end, so the levels get the new ones first
     print(K,[len(z) if z else 0 for z in EX[K]])
 AFX=[]
 for K in WX:
@@ -203,26 +208,26 @@ for K in WX:
     for q in WX[K]:q['q']=q['q'] if K in AW else (lambda t:t if K.startswith('physics') else CL.curve(t))(CL.clear(q['q'],'',K.startswith('physics')))
 if os.environ.get('CLEARLOG'):json.dump(CLG,open(os.environ['CLEARLOG'],'w'),ensure_ascii=False)
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));if(s[0]==='%')return CHF(s.slice(1));if(s[0]==='=')return BIF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});C.push({{id:'chemistry',n:'Chemistry',u:{J(CUN)}}},{{id:'biology',n:'Biology',u:{J(BUN)}}});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+CRD('fig.js')+BRD('fig.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));if(s[0]==='%')return CHF(s.slice(1));if(s[0]==='=')return BIF(s.slice(1));if(s[0]==='&')return ENF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});C.push({{id:'chemistry',n:'Chemistry',u:{J(CUN)}}},{{id:'biology',n:'Biology',u:{J(BUN)}}},{{id:'english',n:'English',u:{J(EUN)}}});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+CRD('fig.js')+BRD('fig.js')+f'const VOC={J(VOC)},STO={J(STO)};\n'+ERD('fig.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
 js=re.sub(r'(\d) °"',r'\1°"',js)
 js=re.sub(r'([A-Za-zε])<sub>(\w+)(?:</sub>|<\\/sub>)',r'$\1_{\2}$',js);assert '<sub' not in js
 # The summary "if this, do this" of every lesson: under the lesson (before the exercises) and in the exercise pages. Text: summary.txt
 SUMS={}
-for b in RD('summary.txt').split('== ')[1:]+chm(CRD('summary.txt')).split('== ')[1:]+BRD('summary.txt').split('== ')[1:]:
+for b in RD('summary.txt').split('== ')[1:]+chm(CRD('summary.txt')).split('== ')[1:]+BRD('summary.txt').split('== ')[1:]+ERD('summary.txt').split('== ')[1:]:
     k,*r=b.strip().split('\n');assert k not in SUMS,k;SUMS[k]=[x if x[:2]=='! ' else '| '+x for x in r]
     assert all(x[0]=='!' or x.count(' || ')==1 for x in SUMS[k]) and all(x.count('$')%2==0 for x in SUMS[k]),k
 # One worked example for each summary: examples.txt (key || question || step >> step)
 SUMQ={}
-for x in RD('examples.txt').strip().split('\n')+chm(CRD('examples.txt')).strip().split('\n')+BRD('examples.txt').strip().split('\n'):
+for x in RD('examples.txt').strip().split('\n')+chm(CRD('examples.txt')).strip().split('\n')+BRD('examples.txt').strip().split('\n')+ERD('examples.txt').strip().split('\n'):
     k,q,w=x.split(' || ');assert k in SUMS and k not in SUMQ and x.count('$')%2==0,x;SUMQ[k]=[q,w.split(' >> ')]
 assert set(SUMQ)==set(SUMS),set(SUMS)-set(SUMQ)
 # "All the tricks": the question says this -> the steps -> the lessons. Text: tricks.txt
 TR_={}
-for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1:]+BRD('tricks.txt').split('== ')[1:]:
+for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1:]+BRD('tricks.txt').split('== ')[1:]+ERD('tricks.txt').split('== ')[1:]:
     c,*r=b.strip().split('\n');TR_[c]=[]
     for x in r:
         if x[:2]=='# ':TR_[c].append([x[2:],[]]);continue
-        q,w,k,ex_=x.split(' || ');k=k.split();assert all(f'{c}-{z}' in SUMS for z in k) and x.count('$')%2==0,x
+        q,w,k,ex_=x.split(' || ');k=k.split();assert all(f'{c}-{z}' in SUMS or f'{c}-{z}' in MD for z in k) and x.count('$')%2==0,x
         TR_[c][-1][1].append([q,w.split(' ; '),k,ex_])
 # Exams (#math-exams): text and drawings in the folder exams
 import importlib.util as iu
