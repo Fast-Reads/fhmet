@@ -18,3 +18,5 @@ Every question is a full sentence: it says what we know (the curve, the line, th
 `tricks.txt`: the page "All the tricks" (#math-all, #physics-all, #chemistry-all): the question says this || steps || lessons. After a change in `tricks.txt` or `summary.txt`, run `python3 probability/build.py`, then `python3 space/pdf.py` to make the three PDFs again.
 
 `examples.txt`: one worked example for each lesson summary (key || question || step >> step). In `tricks.txt` the last part of each line is its example.
+
+`wording.py`: the last step of the build. Every question must be clear alone: no "in the last question", no half sentence ("Domain:", "= ?"), and the question fits its answer. Add a new line `old || new` in `FIX` to change a question.

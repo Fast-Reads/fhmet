@@ -339,7 +339,7 @@ D code:
 ? 2 | What does “glycoprotein” mean? Where does this change happen? | 5-5
 - glyco: sugar
 = A protein with a sugar. It happens in the ER and in the Golgi apparatus
-? 3 | Complete: gene → … → mRNA → goes to the cytoplasm → … → protein → … or … | 5-3 5-5
+? 3 | Fill in the missing words: gene → … → mRNA → goes to the cytoplasm → … → protein → … or … | 5-3 5-5
 - Two stages, then two ways for the protein
 = Transcription. Translation. The protein stays in the cell, or it is exported
 ? 4 | On which two characteristics does the work of a protein depend? | 5-1

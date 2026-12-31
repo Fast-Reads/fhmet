@@ -241,5 +241,8 @@ s=s.replace(UG,'');s=re.sub(r'\.ug\{font-weight.*\n','',s)
 s=re.sub(r"/\*MOVE\*/.*\n",'',s)
 for a,b in(("if(k==='P'||k==='p')return plot(","if(k==='S')return SPF(p);if(k==='P'||k==='p')return plot("),("const lesson=(c,u,l)=>",js+"const lesson=(c,u,l)=>"),("const KEY='fhemet-v1',",MOVE+"const KEY='fhemet-v1',"),("<details class=\"unit\" id=\"u${i}\"",UG+"<details class=\"unit\" id=\"u${i}\""),("</style>\n<dialog",CSS+"</style>\n<dialog")):
     assert s.count(a)==1,(s.count(a),a);s=s.replace(a,b)
+# The last step: every question is clear alone (wording.py)
+import wording as WD
+s=WD.run(s,{f"biology-{u['k']}-{i+1}":n for u in BUN for i,n in enumerate(u['l'])})
 open(F,'w',encoding='utf-8').write(s)
 if os.environ.get('DUMP'):json.dump(WX,open(os.environ['DUMP'],'w'),ensure_ascii=False)
