@@ -1,0 +1,510 @@
+== f | True or false | 20 | Correct the false sentences.
+? 1 | The tRNA that carries tryptophan has the anticodon UGG. | 5-5 5-4
+- UGG is the **codon** of tryptophan, on the mRNA
+- The anticodon is complementary to it: ACC
+= False. The anticodon is ACC
+? 2 | Methyl green colors RNA in green. | 5-3
+- Methyl green colors DNA. Pyronine colors RNA in red
+= False. It colors DNA in green
+? 3 | Elongation is the first step of translation. | 5-5
+- The order: initiation, elongation, termination
+= False. Initiation is the first step
+? 4 | A gene is a piece of RNA that codes for one polypeptide. | 5-2
+- A gene is in the DNA
+= False. A gene is a piece of DNA
+? 5 | The chromosomes have the form of threads during mitosis. | 3-3 4-3
+- Threads: interphase. Mitosis: short and thick
+= False. They are condensed during mitosis
+? 6 | The active site of an enzyme is complementary to the product. | 6-1
+- The molecule that enters is the substrate
+= False. It is complementary to the substrate
+? 7 | The phenotype is the expression of the two alleles of a gene. | 7-2 5-6
+- The genotype: the two alleles. The phenotype: what we see from them
+= True
+? 8 | All proteins are exported out of the cell, as enzymes or hormones. | 5-5
+- Many proteins stay in the cell, or in its membrane
+= False. Only some proteins are exported
+? 9 | Translation is the second step of the synthesis of proteins. | 5-3 5-5
+- First transcription in the nucleus, then translation in the cytoplasm
+= True
+? 10 | Only one molecule of polypeptide can be made from one molecule of mRNA. | 5-5
+- Many ribosomes read the same mRNA: a polysome
+= False. One mRNA gives many copies
+== a | Two karyotypes | 20 | 4 points
+. The two karyotypes are from two human body cells.
+D kar:XY,
+. Karyotype I
+D kar:XX,+21
+. Karyotype II
+? a | Identify each karyotype. Justify. | 2-3 2-4
+- Karyotype I: 46 chromosomes in pairs, and the last pair is XY
+- Karyotype II: 47 chromosomes. There are three chromosomes 21, and the last pair is XX
+= I: a normal male, 46,XY, since he has 46 chromosomes and XY. II: a female with Down syndrome, 47,XX,+21, since she has three chromosomes 21 and XX
+? b | Compare the two karyotypes. | 1-3 2-3
+- Similarities first: both have 22 types of autosomes and 2 sex chromosomes
+- Then the differences, on the same points
+= Both are of diploid human cells. I has 46 chromosomes, while II has 47. I has two chromosomes 21, while II has three. I has XY, while II has XX
+? c | What do you conclude from this comparison? | 1-2 2-4
+- What is different and explains the disease? One chromosome 21 more
+= One more chromosome 21 is the cause of Down syndrome
+== a | Trisomy 21 and the age of the mother | 25 | 4 points
+. The graph gives the frequency of trisomy 21 as a function of the age of the mother (values read on the graph, about).
+D lin:age_of_the_mother_(years),frequency_(%),20/0.1,25/0.1,30/0.1,35/0.3,40/1,45/3
+? a | Represent the graph in a table. | 1-4
+- First row: what we choose, the age. Second row: what we measure, the frequency
+- Read each point, and write the title
+T Age (years) | 20 | 25 | 30 | 35 | 40 | 45 ; Frequency (%) | 0.1 | 0.1 | 0.1 | 0.3 | 1 | 3
+= Title: variation of the frequency of trisomy 21 as a function of the age of the mother
+? b | Interpret the graph. | 1-2
+- Cut it into two parts: before 30 years, and after
+- From 20 to 30 years, the frequency is constant, about 0.1%
+- From 30 to 45 years, it increases from 0.1% to 3%
+= … This indicates that the risk of trisomy 21 increases with the age of the mother, mostly after 35 years
+? c | Formulate a hypothesis: how does the age of the mother change this risk? | 1-3 2-4
+- A hypothesis starts with “maybe”
+- A trisomy comes from a pair that does not separate in meiosis
+= Maybe in old oocytes the two chromosomes 21 do not separate well in meiosis
+== a | Two animals, one species? | 15 | 3 points
+. The karyotype of animal A has 32 pairs: 31 pairs of autosomes, and X and Y. The karyotype of animal B has 31 pairs of autosomes of another shape, and X and X.
+? a | What does each document represent? | 2-3
+- Chromosomes arranged in pairs
+= The karyotype of a diploid cell of each animal
+? b | Do these two animals belong to the same species? Justify. | 2-3 2-2
+- Compare the number: 64 and 64, the same
+- Compare the shape and the size: they are different
+= No. The number is the same, but the shape and the size of the chromosomes are different: two species
+? c | Indicate one similarity and specify the criteria used to arrange the chromosomes. | 2-3
+- Similarity: something that is the same in the two
+- Criteria: how do we make the pairs?
+= Both have 32 pairs of chromosomes. The criteria: the size, the position of the centromere, and the bands
+== b | The phases of the cell cycle | 20 | 4 points
+. Four cells of the same plant.
+D mit:A,1,1
+. Cell 1
+D mit:P,1,2
+. Cell 2
+D mit:M,1,1
+. Cell 3
+D mit:T,1,1
+. Cell 4
+? a | Give a title to each cell. Justify. | 4-3 1-1
+- Cell 1: two groups of chromosomes with 1 chromatid go to the poles
+- Cell 2: condensed chromosomes, no nuclear membrane, not in order
+- Cell 3: the chromosomes are on a line in the middle
+- Cell 4: two groups at the poles, and a new wall in the middle
+= 1: anaphase. 2: prophase. 3: metaphase. 4: telophase
+? b | Classify the cells in the chronological order. | 4-3
+- P, M, A, T
+= 2, 3, 1, 4
+? c | Is it an animal cell or a plant cell? Justify. | 4-4
+- Look at the poles: are there asters? Look at the cut: a furrow or a wall?
+= A plant cell, since it has a rigid wall, no asters, and a new wall in telophase
+? d | Find the number of chromosomes 2n of this plant. | 4-3 2-2
+- Count in metaphase: count the centromeres
+= 2n = 4
+== b | The amount of DNA in a cell cycle | 30 | 4.5 points
+. The graph gives the amount of chromosomal material (arbitrary units) as a function of time (hours). The letters: A (1 h), B (2 h), C (5 h), D (8 h), E (11.5 h), F (15 h), G (18 h), H (20 h), I (21 h).
+D lin:time_(h),amount_(a.u.),0/6,1/6,2/3,5/3,8/3,11.5/4.5,15/6,18/6,20/6,21/3
+? 1 | Represent the graph in a table, only with the points that have a letter. | 1-4
+- Horizontal axis in the first row, vertical axis in the second row
+T Point | A | B | C | D | E ; Time (h) | 1 | 2 | 5 | 8 | 11.5 ; Amount | 6 | 3 | 3 | 3 | 4.5
+T Point | F | G | H | I ; Time (h) | 15 | 18 | 20 | 21 ; Amount | 6 | 6 | 6 | 3
+= Title: variation of the amount of chromosomal material as a function of time
+? 2 | What do the parts AB and DF represent? Justify. | 4-5
+- AB: the amount falls from 6 to 3. It is divided by two
+- DF: the amount increases from 3 to 6. It doubles
+= AB: the end of a mitosis, since the DNA is shared between two cells. DF: the S phase, since the DNA doubles
+? 3 | Explain what happens during DF. | 4-2 4-5
+- In S, each molecule of DNA is copied
+= The two strands of the DNA separate. DNA polymerase brings the free nucleotides: A with T, C with G. Each molecule gives two identical molecules, so the amount doubles, and each chromosome has 2 chromatids at the end
+? 4 | Find the length of the cell cycle. | 4-5
+- Take the same event two times: the start of the fall. A is at 1 h, H is at 20 h
+- 20 − 1 = 19
+= 19 hours
+? 5 | How is a chromosome at 6 h, at 18 h and at 21 h? | 3-3 4-5
+- 6 h: low and flat, G1
+- 18 h: high and flat, G2
+- 21 h: after the fall, the start of G1
+= At 6 h: a thin thread with 1 chromatid. At 18 h: 2 chromatids. At 21 h: 1 chromatid
+== b | Replication of DNA | 15 | 3 points
+. In the document, one molecule of DNA opens. In front of each strand, a new strand grows with the free nucleotides, with the help of DNA polymerase.
+? a | Describe this document. | 4-2 1-1
+- Write the steps in order, with verbs
+= With the help of DNA polymerase, the two strands of the DNA separate. Each one is a template. The free nucleotides come in front of it: A with T, C with G. DNA polymerase joins them. We get two identical molecules, each one with an old strand and a new strand: semi-conservative replication
+? b | In which organelle does it happen? | 4-2 2-1
+- Where is the DNA?
+= In the nucleus
+? c | What is its importance? | 4-1 4-2
+- After it, mitosis shares the DNA between two cells
+= The two daughter cells get the same DNA as the mother cell: the genetic information is kept
+== b | A model of a DNA molecule | 15 | 2.5 points
+. The analysis of a DNA of 100 base pairs shows that 20% of its bases are guanine.
+? 1 | Find the number of each base. | 3-2
+- 100 pairs = 200 nucleotides
+- G = 20% of 200 = 40. C = G = 40
+- A + T = 200 − 80 = 120
+- A = T = 60
+= G = C = 40, A = T = 60
+? 2 | Find the number of hydrogen bonds. | 3-1 3-2
+- 60 pairs A–T with 2 bonds: 120
+- 40 pairs C–G with 3 bonds: 120
+= 240
+? 3 | Construct a model of 10 pairs of this DNA. | 3-1 3-2
+- Keep the same percentages in 10 pairs: 20 nucleotides
+- G = C = 4 and A = T = 6: so 4 pairs C–G and 6 pairs A–T
+- The order is free
+D dna:AGTCATGACT
+= For example AGTCATGACT, facing TCAGTACTGA
+== b | How long is one cycle? | 10 | 
+? 1 | A zygote gives 16 cells in 72 hours. How many mitoses did it do? | 4-6
+- 1 → 2 → 4 → 8 → 16
+= 4 mitoses, one after the other
+? 2 | Find the length of one cell cycle. | 4-6
+- 4 cycles take 72 h
+- 72 ÷ 4 = 18
+= 18 hours
+? 3 | A cell of an onion root has a cycle of 20 h. Its mitosis is 1 h. Prophase and metaphase take 75% of the mitosis. Find their length in minutes. | 4-1
+- 1 h = 60 min
+- 75% of 60 = 45
+= 45 minutes
+== c | Where is the genetic information? | 20 | 4.5 points
+. The nucleus of an embryo cell of a black mouse goes into the egg of a gray mouse. The own nuclei of the egg are taken out. The embryo grows 4 days in a culture medium. Then it goes in the uterus of a white mouse. The baby is black.
+? a | Describe this document. | 1-1 5-2
+- The steps in order, with verbs
+= A nucleus was taken from an embryo cell of a black mouse. It was injected in the egg of a gray mouse, and the own nuclei of the egg were taken out. The egg was cultured for 4 days and gave an embryo. The embryo was put in the uterus of a white mouse. A black baby was born
+? b | Formulate a hypothesis about the place of the genetic information. | 1-3
+- Maybe…
+= Maybe the genetic information is in the nucleus
+? c | Do the results validate this hypothesis? Justify. | 1-3 5-2
+- The nucleus is from the black mouse, the egg from the gray one, the uterus from the white one
+- The baby is black, like the owner of the nucleus
+= Yes. Since the baby has the color of the mouse that gave the nucleus, therefore the information is in the nucleus
+== c | Bacteria and mice | 20 | 4 points
+. Four mice get an injection. Bacteria S have a capsule. Bacteria R do not.
+T Injection | Result ; living S | the mouse dies ; living R | the mouse lives ; S killed by heat | the mouse lives ; dead S + living R | the mouse dies, with living S in its blood
+? a | Interpret the results. | 1-2 5-2
+- Take one line at a time. What do we see, and what does it mean?
+- Living S kill the mouse, living R do not: only S is dangerous
+- Dead S do not kill: S must be alive
+- Dead S + living R kill, and we find living S: R changed into S
+= … This indicates that something of the dead S went into R and changed them into S
+? b | Formulate a hypothesis to explain the last result. | 1-3 5-2
+- The change passes to the next bacteria. Which molecule carries the information?
+= Maybe the DNA of the dead S went into the bacteria R and gave them the information to make the capsule
+== c | Normal and abnormal insulin | 20 | 3 points
+. Diabetes can come from an abnormal insulin. Here are two parts of the transcribed strand of the gene of the B chain (amino acids 6 to 11).
+T Normal | GAC TTC CCC TCG GTG GAG ; Abnormal | GAC TTC CCC TCG CTG GAG
+D code:
+? a | Determine the amino acids of each fragment. | 5-3 5-4
+- First the mRNA: A → U, T → A, C → G, G → C
+- Normal: CUG AAG GGG AGC CAC CUC
+- Abnormal: CUG AAG GGG AGC GAC CUC
+- Then the table of the genetic code
+= Normal: Leu – Lys – Gly – Ser – His – Leu. Abnormal: Leu – Lys – Gly – Ser – Asp – Leu
+? b | Compare the two DNA fragments, then the two peptides. What do you conclude? | 1-3 5-6
+- DNA: the same, but G becomes C at the 5th triplet (GTG → CTG)
+- Peptide: the same, but His becomes Asp at the place 10
+= One base is replaced: a substitution. It changes one amino acid, so the insulin is abnormal: a missense mutation
+== c | From the strand to the peptide | 25 | 6 points. This exercise came in three different exams.
+. A fragment of the **transcribed** strand of DNA: TAC AGC CCC TCC CAG ACG ATG TTA ATC
+D code:
+? 1 | Write the complete structure of this DNA. | 3-1
+- A faces T, C faces G
+= TAC AGC CCC TCC CAG ACG ATG TTA ATC, facing ATG TCG GGG AGG GTC TGC TAC AAT TAG
+? 2 | Determine the sequence of the mRNA. | 5-3
+- It is complementary to the transcribed strand, with U in the place of T
+= AUG UCG GGG AGG GUC UGC UAC AAU UAG
+? 3 | Determine the sequence of the amino acids. | 5-4
+- AUG: Met, UCG: Ser, GGG: Gly, AGG: Arg, GUC: Val, UGC: Cys, UAC: Tyr, AAU: Asn
+- UAG: stop, no amino acid
+= Met – Ser – Gly – Arg – Val – Cys – Tyr – Asn
+? 4 | Indicate the initiator codon and the stop codon. | 5-4
+- Indicate: no justification
+= Initiator: AUG. Stop: UAG
+? 5 | Write the anticodons of the tRNA. | 5-5
+- Complementary to each codon, with U
+- No tRNA for the stop codon
+= UAC, AGC, CCC, UCC, CAG, ACG, AUG, UUA
+? 6 | Indicate the role of tRNA and the role of RNA polymerase. | 5-3 5-5
+- One works in translation, one in transcription
+= tRNA brings the right amino acid to the ribosome. RNA polymerase opens the DNA and makes the mRNA
+? 7 | Make a comparative table of DNA and RNA. | 5-3 1-4
+- Compare the same things: strands, sugar, bases, place
+T | DNA | RNA ; Strands | 2 | 1 ; Sugar | deoxyribose | ribose ; Bases | A, T, C, G | A, U, C, G ; Place | nucleus | nucleus, then cytoplasm
+= Title: comparison of DNA and RNA
+== c | A protein with one changed amino acid | 25 | 5 points
+. A part of a protein (amino acids 5 to 9): Leu – Met – Asp – Tyr – His. The codons: Leu UUA, Met AUG, Asp GAC, Tyr UAC, His CAU, Phe UUC.
+? 1 | Find the mRNA that codes for this part. | 5-4
+- Put the codon of each amino acid, in order
+= UUA AUG GAC UAC CAU
+? 2 | Write the DNA of this part. How many pairs of bases are in it? | 5-3 3-2
+- Transcribed strand: complementary to the mRNA: AAT TAC CTG ATG GTA
+- The other strand: TTA ATG GAC TAC CAT
+- 5 codons × 3 = 15
+= AAT TAC CTG ATG GTA, facing TTA ATG GAC TAC CAT. 15 pairs
+? 3 | After a change of one nucleotide, the part becomes Leu – Met – Asp – Phe – His. Find the exact place of the change in the DNA. | 5-6
+- Tyr becomes Phe: UAC becomes UUC on the mRNA
+- So on the transcribed strand: ATG becomes AAG
+= The second base of the codon 8: T becomes A on the transcribed strand
+? 4 | What can this change do to the protein? | 5-6 5-1
+- Another amino acid can change the shape
+= The order changes, so the shape in space can change, and the protein can lose its activity
+== c | Hemoglobin | 20 | 4 points
+. A part of the transcribed strand of the gene of the normal hemoglobin: GAG TGA GGT CTT CTT. In some patients, the same part of the protein is: Leu – Thr – Pro – Lys – Glu. Codons of Lys: AAA, AAG.
+? a | Give the amino acids of the normal hemoglobin. | 5-3 5-4
+- mRNA: CUC ACU CCA GAA GAA
+= Leu – Thr – Pro – Glu – Glu
+? b | What is the difference between the two hemoglobins? | 1-3
+- Compare place by place
+= The 4th amino acid is Glu in the normal one, while it is Lys in the abnormal one
+? c | Establish the transcribed strand of the abnormal gene. | 5-3 5-6
+- Change only one base: GAA (Glu) → AAA (Lys)
+- AAA comes from TTT on the transcribed strand
+= GAG TGA GGT TTT CTT
+? d | Which type of mutation is it? Justify. | 5-6
+- One base takes the place of another: C becomes T
+- One amino acid changes
+= A substitution, missense
+== c | Three mutations on one gene | 25 | 5 points. This exercise came in two exams.
+. The **non-transcribed** strand: ATG CCC TCC GCG AAT TGA CCC GAC. The codons: UCC Ser, UGA stop, GAC Asp, CAC His, AUU Ile, AAU Asn, GCG Ala, CCC Pro, AAC Asn, AUG Met.
+? 1 | Write the amino acids of this polypeptide. | 5-3 5-4
+- The non-transcribed strand is like the mRNA: change T into U
+- AUG CCC UCC GCG AAU UGA CCC GAC
+- Stop at UGA. We do not read CCC GAC
+= Met – Pro – Ser – Ala – Asn
+? 2a | C replaces T at the position 15. Name this mutation. What are its consequences? | 5-6
+- The position 15 is the 3rd letter of the codon 5: AAT → AAC
+- AAU: Asn, AAC: Asn
+= A substitution, silent. The polypeptide does not change
+? 2b | A replaces C at the position 5. Name this mutation. Does it change the phenotype? | 5-6
+- The position 5 is the 2nd letter of the codon 2: CCC → CAC
+- Pro becomes His
+= A substitution, missense. The protein changes, so it can change the phenotype
+? 2c | A at the position 13 is lost. Name this mutation, write the new polypeptide, and compare. | 5-6 1-3
+- The position 13 is the 1st letter of AAT. After it, all the letters move one place
+- ATG CCC TCC GCG ATT GAC CCG AC…
+- AUU: Ile, GAC: Asp, CCG: Pro
+- The stop is not there any more
+= A deletion, with a frameshift: Met – Pro – Ser – Ala – Ile – Asp – Pro … Both start with Met – Pro – Ser – Ala, but the end is different and longer
+== c | Chromatography of a peptide | 20 | 4.5 points
+. The amino acids of a peptide of 4 amino acids are separated on a paper. The spots are at the places of Asp (133), Cys (121), Val (117) and Gly (75) of the control. The numbers are the molar masses in g/mol. Water: 18 g/mol.
+? a | Define chromatography. | 5-1
+- What does it separate, and how?
+= A technique that separates the molecules of a mix, because they travel at different speeds with the solvent on the paper
+? b | Find the molar mass of this tetrapeptide. | 5-1
+- Sum: 133 + 121 + 117 + 75 = 446
+- 4 amino acids: 3 peptide bonds, so 3 molecules of water leave
+- 446 − 3 × 18 = 446 − 54
+= 392 g/mol
+? c | Can we know the exact order of the amino acids? Justify. | 5-1
+- Before the chromatography, the peptide is cut
+= No. Hydrolysis breaks the bonds, so we know the types of the amino acids and not their order
+? d | How many different peptides can we make with these 4 amino acids, each one once? | 5-1
+- 4 choices, then 3, then 2, then 1
+= 4 × 3 × 2 × 1 = 24
+? e | The chromatogram of another tetrapeptide has only 3 spots. Explain. | 5-1
+- The same amino acids go to the same place
+= Two of its four amino acids are the same
+== c | The order of a peptide, from its gene | 15 | 9.5 points with the exercise on DNA
+. Chromatography gives the amino acids of a peptide, but not their order. The **non-transcribed** strand of its gene is: GAT GAG TCA ACG GTT TGA TAA
+D code:
+? 1 | Can we know now the exact order? Show how. | 5-3 5-4
+- Non-transcribed: change T into U. GAU GAG UCA ACG GUU UGA UAA
+- GAU: Asp, GAG: Glu, UCA: Ser, ACG: Thr, GUU: Val
+- UGA: stop
+= Yes: Asp – Glu – Ser – Thr – Val
+== c | The steps of translation | 20 | 8 points
+. A **transcribed** strand: TAC GGG CCG TTT ACT GGG. It is transcribed (stage 1), then translated on a ribosome (stage 2).
+D code:
+? 1 | Establish the complementary strand. | 3-1
+- A with T, C with G
+= ATG CCC GGC AAA TGA CCC
+? 2 | In which form is the information transcribed? | 5-3
+- Complementary to the transcribed strand, with U
+= In mRNA: AUG CCC GGC AAA UGA CCC
+? 3 | Name the stages 1 and 2, and their places in the cell. | 5-3 5-5
+- Stage 1 makes mRNA. Stage 2 makes a peptide
+= Stage 1: transcription, in the nucleus. Stage 2: translation, in the cytoplasm
+? 4 | Put in order: the ribosome moves one codon; a stop codon arrives and the peptide is free; the ribosome joins at AUG; a peptide bond forms. Then give the step of each one. | 5-5
+- Start, grow, end
+= The ribosome joins at AUG (initiation). A peptide bond forms, then the ribosome moves one codon (elongation). A stop codon arrives and the peptide is free (termination)
+? 5 | Write the amino acids of the peptide. | 5-4
+- AUG: Met, CCC: Pro, GGC: Gly, AAA: Lys, UGA: stop
+= Met – Pro – Gly – Lys
+== c | Antibodies: from the gene to the blood | 20 | 
+. A plasma cell makes antibodies and sends them into the blood. Antibodies are glycoproteins.
+? 1 | Describe how the antibody is made and secreted. | 5-3 5-5 2-1
+- Start in the nucleus, end in the blood
+= The gene is transcribed into mRNA in the nucleus. The mRNA goes out by a nuclear pore. The ribosomes of the rough ER translate it into a protein. The protein goes to the Golgi apparatus, where it is finished and packed in vesicles. The vesicles join the membrane, and the antibody goes out
+? 2 | What does “glycoprotein” mean? Where does this change happen? | 5-5
+- glyco: sugar
+= A protein with a sugar. It happens in the ER and in the Golgi apparatus
+? 3 | Complete: gene → … → mRNA → goes to the cytoplasm → … → protein → … or … | 5-3 5-5
+- Two stages, then two ways for the protein
+= Transcription. Translation. The protein stays in the cell, or it is exported
+? 4 | On which two characteristics does the work of a protein depend? | 5-1
+- Its amino acids, and its form
+= The order of its amino acids, and its shape in space
+== c | The goat that makes spider silk | 20 | 5 points
+. The silk of the spider is a protein. It is stronger than steel, lighter than carbon fiber, flexible, and it can be recycled. It is used for threads in surgery, for bone prostheses and for bulletproof vests. Spiders are difficult to raise. So the gene of the silk is put in the nucleus of a skin cell of goat A. This nucleus goes in a zygote of goat B, without its nucleus. The embryo gives goat C. The milk of goat C has the silk protein.
+? a | Pick out from the text the characteristics of the silk and its uses. | 1-1
+- Pick out: copy from the text
+= Characteristics: stronger than steel, lighter than carbon fiber, flexible, can be recycled. Uses: threads in surgery, bone prostheses, bulletproof vests
+? b | Describe the experiment in a short text. | 1-1 5-2
+- The steps in order
+= The gene of the silk was taken from a spider cell. It was put in the nucleus of a skin cell of goat A. The nucleus of a zygote of goat B was taken out, and the transgenic nucleus was put in its place. The zygote gave a transgenic embryo, then goat C. Its milk has the silk protein, and the protein is purified
+? c | Specify the role of the silk gene in the cells of the goat. | 5-2
+- A gene codes for a protein
+= It gives the information to make the silk protein, since the milk of goat C has this protein and an ordinary goat does not
+== c | The giant mouse | 15 | 5 points
+. Eggs of a mouse are taken. The gene of the rat growth hormone is injected in their nucleus. The embryos grow in a culture medium, then they go in the uterus of a mouse. Some of the babies become very big.
+? a | Which proteins does the transgenic mouse make? | 5-2
+- It has its own genes, and one gene more
+= Its own proteins, and the rat growth hormone
+? b | Explain the result. | 5-2 5-4
+- gene → protein → character
+- The genetic code is the same for a mouse and a rat
+= The cells of the mouse read the new gene and make the rat growth hormone. With more hormone, the mouse grows more
+? c | Deduce the definition of a gene. | 5-2 1-2
+- One gene was added. One protein and one character were added
+= A gene is a piece of DNA that codes for one protein, which gives a character
+== d | Digestion of starch: three tubes | 20 | 4 points
+T Tube | Enzyme | Medium | Temperature ; A | salivary amylase | neutral | 37 °C ; B | salivary amylase | acid | 37 °C ; C | salivary amylase | neutral | 70 °C
+. Each tube has starch. Time: 20 minutes.
+? 1 | In which tube does the digestion happen? | 6-2
+- Amylase works at a neutral pH and near 37 °C
+= Tube A
+? 2 | Why does it not happen in the other tubes? | 6-2
+- Tube B: compare with A. Only the pH is different
+- Tube C: compare with A. Only the temperature is different
+= B: the acid stops the enzyme. C: 70 °C destroys the enzyme
+? 3 | Which reagents show the result? | 6-1
+- One for the starch that stays, one for the sugar that is made
+= Iodine water: blue if there is starch. Fehling with heat: brick red if there is maltose
+? 4 | Explain: “the digestive enzyme is a key that opens only one lock”. Give an example. | 6-1
+- One enzyme, one type of substrate
+= The active site has the shape of only one substrate. For example, amylase digests starch, and it does not digest proteins
+== d | Ice, 37 °C, 100 °C | 25 | 
+. Three tubes A, B and C have cooked starch and fresh saliva. A is in ice, B is at 37 °C, C was heated to 100 °C. After 20 minutes we add iodine water.
+T Tube | A (ice) | B (37 °C) | C (100 °C) ; Color | blue | no blue | blue
+? 1 | In which tube does the hydrolysis of starch happen? Justify. | 6-1 6-2
+- Blue: starch is still there
+= In tube B, since there is no blue color: the starch disappeared
+? 2 | How does the activity of the enzyme change with the temperature? | 6-2 1-2
+- Compare the three tubes
+= The enzyme is not active in ice, active at 37 °C, and not active at 100 °C
+? 3 | Now A and C go to 37 °C for 20 minutes. The blue disappears in A and stays in C. What do you conclude? | 6-2
+- A starts to work again. C does not
+= Cold stops the enzyme for a time. High heat destroys it for ever
+? 4 | In A and B, the active site has the shape of the starch. In C, the enzyme has another shape. What does the activity of an enzyme depend on? | 6-1 6-2
+- The same enzyme, another shape: no work
+= On its shape in space. Heat changes the shape, so the substrate cannot enter
+== d | pH and salivary amylase | 25 | 5 points. This exercise came in two exams.
+T pH | 4 | 5 | 6 | 6.8 | 8 | 9 ; Rate (a.u.) | 0 | 1 | 3 | 5 | 2.7 | 0
+? 1 | Construct the graph of the rate as a function of the pH. | 1-4
+- Horizontal: pH. Vertical: rate (a.u.)
+- Put the points, join them, write the title
+D lin:pH,rate_(a.u.),4/0,5/1,6/3,6.8/5,8/2.7,9/0
+= Title: variation of the rate of the reaction as a function of the pH
+? 2 | Analyze the graph. Deduce the optimum pH. | 1-2 6-2
+- When the pH increases from 4 to 6.8, the rate increases from 0 to 5
+- When the pH increases from 6.8 to 9, the rate decreases from 5 to 0
+= Since the rate is maximum (5) at pH 6.8, therefore the optimum pH is 6.8
+? 3 | Name the product of the hydrolysis of starch by amylase. | 6-1
+- A sugar made of two glucoses
+= Maltose
+? 4 | How do you explain that amylase is not active at pH 4? | 6-2
+- Far from the optimum, the shape changes
+= The acid changes the shape of the active site. The starch cannot enter, so there is no reaction
+== d | An enzyme that likes acid | 15 | 
+. The rate of an enzyme as a function of the pH (values read on the graph, about).
+D lin:pH,rate_(a.u.),1/5,2/25,3/14,4/3
+? 1 | Represent the graph in a table. | 1-4
+- pH in the first row, the rate in the second
+T pH | 1 | 2 | 3 | 4 ; Rate (a.u.) | 5 | 25 | 14 | 3
+= Title: variation of the rate of the enzyme as a function of the pH
+? 2 | Analyze the results and deduce the optimum pH. | 1-2 6-2
+- From pH 1 to 2, the rate increases from 5 to 25
+- From pH 2 to 4, the rate decreases from 25 to 3
+= Since the rate is maximum at pH 2, therefore the optimum pH is 2
+? 3 | Name an enzyme with this activity. Can it work at pH 13? | 6-2
+- Which enzyme works in the stomach?
+= Pepsin. No: pH 13 is very far from its optimum. A very different pH destroys its shape
+== d | More substrate, more rate? | 25 | 5 points. This exercise came in two exams.
+T Substrate (g/L) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 ; Rate (g/min) | 0 | 5 | 10 | 15 | 25 | 35 | 50 | 50
+? a | Interpret the results. | 1-2 6-3
+- From 0 to 60 g/L, the rate increases from 0 to 50 g/min
+- From 60 to 70 g/L, it is constant at 50 g/min
+= … This indicates that more substrate makes the reaction faster, until all the enzymes are busy: saturation
+? b | Which hypothesis is tested? Give the conditions of this study. | 1-3 6-3
+- What do we change? The concentration. What must not change?
+= Maybe the concentration of the substrate changes the rate of the reaction. The temperature, the pH and the quantity of enzyme must stay the same
+? c | Give a conclusion about digestive enzymes. | 6-3
+- One sentence
+= The enzyme has a limited number of active sites, so its rate has a maximum
+== d | Two albino persons | 15 | 
+. Two enzymes make melanin, the black color of the hair: precursor → (E1) → tyrosine → (E2) → melanin. Two albino persons A and B have the precursor. We put some of their hair roots in tyrosine. The root of A becomes dark. The root of B stays without color.
+? 1 | Is the cause of albinism the same in the two persons? Justify. | 6-1 5-2
+- A: tyrosine becomes melanin, so E2 works. The step before is stopped
+- B: tyrosine is there, but no melanin, so E2 does not work
+= No. A has no active E1, while B has no active E2
+? 2 | Do these results show a relation between proteins and phenotype? Justify. | 5-2 5-6
+- An enzyme is a protein
+= Yes. Since one enzyme is missing, there is no melanin, and the person is albino: the protein decides the phenotype
+== e | DNA fingerprint | 15 | 2.5 points
+. The document shows five steps: 1. a restriction enzyme and tubes of DNA; 2. a gel between − and +; 3. a filter paper on the gel; 4. a radioactive probe; 5. a photo with black bands.
+? 1 | Describe this document. | 7-1 1-1
+- One sentence for each step, with verbs
+= 1. A restriction enzyme cuts the DNA into fragments. 2. Electrophoresis separates the fragments by size. 3. The fragments are moved to a filter paper: blotting. 4. The two strands are opened, and a radioactive probe joins its complementary strand. The rest is washed. 5. Autoradiography shows the bands
+? 2 | Why are the bands different from one person to another? | 7-1
+- The enzyme cuts at an exact order of bases
+= The order of the bases is different, so the sites are not at the same places, and the fragments have other sizes
+== e | A restriction map | 20 | 2.5 points
+. A linear piece of DNA is cut with BamHIII alone, with the two enzymes together, then with EcoRI alone.
+D gel:700/300/100,500/300/200/100,600/500
+. From left to right: BamHIII, the two enzymes, EcoRI.
+? 1 | Determine the size of the DNA in base pairs. | 7-1
+- BamHIII: 700 + 300 + 100 = 1100
+- Check with EcoRI: 600 + 500 = 1100
+- Check with the two: 500 + 300 + 200 + 100 = 1100
+= 1100 bp
+? 2 | How many sites has each enzyme? | 7-1
+- Linear DNA: sites = fragments − 1
+= BamHIII: 2 sites. EcoRI: 1 site
+? 3 | Locate the sites on the DNA. | 7-1
+- EcoRI cuts once: 500 on one side, 600 on the other
+- With the two enzymes, 500 is still there: no site of BamHIII in it
+- The 700 of BamHIII is 500 + 200: so the first BamHIII site is at 700
+- After it there are 300 and 100, in one order or the other
+= EcoRI at 500. BamHIII at 700, and at 1000 (or at 800: the gel does not tell us which one)
+== e | A family and one gene | 15 | 2.5 points
+. Electrophoresis shows the alleles of one gene in a family. Each band is one allele. The father has the bands a and b. The mother has the bands c and d.
+? a | What is the genotype of the father and of the mother? | 7-2 7-1
+- Two bands: two different alleles
+= Father: a//b. Mother: c//d. They are heterozygous
+? b | Which genotypes can the children have? | 7-2
+- One allele from the father (a or b), one from the mother (c or d)
+= a//c, a//d, b//c, b//d
+? c | Can this couple have a homozygous child? Justify. | 7-2
+- Homozygous: two identical alleles
+= No, since the father and the mother have no allele in common
+== e | PKU: from the gene to the diagnosis | 30 | 7.5 points
+. PKU is a rare hereditary disease. It gives mental retardation, organ damage and an unusual posture. In normal persons, the enzyme PAH changes phenylalanine into tyrosine. Persons with PKU have a very high level of phenylalanine in the blood, and it is toxic. The normal couple 1 and 2 have a sick child 3. They expect a second child. The gel shows the alleles A1 and A2.
+T Person | 1 | 2 | child 3 | fetus ; Bands | A1, A2 | A1, A2 | A2 | A1, A2
+? 1 | Pick out the symptoms of PKU. | 1-1
+- Copy from the text
+= Mental retardation, organ damage, an unusual posture, and a high level of phenylalanine in the blood
+? 2 | Determine the cause of PKU. Justify. | 5-6 6-1 7-2
+- Phenylalanine stays high: it is not changed into tyrosine
+- PAH does this change. So PAH does not work
+- PAH is a protein, made from a gene
+= A mutation of the gene of PAH, since the enzyme PAH does not change phenylalanine into tyrosine any more
+? 3 | Describe the technique of the prenatal diagnosis. | 7-1
+- From the cells of the fetus to the bands
+= Cells of the fetus are taken, and their DNA is extracted. A restriction enzyme cuts it. Electrophoresis separates the fragments. They are moved to a filter and opened. A radioactive probe of the gene joins them. Autoradiography shows the bands
+? 4 | Identify the mutant allele. Justify. | 7-2
+- The sick child has only A2
+= A2, since the sick child has only this allele. The parents are healthy with A1 and A2, so A2 is recessive
+? 5 | What is the diagnosis of the fetus? Justify. | 7-2
+- The fetus has the bands A1 and A2: the genotype A1//A2
+= The baby will be healthy, but a carrier, since it has one normal allele A1, and A1 is dominant

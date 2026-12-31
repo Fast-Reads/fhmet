@@ -1,4 +1,4 @@
-# Reads math.txt and figs.txt, checks them, and gives the JavaScript of the section Exams. Called by space/build.py
+# Reads math.txt, biology.txt and figs.txt, checks them, and gives the JavaScript of the section Exams. Called by space/build.py
 import os,re,json,math
 H=os.path.dirname(os.path.abspath(__file__));RD_=lambda f:open(os.path.join(H,f),encoding='utf-8').read()
 ENV=dict(sqrt=math.sqrt,exp=math.exp,abs=abs)
@@ -26,20 +26,23 @@ def checkV(e,o):
         if isinstance(q,list):
             for w,k in zip(q,(-1,1)):assert near(f(X[i]+k*1e-6),num(w)),(e,q)
         else:assert near(f(max(-1e7,min(1e7,X[i]))),num(q)) ,(e,o['x'][i],q)
-def load(LES):
-    A=[];used=set()
-    for l in RD_('math.txt').strip().split('\n'):
+def texts(LES,c,used):
+    A=[]
+    for l in RD_(c+'.txt').strip().split('\n'):
         t,r=l[:1],l[2:]
         assert l.count('$')%2==0,l
         if l.startswith('== '):
             g,n,m,*i=[z.strip() for z in l[3:].split(' | ')];A.append(dict(g=g,n=n,m=int(m),i=i[0] if i else '',b=[]));q=0;continue
         b=A[-1]['b']
         if t=='?':
-            a,x,k=[z.strip() for z in r.split(' | ')];k=['math-'+z for z in k.split()];assert all(z in LES for z in k),l;b.append(['?',a,x,q,[z[5:] for z in k]]);q+=1
+            a,x,k=[z.strip() for z in r.split(' | ')];k=[c+'-'+z for z in k.split()];assert all(z in LES for z in k),l;b.append(['?',a,x,q,[z[len(c)+1:] for z in k]]);q+=1
         elif t=='V':e,*p=r.split(' ; ');o=tab(p,'f′(x)');checkV(e,o);b.append(['V',o])
         elif t=='S':
             p=r.split(' ; ');b.append(['V',tab(p[:3]+p[4:5],p[3].strip())])
         elif t=='F':used.add(r);b.append(['F',r])
+        elif t=='D':b.append(['D',r])                                        # a drawing of biology/fig.js
+        elif t=='T':
+            w=[[y.strip() for y in x.split('|')] for x in r.split(' ; ')];assert len({len(x) for x in w})==1,l;b.append(['T',w])
         else:assert t in '#.-=',l;b.append([t,r])
     for x in A:
         for i,y in enumerate(x['b']):
@@ -47,6 +50,9 @@ def load(LES):
                 j=i+1
                 while j<len(x['b']) and x['b'][j][0] not in '?#':j+=1
                 assert any(z[0]=='=' for z in x['b'][i+1:j]),(x['n'],y)
+    return A
+def load(LES):
+    used=set();A={c:texts(LES,c,used) for c in('math','biology')}
     F={}
     for l in RD_('figs.txt').strip().split('\n'):
         n,w,c,v,ln,p=[z.strip() for z in (l+' ').split('|')] ;x0,x1,y0,y1=map(float,w.split())
@@ -64,7 +70,7 @@ def load(LES):
         J=lambda o:'['+','.join(f'[x=>{js(e)},{a:g},{b:g},{int(k)}]' for e,a,b,k in o)+']'
         F[n]=f"{n}:{{x:[{x0:g},{x1:g}],y:[{y0:g},{y1:g}],c:{J(C)},v:{json.dumps([float(z) for z in v.split()])},l:{J(L)},p:{json.dumps([[float(q[0]),float(q[1])]+q[2:] for q in P],ensure_ascii=False)}}}"
     assert used==set(F),used^set(F)
-    return 'const XMS='+json.dumps(A,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';\nconst XFG={'+',\n'.join(F.values())+'};\n'+RD_('exams.js')
+    return 'const XMSA='+json.dumps(A,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';\nconst XFG={'+',\n'.join(F.values())+'};\n'+RD_('exams.js')
 if __name__=='__main__':
     class E:__contains__=lambda s,k:1
     print(len(load(E())))

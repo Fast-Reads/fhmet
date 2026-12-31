@@ -1,0 +1,203 @@
+== biology-1-1
+Specify, Identify, Determine || the answer **and** the reason
+Deduce || since …, therefore …
+Verify that || the reason first, then: it is true, or it is false
+Show that || the reason: it is always true
+Indicate, Name, List || only the answer, no reason
+Pick out || copy from the text
+Schematize || draw, put labels, write a title
+Describe || the steps in order, with verbs
+! No reason with “Specify” or “Identify” = you lose points.
+== biology-1-2
+Analyze || say increases, decreases or constant, with the **values**
+Interpret || the analysis, then “this indicates that …”
+Deduce || since …, therefore …
+we want to test one factor || change this factor only
+we need something to compare with || the control
+! “It changes” is not an analysis.
+== biology-1-3
+Compare || what is the same (both …), then what is different (while …)
+Distinguish || only the differences
+Pose a problem || a question with ?
+Formulate a hypothesis || start with “maybe”
+the experiment agrees with the hypothesis || it is validated
+the experiment does not agree || it is rejected
+! Compare the same thing in the two: number with number, color with color.
+== biology-1-4
+y as a function of x || x is horizontal, y is vertical
+the title || “Variation of y as a function of x”
+the scale || biggest value ÷ length of the axis
+numbers that follow (time, pH) || a curve
+species, persons, tubes || a histogram
+! Title + units on every graph and every table.
+== biology-2-1
+it makes proteins || ribosome
+it makes ATP || mitochondrion
+it packs proteins || Golgi apparatus
+it digests || lysosome
+it has the DNA || nucleus
+an exported protein || rough ER → Golgi → vesicle → out
+! Rough ER: with ribosomes. Smooth ER: without.
+== biology-2-2
+body cell || diploid: 2n = 46
+gamete || haploid: n = 23
+XX || female
+XY || male
+count the chromosomes || count the **centromeres**
+count the molecules of DNA || count the **chromatids**
+! A gamete has X **or** Y, never the two.
+== biology-2-3
+arrange the chromosomes || size, centromere, bands
+the sex || look at pair 23
+three in the place of two || trisomy
+one in the place of two || monosomy
+no pairs, 23 chromosomes || a gamete
+why colchicine? || it stops the cells at metaphase
+! “Identify” = the cell, the sex, normal or not, **and** why.
+== biology-2-4
+write a formula || number, sex, anomaly
+one more chromosome 21 || 47, …, +21
+one chromosome 13 is missing || 45, …, −13
+Turner || 45,X
+Klinefelter || 47,XXY
+21 is joined to 14 || count one less, and write t(14;21)
+a gamete || 23,X or 23,Y
+! The anomaly comes from meiosis: a pair did not separate.
+== biology-3-1
+A || faces T, with 2 bonds
+C || faces G, with 3 bonds
+one nucleotide || phosphoric acid + deoxyribose + base
+one strand is given || write the other letter by letter
+n nucleotides || n ÷ 2 pairs
+! A schema needs labels and a title.
+== biology-3-2
+we have % of A || T is the same; C and G share the rest
+two strands || A = T and C = G
+A is not equal to T || one strand
+n pairs || 2 × n nucleotides
+hydrogen bonds || 2 for each A–T, 3 for each C–G
+! 1 pair = 2 nucleotides.
+== biology-3-3
+interphase || chromatin: long thin threads
+mitosis || condensed chromosomes
+Feulgen: red || there is DNA
+G1, anaphase, telophase || 1 chromatid
+G2, prophase, metaphase || 2 chromatids
+! Chromatin and chromosome are the same molecule.
+== biology-4-1
+the order || G1, S, G2, then P, M, A, T
+the DNA doubles || S
+growth, new cells || mitosis: 2 cells 2n
+gametes || meiosis: 4 cells n
+one missing length || cycle − the other phases
+! Mitosis does not change the number of chromosomes.
+== biology-4-2
+where and when? || in the nucleus, during S
+which tools? || DNA, DNA polymerase, free nucleotides, ATP
+each new molecule || one old strand + one new strand
+after S || each chromosome has 2 chromatids
+! Replication does not change the number of chromosomes.
+== biology-4-3
+the chromosomes appear, no more membrane || prophase
+one line in the middle || metaphase
+two groups go to the poles || anaphase
+two nuclei || telophase
+! Write the phase **and** what you see in the drawing.
+== biology-4-4
+asters, a furrow || animal cell
+no asters, a new wall || plant cell
+one division, 2 cells 2n || mitosis
+two divisions, 4 cells n || meiosis
+the pairs separate || meiosis I
+the chromatids separate || meiosis II, or mitosis
+! Read the shape of the cell first.
+== biology-4-5
+flat and low, Q || G1
+goes up || S
+flat and high, 2Q || G2 and the start of mitosis
+falls || the end of mitosis
+falls two times || meiosis
+length of a phase || end − start
+! The cycle goes from one G1 to the **next** G1.
+== biology-4-6
+the two chromatids are radioactive || first step
+one chromatid is radioactive || second step: semi-conservative
+n mitoses || 2 × 2 × … n times
+length of one cycle || total time ÷ number of mitoses
+how many radioactive molecules after n cycles? || always 2
+! 16 cells = 4 mitoses, not 16.
+== biology-5-1
+n amino acids || n − 1 peptide bonds, n − 1 molecules of water
+which amino acids? || chromatography: compare with the control
+fewer spots than amino acids || two of them are the same
+heat, bad pH || the shape is lost: denaturation
+! Chromatography does not give the order.
+== biology-5-2
+gene || a piece of DNA that codes for one protein
+dead S + living R kill || R changed into S
+the DNA of S is enough || DNA carries the information
+the baby is like the owner of the nucleus || the information is in the nucleus
+a gene of another species works || the genetic code is universal
+! Gene → protein → character.
+== biology-5-3
+the **transcribed** strand is given || A → U, T → A, C → G, G → C
+the **non-transcribed** strand is given || T becomes U, that is all
+the mRNA is given, find the transcribed strand || U → A, A → T, C → G, G → C
+there is U || it is RNA
+there is T || it is DNA
+! Read “transcribed” or “non-transcribed” two times.
+== biology-5-4
+read a codon || 1st letter: left. 2nd: top. 3rd: in the box
+start || AUG: Met
+stop || UAA, UAG, UGA: no amino acid
+count the amino acids || nucleotides ÷ 3, without the stop
+! The table is for mRNA, never for DNA.
+== biology-5-5
+the ribosome is at AUG || initiation
+the chain grows || elongation
+a stop codon || termination
+the anticodon || complementary to the codon: A–U, C–G
+an exported protein || rough ER → Golgi → vesicle → out
+! Transcription is in the nucleus, translation is in the cytoplasm.
+== biology-5-6
+the same amino acid || silent
+one other amino acid || missense
+a stop || nonsense: shorter protein
+one base lost or added || frameshift: all the codons after it change
+compare two genes || mRNA, codons, amino acids, then name the mutation
+! Not every mutation changes the protein.
+== biology-6-1
+iodine water: blue || starch is there
+iodine water: no blue || the starch is digested
+Fehling + heat: brick red || there is maltose
+another substrate || no reaction: the enzyme is specific
+an enzyme is missing || its product is missing
+! Blue = **no** digestion.
+== biology-6-2
+the top of the curve || the optimum
+0 °C || the enzyme sleeps, then works again at 37 °C
+100 °C || the enzyme is destroyed for ever
+a very different pH || the active site loses its shape
+analyze || before the optimum it increases, after it decreases, with values
+! Cold: it comes back. Boiled: never.
+== biology-6-3
+the rate || product ÷ time
+more substrate, more rate || there are free active sites
+more substrate, the same rate || the enzyme is saturated
+the product does not increase any more || the substrate is finished
+we want to go faster at saturation || add enzyme
+! Look at the horizontal axis: [S] or time?
+== biology-7-1
+n sites on a linear DNA || n + 1 fragments
+the size of the DNA || add the fragments
+the farthest band || the smallest fragment
+find the father || remove the bands of the mother: the rest is from the father
+two enzymes together || find the order that gives the three lists
+! DNA goes to the + pole.
+== biology-7-2
+A//A or a//a || homozygous
+A//a || heterozygous
+healthy parents, sick child || the sick allele is recessive
+two bands in the gel || heterozygous
+the risk for a child || make the table: 4 boxes
+! 25% is for each child.

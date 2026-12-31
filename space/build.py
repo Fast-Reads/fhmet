@@ -129,10 +129,12 @@ def cP():
 @gen
 def vT():
     B=3*rn.randint(2,12);h=rn.randint(2,15);return f'A tetrahedron has a base of area {B} cm² and a height of {h} cm. Its volume:',f'{B*h//3} cm³',[f'{B*h} cm³',f'{B*h/2:g} cm³',f'{B+h} cm³'],['V = base × height ÷ 3',f'{B} × {h} ÷ 3 = {B*h//3}'],['n',B*h//3,str(B*h//3),'V =']
-def draw(name,k,seen):
+def draw(name,k,seen,soft=0):                                                # soft: a small bank of words. When no new question is left, take old ones again
     o=[];t=0
     while len(o)<k:
-        t+=1;assert t<20000,name
+        t+=1;assert t<20000 or soft,name
+        if soft and t==3000:seen={z[0][0]+z[0][1] for z in o}
+        if soft and t>5000:break
         try:r=G[name]()
         except AssertionError:continue
         q,c,w=r[0],r[1],r[2]
@@ -147,14 +149,18 @@ _g0=set(G);_ns=dict(globals())                                               # i
 for f in('content1.py','content2.py'):exec(CRD(f),_ns)
 AW,CUN,chm,chmd,chall=(_ns[k] for k in('AW','CUN','chm','chmd','chall'))
 assert _ns['QS'] is QS and _ns['G'] is G
+BIO=os.path.join(HERE,'..','biology','');BRD=lambda f:open(BIO+f,encoding='utf-8').read()       # the course Biology: also its own names
+_nb={k:v for k,v in globals().items() if k not in('AW','CUN','_ns')}
+for f in('lib.py','content1.py','content2.py'):exec(BRD(f),_nb)
+assert _nb['QS'] is QS and _nb['G'] is G and _nb['RN'] is RN;BUN,CHK=_nb['BUN'],set(AW);AW.update(_nb['AW'])          # CHK: the lessons of Chemistry
 for K,LV in QS.items():
     seen=set();EX[K]=[];SM[K]={};SV[K]=[];fam={}
     def famo(g):
-        if g not in fam:fam[g]=len(SV[K]);SV[K].append(draw(g,5 if g in("ppP","opQ") or K[0]=="c" else 8,seen))
+        if g not in fam:fam[g]=len(SV[K]);SV[K].append(g if K[0]=="b" else draw(g,5 if g in("ppP","opQ") or K[0]=="c" else 8,seen))
         return fam[g]*10
     for v,(txt,gs) in enumerate(LV,1):
         A=[]
-        for b in txt.strip().split('\n'):
+        for b in filter(None,txt.strip().split('\n')):
             tag,q,c,w,s=[z.strip() for z in b.split(' | ')];w=[z.strip() for z in w.split(' ; ')];assert len(w)==3 and len({c,*w})==4,(K,v,q,w)
             A.append(([q,c,*w,[z.strip() for z in s.split(' ; ')]],tag))
         B=[(z[0],'@'+g) for g,n in gs for z in draw(g,n,seen)]
@@ -169,7 +175,7 @@ for K,LV in QS.items():
             elif t in TG:sm.append(['0',famo(TG[t])])
             else:sm.append(['0']+[f'{v}.{j}' for j,(p,u) in enumerate(M) if u==t and j!=i][:2])
         EX[K].append(o);SM[K][str(v)]=sm
-    if K in AW:                                                            # chemistry: written questions with a number, made by the question makers
+    if K in AW:                                                            # chemistry and biology: written questions with a number, made by the question makers
         W_=[]
         for g in AW[K]:
             for _ in range(3000):
@@ -183,6 +189,7 @@ for K,LV in QS.items():
     EX[K]+=[None,WX[K]];sm=[]
     for q in WX[K]:sm.append(['0']+([famo(q.pop('g_'))] if 'g_' in q else []))
     SM[K]['5']=sm
+    if K[0]=='b':SV[K]=[draw(g,5,seen,1) for g in SV[K]]                       # biology: the similar questions at the end, so the levels get the new ones first
     print(K,[len(z) if z else 0 for z in EX[K]])
 AFX=[]
 for K in WX:
@@ -190,28 +197,28 @@ for K in WX:
         if q['t']=='f' and q['a'][0][0]=='@':AFX.append(f"sp{len(AFX)}:x=>{q['a'][0][1:]}");q['a'][0]=f'sp{len(AFX)-1}'
 XTRA+='Object.assign(AF,{'+','.join(AFX)+'});\n'
 sys.path.insert(0,HERE);import clear as CL
-for K in AW:EX[K],SV[K],WX[K],MD[K]=chall(EX[K]),chall(SV[K]),None,[chmd(l) for l in MD[K]];WX[K]=EX[K][4]
+for K in CHK:EX[K],SV[K],WX[K],MD[K]=chall(EX[K]),chall(SV[K]),None,[chmd(l) for l in MD[K]];WX[K]=EX[K][4]
 CLG=[];CL.walk(EX,0,CLG);CL.walk(SV,0,CLG)
 for K in WX:
     for q in WX[K]:q['q']=q['q'] if K in AW else (lambda t:t if K.startswith('physics') else CL.curve(t))(CL.clear(q['q'],'',K.startswith('physics')))
 if os.environ.get('CLEARLOG'):json.dump(CLG,open(os.environ['CLEARLOG'],'w'),ensure_ascii=False)
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));if(s[0]==='%')return CHF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});C.push({{id:'chemistry',n:'Chemistry',u:{J(CUN)}}});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+CRD('fig.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
+js='/*SPACE-START  Units: Space, Vectors in space. Lessons: |x|, Biggest and smallest, Tangent from a point, Roots of a cubic. Order of the units. Made by space/build.py. Do not edit here. */\n'+RD('fig.js').replace("SPF=(s,ang)=>{","SPF=(s,ang)=>{if(s[0]==='~')return PHF(s.slice(1));if(s[0]==='^')return TNF(s.slice(1));if(s[0]==='%')return CHF(s.slice(1));if(s[0]==='=')return BIF(s.slice(1));")+f"C[0].u.push({','.join(map(J,UNITS))});C[1].u.push({','.join(map(J,PUN))});C.push({{id:'chemistry',n:'Chemistry',u:{J(CUN)}}},{{id:'biology',n:'Biology',u:{J(BUN)}}});\n"+RD('order.js').replace('/*PLACE*/',J(PLACE))+f"Object.assign(EX,{J(EX)});\nfor(const[k,v]of Object.entries({J(SV)}))SIMD.SV[k]=v;\nfor(const[k,v]of Object.entries({J(SM)}))SIMD.SM[k]=v;\n"+RD('xp.js')+open(PH+'fig.js',encoding='utf-8').read()+open(PH+'fig2.js',encoding='utf-8').read()+open(PH+'fig3.js',encoding='utf-8').read()+RD('tan.js')+CRD('fig.js')+BRD('fig.js')+XTRA+f"\nfor(const[k,v]of Object.entries({J(MD)})){{MD[k]=v;LES[k]={{html:()=>mdH(k,v),init:()=>v.filter(l=>l.startsWith('@ ')).forEach(l=>xpI(l.slice(2)))}}}}\n/*SPACE-END*/\n"
 js=re.sub(r'(\d) °"',r'\1°"',js)
 js=re.sub(r'([A-Za-zε])<sub>(\w+)(?:</sub>|<\\/sub>)',r'$\1_{\2}$',js);assert '<sub' not in js
 # The summary "if this, do this" of every lesson: under the lesson (before the exercises) and in the exercise pages. Text: summary.txt
 SUMS={}
-for b in RD('summary.txt').split('== ')[1:]+chm(CRD('summary.txt')).split('== ')[1:]:
+for b in RD('summary.txt').split('== ')[1:]+chm(CRD('summary.txt')).split('== ')[1:]+BRD('summary.txt').split('== ')[1:]:
     k,*r=b.strip().split('\n');assert k not in SUMS,k;SUMS[k]=[x if x[:2]=='! ' else '| '+x for x in r]
     assert all(x[0]=='!' or x.count(' || ')==1 for x in SUMS[k]) and all(x.count('$')%2==0 for x in SUMS[k]),k
 # One worked example for each summary: examples.txt (key || question || step >> step)
 SUMQ={}
-for x in RD('examples.txt').strip().split('\n')+chm(CRD('examples.txt')).strip().split('\n'):
+for x in RD('examples.txt').strip().split('\n')+chm(CRD('examples.txt')).strip().split('\n')+BRD('examples.txt').strip().split('\n'):
     k,q,w=x.split(' || ');assert k in SUMS and k not in SUMQ and x.count('$')%2==0,x;SUMQ[k]=[q,w.split(' >> ')]
 assert set(SUMQ)==set(SUMS),set(SUMS)-set(SUMQ)
 # "All the tricks": the question says this -> the steps -> the lessons. Text: tricks.txt
 TR_={}
-for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1:]:
+for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1:]+BRD('tricks.txt').split('== ')[1:]:
     c,*r=b.strip().split('\n');TR_[c]=[]
     for x in r:
         if x[:2]=='# ':TR_[c].append([x[2:],[]]);continue

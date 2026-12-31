@@ -1,0 +1,43 @@
+== biology
+# First, understand the verb
+“Specify”, “Identify”, “Determine” || the answer ; the reason: since … || 1-1 || Male, since the 23rd pair is XY
+“Indicate”, “Name” || only the answer || 1-1 || The ribosome
+“Analyze” || cut the curve into parts ; increases, decreases or constant ; two values || 1-2 || From pH 4 to 7, the rate increases from 0 to 10
+“Interpret” || the analysis ; “this indicates that …” || 1-2 || … so the DNA doubles in S
+“Deduce” || since … ; therefore … || 1-2 || Since the maximum is at pH 7, therefore the optimum is 7
+“Compare” || both … ; while … || 1-3 || Both have 46 chromosomes, while one is XX and the other is XY
+“Verify that” || the reason ; it is true, or it is false || 1-1 1-3 || 46 chromosomes is not a gamete: it is false
+“Formulate a hypothesis” || maybe … || 1-3 || Maybe the capsule protects the bacteria
+“Tabulate”, “Draw the graph” || title ; units ; scale || 1-4 || Variation of the rate as a function of the pH
+# Which cell? Which person?
+“Identify the karyotype” || pair 23: the sex ; pairs or not ; a group of 3 or 1 ; the formula || 2-3 2-4 || Three chromosomes 21, XY: 47,XY,+21
+“Haploid or diploid?” || pairs: 2n ; no pairs: n || 2-2 || 23 chromosomes: n, a gamete
+“Which phase is it?” || is there a nucleus? ; where are the chromosomes? ; how many chromatids? || 4-3 || A line in the middle: metaphase
+“Animal or plant?” || asters and furrow: animal ; wall: plant || 4-4 || No aster + wall: plant
+“How does the anomaly appear?” || in meiosis, a pair does not separate ; a gamete of 24 ; 24 + 23 = 47 || 2-4 4-4 || 24,X,+21 with 23,Y: 47,XY,+21
+# DNA and cells: count
+“% of a base” || A = T, C = G ; the total is 100 || 3-2 || A = 30: T = 30, C = G = 20
+“How many nucleotides?” || pairs × 2 || 3-2 || 500 pairs: 1000
+“One strand or two?” || compare A with T, C with G || 3-2 || A = 24, T = 33: one strand
+“How many cells?” || × 2 for each mitosis || 4-6 || 5 mitoses: 32
+“How long is the cycle?” || find the number of mitoses ; time ÷ this number || 4-6 || 16 cells in 72 h: 72 ÷ 4 = 18 h
+“The graph of DNA” || low: G1 ; up: S ; high: G2 ; fall: mitosis || 4-5 || It goes up from 8 h to 15 h: S = 7 h
+“Show that it is semi-conservative” || one chromatid is radioactive, the other is not ; so one old strand is kept || 4-6 4-2 || The second step of Taylor
+# From the gene to the protein
+“The transcribed strand is …” || write the mRNA: A→U, T→A, C→G, G→C ; cut by 3 from AUG ; read the table ; stop || 5-3 5-4 || TAC AAA: AUG UUU: Met – Phe
+“The non-transcribed strand is …” || change T into U ; then the same || 5-3 5-4 || ATG TTT: AUG UUU: Met – Phe
+“Find the anticodon” || complementary to the codon, with U || 5-5 || AUG: UAC
+“How does the mutation change the protein?” || the two mRNA ; the amino acids ; silent, missense, nonsense or frameshift || 5-6 || AAU → AAC: Asn, silent
+“Show the relation gene, protein, phenotype” || the gene changes ; the protein changes ; so the character changes || 5-2 5-6 7-2 || Mutated gene of an enzyme: no melanin: albino
+“Describe the synthesis of the protein” || transcription in the nucleus ; translation on the ribosome ; Golgi, vesicle, out || 5-3 5-5 || An antibody
+# Enzymes
+“Interpret the color with iodine” || blue: starch is there ; no blue: digested || 6-1 || 37 °C: no blue: the amylase works
+“Effect of temperature” || cold: sleeps ; 37 °C: best ; boiled: destroyed || 6-2 || 0 °C, then 37 °C: it works again
+“Optimum pH” || the pH of the maximum rate || 6-2 || Maximum at 6.8: the optimum is 6.8
+“Why is the rate constant?” || with [S]: the enzyme is saturated ; the product with time: no more substrate || 6-3 || [S] from 60 to 70 g/L: 50 and 50
+“Which enzyme is missing?” || give the product of E1 ; it works: E1 is missing ; it does not: E2 is missing || 6-1 || + tyrosine: dark hair: E1 is missing
+# The DNA of a person
+“Who is the father?” || the bands of the child ; remove those of the mother ; the father has all the others || 7-1 || The band 3 is not from the mother: Y has it
+“Draw the restriction map” || add the fragments: the size ; try the order that agrees || 7-1 || 100 – 400 – 300
+“Dominant or recessive?” || healthy parents, sick child: recessive || 7-2 || PKU
+“What is the risk?” || the gametes ; 4 boxes || 7-2 || N//m and N//m: 25%

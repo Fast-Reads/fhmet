@@ -1,0 +1,28 @@
+biology-1-1 || “Specify the gender of this person.” The 23rd pair is XY. || Specify: the answer and the reason >> Male, since the 23rd pair is XY
+biology-1-2 || pH 5, 6, 7, 8. Rate 1, 4, 9, 3. Analyze. || From pH 5 to 7 the rate increases from 1 to 9 >> From pH 7 to 8 it decreases from 9 to 3 >> The maximum is at pH 7
+biology-1-3 || Compare a skin cell and a sperm cell of a man. || Both have a nucleus with chromosomes >> The skin cell has 46 chromosomes, while the sperm cell has 23
+biology-1-4 || The mass goes from 0 to 60 g. The axis is 12 cm. Find the scale. || 60 ÷ 12 = 5 >> 1 cm for 5 g
+biology-2-1 || A poison stops the mitochondria. What does the cell lose? || Mitochondria make ATP >> The cell has no more energy
+biology-2-2 || The onion has 2n = 16. How many chromosomes are in its gametes? || A gamete is haploid: n >> 16 ÷ 2 = 8
+biology-2-3 || A karyotype: 47 chromosomes, three chromosomes 21, XX. Identify. || XX: female >> Three chromosomes 21: trisomy 21 >> A female with Down syndrome
+biology-2-4 || Write the formula of a male with one more chromosome 18. || Number: 46 + 1 = 47 >> Sex: XY >> 47,XY,+18
+biology-3-1 || One strand is ATG CCA. Find the other strand. || A → T, T → A, G → C, C → G >> TAC GGT
+biology-3-2 || A DNA has 20% of G. Find A. || C = G = 20%, so C + G = 40% >> A + T = 60% >> A = 30%
+biology-3-3 || At G2, how many chromatids has a chromosome? || The DNA was copied in S >> 2 chromatids
+biology-4-1 || A cycle of 22 h: G1 = 9 h, S = 8 h, G2 = 4 h. How long is the mitosis? || 9 + 8 + 4 = 21 h >> 22 − 21 = 1 h
+biology-4-2 || One DNA of 300 pairs is replicated. How many free nucleotides are used? || Two new strands of 300 nucleotides >> 2 × 300 = 600
+biology-4-3 || The chromosomes are in a line in the middle. Specify the phase. || Metaphase >> Since the chromosomes are on the equatorial plate
+biology-4-4 || A cell has a wall and no asters. Animal or plant? || No asters, a wall >> A plant cell
+biology-4-5 || The DNA goes up from 10 h to 17 h. Which phase, and how long? || The DNA goes up: S >> 17 − 10 = 7 h
+biology-4-6 || One cell gives 8 cells in 60 h. How long is one cycle? || 2 × 2 × 2 = 8: 3 mitoses >> 60 ÷ 3 = 20 h
+biology-5-1 || A protein has 51 amino acids in one chain. How many peptide bonds? || One bond between two neighbours >> 51 − 1 = 50
+biology-5-2 || R + DNA of S kill the mouse. What do we deduce? || Since only DNA was added, and R changed into S >> Therefore DNA carries the genetic information
+biology-5-3 || The transcribed strand is TAC GGA. Find the mRNA. || T → A, A → U, C → G, G → C >> AUG CCU
+biology-5-4 || Read AUG UUU GGG UAA. || AUG: Met, UUU: Phe, GGG: Gly >> UAA: stop >> Met – Phe – Gly
+biology-5-5 || The codon is GCA. Find the anticodon. || G → C, C → G, A → U >> CGU
+biology-5-6 || On the mRNA, GAG (Glu) becomes GUG (Val). Which mutation? || One base is replaced: a substitution >> One other amino acid: missense
+biology-6-1 || Starch + saliva, 20 min at 37 °C, then iodine water: no blue. Interpret. || There is no more starch >> The amylase of the saliva digested it
+biology-6-2 || A tube was boiled, then put at 37 °C. Does the enzyme work? || High heat destroys the enzyme for ever >> No
+biology-6-3 || 24 mg of product in 8 min. Find the rate. || rate = product ÷ time >> 24 ÷ 8 = 3 mg/min
+biology-7-1 || An enzyme gives 700, 300 and 200 bp. How many sites, and what size? || 3 fragments: 2 sites >> 700 + 300 + 200 = 1200 bp
+biology-7-2 || Two parents A//a. What is the chance of a child a//a? || A//A, A//a, A//a, a//a >> 1 of 4 = 25%
