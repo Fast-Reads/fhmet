@@ -220,7 +220,7 @@ for b in RD('tricks.txt').split('== ')[1:]+chm(CRD('tricks.txt')).split('== ')[1
 # Exams (#math-exams): text and drawings in the folder exams
 import importlib.util as iu
 _sp=iu.spec_from_file_location('exams_build',os.path.join(HERE,'..','exams','build.py'));XB=iu.module_from_spec(_sp);_sp.loader.exec_module(XB)
-js=js.replace('/*SPACE-END*/',f"const TRICKS={J(TR_)};\nconst SUMQ={J(SUMQ)},SUMS={J(SUMS)};\n"+RD('summary.js')+RD('tricks.js')+XB.load(SUMS)+'/*SPACE-END*/')
+js=js.replace('/*SPACE-END*/',f"const TRICKS={J(TR_)};\nconst SUMQ={J(SUMQ)},SUMS={J(SUMS)};\n"+RD('summary.js')+RD('tricks.js')+XB.load(SUMS)+'const{NJ,NJ_P,NJ_L}=(()=>{\n'+''.join(open(os.path.join(HERE,'..','enjoy',f),encoding='utf-8').read() for f in('enjoy.js','lessons.js'))+'return{NJ,NJ_P,NJ_L}})();\n'+'/*SPACE-END*/')
 F=sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'..','index.html');s=open(F,encoding='utf-8').read()
 s=re.sub(r"/\*SPACE-START.*?/\*SPACE-END\*/\n",'',s,flags=re.S).replace("if(k==='S')return SPF(p);",'')
 MOVE=RD('move.js').strip()+'\n'
